@@ -1,6 +1,6 @@
 {
   "schema": "mint.product.scout.synthesis.v1",
-  "generatedAt": "2026-11-28T08:25:22.062700+00:00",
+  "generatedAt": "2026-11-28T20:33:04.595395+00:00",
   "clusters": [
     {
       "topic": "express-typescript",
@@ -22,63 +22,28 @@
       "distinctSources": 20,
       "relatedPairs": [
         {
-          "a": "https://github.com/hmcts/appreg-frontend/issues/2",
-          "b": "https://github.com/hmcts/fact-frontend/issues/772",
+          "a": "https://github.com/sneat-co/circleus/issues/1",
+          "b": "https://github.com/sneat-co/sneat-ext-template/issues/17",
           "similarity": 1.0
         },
         {
-          "a": "https://github.com/hmcts/appreg-frontend/issues/2",
+          "a": "https://github.com/sneat-co/circleus/issues/1",
           "b": "https://github.com/mitodl/mitxpro/issues/2711",
           "similarity": 1.0
         },
         {
-          "a": "https://github.com/hmcts/appreg-frontend/issues/2",
-          "b": "https://github.com/sneat-co/circleus/issues/1",
+          "a": "https://github.com/sneat-co/circleus/issues/1",
+          "b": "https://github.com/commercetools/merchant-center-application-kit/issues/2351",
           "similarity": 1.0
         },
         {
-          "a": "https://github.com/hmcts/appreg-frontend/issues/2",
-          "b": "https://github.com/sneat-co/prioritarius/issues/1",
+          "a": "https://github.com/sneat-co/circleus/issues/1",
+          "b": "https://github.com/sneat-co/sneat-club/issues/4",
           "similarity": 1.0
         },
         {
-          "a": "https://github.com/hmcts/appreg-frontend/issues/2",
-          "b": "https://github.com/sneat-co/sneat-ext-template/issues/17",
-          "similarity": 1.0
-        },
-        {
-          "a": "https://github.com/hmcts/fact-frontend/issues/772",
-          "b": "https://github.com/mitodl/mitxpro/issues/2711",
-          "similarity": 1.0
-        },
-        {
-          "a": "https://github.com/hmcts/fact-frontend/issues/772",
-          "b": "https://github.com/sneat-co/circleus/issues/1",
-          "similarity": 1.0
-        },
-        {
-          "a": "https://github.com/hmcts/fact-frontend/issues/772",
-          "b": "https://github.com/sneat-co/prioritarius/issues/1",
-          "similarity": 1.0
-        },
-        {
-          "a": "https://github.com/hmcts/fact-frontend/issues/772",
-          "b": "https://github.com/sneat-co/sneat-ext-template/issues/17",
-          "similarity": 1.0
-        },
-        {
-          "a": "https://github.com/mitodl/mitxpro/issues/2711",
-          "b": "https://github.com/sneat-co/circleus/issues/1",
-          "similarity": 1.0
-        },
-        {
-          "a": "https://github.com/mitodl/mitxpro/issues/2711",
-          "b": "https://github.com/sneat-co/prioritarius/issues/1",
-          "similarity": 1.0
-        },
-        {
-          "a": "https://github.com/mitodl/mitxpro/issues/2711",
-          "b": "https://github.com/sneat-co/sneat-ext-template/issues/17",
+          "a": "https://github.com/sneat-co/circleus/issues/1",
+          "b": "https://github.com/sneat-co/sportius/issues/27",
           "similarity": 1.0
         },
         {
@@ -87,19 +52,79 @@
           "similarity": 1.0
         },
         {
-          "a": "https://github.com/sneat-co/circleus/issues/1",
-          "b": "https://github.com/sneat-co/sneat-ext-template/issues/17",
+          "a": "https://github.com/sneat-co/sneat-ext-template/issues/17",
+          "b": "https://github.com/mitodl/mitxpro/issues/2711",
           "similarity": 1.0
         },
         {
-          "a": "https://github.com/sneat-co/prioritarius/issues/1",
-          "b": "https://github.com/sneat-co/sneat-ext-template/issues/17",
+          "a": "https://github.com/sneat-co/sneat-ext-template/issues/17",
+          "b": "https://github.com/commercetools/merchant-center-application-kit/issues/2351",
           "similarity": 1.0
         },
         {
-          "a": "https://github.com/amaybaum-prod/supabase/issues/116",
-          "b": "https://github.com/amaybaum-prod/supabase/issues/26",
-          "similarity": 0.7
+          "a": "https://github.com/sneat-co/sneat-ext-template/issues/17",
+          "b": "https://github.com/sneat-co/sneat-club/issues/4",
+          "similarity": 1.0
+        },
+        {
+          "a": "https://github.com/sneat-co/sneat-ext-template/issues/17",
+          "b": "https://github.com/sneat-co/sportius/issues/27",
+          "similarity": 1.0
+        },
+        {
+          "a": "https://github.com/sneat-co/sneat-ext-template/issues/17",
+          "b": "https://github.com/sneat-co/prioritarius/issues/1",
+          "similarity": 1.0
+        },
+        {
+          "a": "https://github.com/mitodl/mitxpro/issues/2711",
+          "b": "https://github.com/commercetools/merchant-center-application-kit/issues/2351",
+          "similarity": 1.0
+        },
+        {
+          "a": "https://github.com/mitodl/mitxpro/issues/2711",
+          "b": "https://github.com/sneat-co/sneat-club/issues/4",
+          "similarity": 1.0
+        },
+        {
+          "a": "https://github.com/mitodl/mitxpro/issues/2711",
+          "b": "https://github.com/sneat-co/sportius/issues/27",
+          "similarity": 1.0
+        },
+        {
+          "a": "https://github.com/mitodl/mitxpro/issues/2711",
+          "b": "https://github.com/sneat-co/prioritarius/issues/1",
+          "similarity": 1.0
+        },
+        {
+          "a": "https://github.com/commercetools/merchant-center-application-kit/issues/2351",
+          "b": "https://github.com/sneat-co/sneat-club/issues/4",
+          "similarity": 1.0
+        },
+        {
+          "a": "https://github.com/commercetools/merchant-center-application-kit/issues/2351",
+          "b": "https://github.com/sneat-co/sportius/issues/27",
+          "similarity": 1.0
+        },
+        {
+          "a": "https://github.com/commercetools/merchant-center-application-kit/issues/2351",
+          "b": "https://github.com/sneat-co/prioritarius/issues/1",
+          "similarity": 1.0
+        },
+        {
+          "a": "https://github.com/sneat-co/sneat-club/issues/4",
+          "b": "https://github.com/sneat-co/sportius/issues/27",
+          "similarity": 1.0
+        },
+        {
+          "a": "https://github.com/sneat-co/sneat-club/issues/4",
+          "b": "https://github.com/sneat-co/prioritarius/issues/1",
+          "similarity": 1.0
+        },
+        {
+          "a": "https://github.com/sneat-co/sportius/issues/27",
+          "b": "https://github.com/sneat-co/prioritarius/issues/1",
+          "similarity": 1.0
         }
       ],
       "promotionEligible": true,
@@ -107,8 +132,8 @@
     },
     {
       "topic": "venture-economics",
-      "observationCount": 20,
-      "distinctSources": 20,
+      "observationCount": 19,
+      "distinctSources": 19,
       "relatedPairs": [],
       "promotionEligible": false,
       "semantics": "SYNTHESIS_ONLY_RESEARCH_MUST_CHALLENGE"
@@ -117,16 +142,28 @@
       "topic": "procedural-assets",
       "observationCount": 20,
       "distinctSources": 20,
-      "relatedPairs": [],
-      "promotionEligible": false,
+      "relatedPairs": [
+        {
+          "a": "https://github.com/moshehason/117-LAB-TEST/issues/3",
+          "b": "https://github.com/KEYFLOWOS/KEYFLOWOS/issues/80",
+          "similarity": 0.3
+        }
+      ],
+      "promotionEligible": true,
       "semantics": "SYNTHESIS_ONLY_RESEARCH_MUST_CHALLENGE"
     },
     {
       "topic": "software-release-contract",
       "observationCount": 20,
       "distinctSources": 20,
-      "relatedPairs": [],
-      "promotionEligible": false,
+      "relatedPairs": [
+        {
+          "a": "https://github.com/mit-pdos/etcd-grove/issues/8",
+          "b": "https://github.com/xiaoyxue/chr/issues/227",
+          "similarity": 0.182
+        }
+      ],
+      "promotionEligible": true,
       "semantics": "SYNTHESIS_ONLY_RESEARCH_MUST_CHALLENGE"
     },
     {
@@ -147,8 +184,19 @@
       "topic": "evidence-packets",
       "observationCount": 20,
       "distinctSources": 20,
-      "relatedPairs": [],
-      "promotionEligible": false,
+      "relatedPairs": [
+        {
+          "a": "https://github.com/TheLaughingGod1986/orbit-with-ben/issues/1353",
+          "b": "https://github.com/smansfield635-create/smansfield635-create.github.io/issues/7163",
+          "similarity": 0.182
+        },
+        {
+          "a": "https://github.com/KEYFLOWOS/KEYFLOWOS/issues/273",
+          "b": "https://github.com/bighauss/Sportsedge/issues/57",
+          "similarity": 0.2
+        }
+      ],
+      "promotionEligible": true,
       "semantics": "SYNTHESIS_ONLY_RESEARCH_MUST_CHALLENGE"
     },
     {
@@ -163,14 +211,8 @@
       "topic": "research-workflow",
       "observationCount": 20,
       "distinctSources": 20,
-      "relatedPairs": [
-        {
-          "a": "https://github.com/pymedphys/pymedphys/issues/2075",
-          "b": "https://github.com/charlesguse/wing-commander/issues/889",
-          "similarity": 0.222
-        }
-      ],
-      "promotionEligible": true,
+      "relatedPairs": [],
+      "promotionEligible": false,
       "semantics": "SYNTHESIS_ONLY_RESEARCH_MUST_CHALLENGE"
     },
     {

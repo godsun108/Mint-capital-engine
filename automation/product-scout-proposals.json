@@ -1,6 +1,6 @@
 {
   "schema": "mint.product.scout.proposals.v1",
-  "generatedAt": "2026-11-28T08:25:22.107328+00:00",
+  "generatedAt": "2026-11-28T20:33:04.631154+00:00",
   "semantics": "RESEARCH_PROPOSALS_NOT_PRODUCT_CANDIDATES",
   "proposals": [
     {
@@ -14,7 +14,7 @@
           "kind": "public_problem_observation",
           "source": "github-issues",
           "url": "https://github.com/Delower-Hasan/multichain/issues/1",
-          "observedAt": "2026-11-28T08:25:14.629922+00:00",
+          "observedAt": "2026-11-28T20:32:56.262526+00:00",
           "verified": true,
           "claim": "Security: malware in this repository and 42 other repositories of this account"
         },
@@ -22,7 +22,7 @@
           "kind": "public_problem_observation",
           "source": "github-issues",
           "url": "https://github.com/jibon-roy/next-js-starter/issues/3",
-          "observedAt": "2026-11-28T08:25:14.629923+00:00",
+          "observedAt": "2026-11-28T20:32:56.262527+00:00",
           "verified": true,
           "claim": "Security: malware in this repository and 60 other repositories of this account"
         }
@@ -43,40 +43,8 @@
         {
           "kind": "public_problem_observation",
           "source": "github-issues",
-          "url": "https://github.com/hmcts/appreg-frontend/issues/2",
-          "observedAt": "2026-11-28T08:25:15.613433+00:00",
-          "verified": true,
-          "claim": "Dependency Dashboard"
-        },
-        {
-          "kind": "public_problem_observation",
-          "source": "github-issues",
-          "url": "https://github.com/hmcts/fact-frontend/issues/772",
-          "observedAt": "2026-11-28T08:25:15.613434+00:00",
-          "verified": true,
-          "claim": "Dependency Dashboard"
-        },
-        {
-          "kind": "public_problem_observation",
-          "source": "github-issues",
-          "url": "https://github.com/mitodl/mitxpro/issues/2711",
-          "observedAt": "2026-11-28T08:25:15.613437+00:00",
-          "verified": true,
-          "claim": "Dependency Dashboard"
-        },
-        {
-          "kind": "public_problem_observation",
-          "source": "github-issues",
           "url": "https://github.com/sneat-co/circleus/issues/1",
-          "observedAt": "2026-11-28T08:25:15.613439+00:00",
-          "verified": true,
-          "claim": "Dependency Dashboard"
-        },
-        {
-          "kind": "public_problem_observation",
-          "source": "github-issues",
-          "url": "https://github.com/sneat-co/prioritarius/issues/1",
-          "observedAt": "2026-11-28T08:25:15.613445+00:00",
+          "observedAt": "2026-11-28T20:32:57.045961+00:00",
           "verified": true,
           "claim": "Dependency Dashboard"
         },
@@ -84,25 +52,109 @@
           "kind": "public_problem_observation",
           "source": "github-issues",
           "url": "https://github.com/sneat-co/sneat-ext-template/issues/17",
-          "observedAt": "2026-11-28T08:25:15.613448+00:00",
+          "observedAt": "2026-11-28T20:32:57.045962+00:00",
           "verified": true,
           "claim": "Dependency Dashboard"
         },
         {
           "kind": "public_problem_observation",
           "source": "github-issues",
-          "url": "https://github.com/amaybaum-prod/supabase/issues/116",
-          "observedAt": "2026-11-28T08:25:15.613450+00:00",
+          "url": "https://github.com/mitodl/mitxpro/issues/2711",
+          "observedAt": "2026-11-28T20:32:57.045963+00:00",
           "verified": true,
-          "claim": "studio-0.0.9.tgz: 193 vulnerabilities (highest severity is: 10.0) [master] (reachable) - autoclosed"
+          "claim": "Dependency Dashboard"
         },
         {
           "kind": "public_problem_observation",
           "source": "github-issues",
-          "url": "https://github.com/amaybaum-prod/supabase/issues/26",
-          "observedAt": "2026-11-28T08:25:15.613451+00:00",
+          "url": "https://github.com/commercetools/merchant-center-application-kit/issues/2351",
+          "observedAt": "2026-11-28T20:32:57.045964+00:00",
           "verified": true,
-          "claim": "studio-0.0.9.tgz: 194 vulnerabilities (highest severity is: 10.0) [master] (reachable)"
+          "claim": "Dependency Dashboard"
+        },
+        {
+          "kind": "public_problem_observation",
+          "source": "github-issues",
+          "url": "https://github.com/sneat-co/sneat-club/issues/4",
+          "observedAt": "2026-11-28T20:32:57.045967+00:00",
+          "verified": true,
+          "claim": "Dependency Dashboard"
+        },
+        {
+          "kind": "public_problem_observation",
+          "source": "github-issues",
+          "url": "https://github.com/sneat-co/sportius/issues/27",
+          "observedAt": "2026-11-28T20:32:57.045968+00:00",
+          "verified": true,
+          "claim": "Dependency Dashboard"
+        },
+        {
+          "kind": "public_problem_observation",
+          "source": "github-issues",
+          "url": "https://github.com/sneat-co/prioritarius/issues/1",
+          "observedAt": "2026-11-28T20:32:57.045969+00:00",
+          "verified": true,
+          "claim": "Dependency Dashboard"
+        }
+      ],
+      "guardrails": [
+        "proposal_is_not_verified_demand",
+        "research_must_define_customer_and_problem",
+        "no_build_before_product_gate"
+      ]
+    },
+    {
+      "id": "proposal:procedural-assets:001",
+      "topic": "procedural-assets",
+      "status": "PROPOSED_FOR_RESEARCH",
+      "regulated": false,
+      "upfrontCostUsd": 0,
+      "evidence": [
+        {
+          "kind": "public_problem_observation",
+          "source": "github-issues",
+          "url": "https://github.com/moshehason/117-LAB-TEST/issues/3",
+          "observedAt": "2026-11-28T20:32:58.549231+00:00",
+          "verified": true,
+          "claim": "117 AUTONOMOUS STUDIO \u2014 ChatGPT \u00d7 Claude Code"
+        },
+        {
+          "kind": "public_problem_observation",
+          "source": "github-issues",
+          "url": "https://github.com/KEYFLOWOS/KEYFLOWOS/issues/80",
+          "observedAt": "2026-11-28T20:32:58.549252+00:00",
+          "verified": true,
+          "claim": "KEYFLOWOS Agent Control Room \u2014 ChatGPT \u2194 Claude Code"
+        }
+      ],
+      "guardrails": [
+        "proposal_is_not_verified_demand",
+        "research_must_define_customer_and_problem",
+        "no_build_before_product_gate"
+      ]
+    },
+    {
+      "id": "proposal:software-release-contract:001",
+      "topic": "software-release-contract",
+      "status": "PROPOSED_FOR_RESEARCH",
+      "regulated": false,
+      "upfrontCostUsd": 0,
+      "evidence": [
+        {
+          "kind": "public_problem_observation",
+          "source": "github-issues",
+          "url": "https://github.com/mit-pdos/etcd-grove/issues/8",
+          "observedAt": "2026-11-28T20:32:59.506818+00:00",
+          "verified": true,
+          "claim": "How we coordinate concurrent work: claim issues"
+        },
+        {
+          "kind": "public_problem_observation",
+          "source": "github-issues",
+          "url": "https://github.com/xiaoyxue/chr/issues/227",
+          "observedAt": "2026-11-28T20:32:59.506824+00:00",
+          "verified": true,
+          "claim": "[tracking] Project status, active work and open issues (part 2)"
         }
       ],
       "guardrails": [
@@ -122,7 +174,7 @@
           "kind": "public_problem_observation",
           "source": "github-issues",
           "url": "https://github.com/bizzal70/itsalreadypriced/issues/1",
-          "observedAt": "2026-11-28T08:25:18.291612+00:00",
+          "observedAt": "2026-11-28T20:33:00.412152+00:00",
           "verified": true,
           "claim": "\ud83d\udd0e Daily content review \u2014 It's Already Priced \u2014 Blog + X"
         },
@@ -130,7 +182,7 @@
           "kind": "public_problem_observation",
           "source": "github-issues",
           "url": "https://github.com/bizzal70/Audit_User_Agent/issues/2",
-          "observedAt": "2026-11-28T08:25:18.291613+00:00",
+          "observedAt": "2026-11-28T20:33:00.412154+00:00",
           "verified": true,
           "claim": "\ud83e\udded Daily content opportunities"
         }
@@ -142,8 +194,8 @@
       ]
     },
     {
-      "id": "proposal:research-workflow:001",
-      "topic": "research-workflow",
+      "id": "proposal:evidence-packets:001",
+      "topic": "evidence-packets",
       "status": "PROPOSED_FOR_RESEARCH",
       "regulated": false,
       "upfrontCostUsd": 0,
@@ -151,18 +203,34 @@
         {
           "kind": "public_problem_observation",
           "source": "github-issues",
-          "url": "https://github.com/pymedphys/pymedphys/issues/2075",
-          "observedAt": "2026-11-28T08:25:21.028019+00:00",
+          "url": "https://github.com/TheLaughingGod1986/orbit-with-ben/issues/1353",
+          "observedAt": "2026-11-28T20:33:01.291097+00:00",
           "verified": true,
-          "claim": "DICOM de-identification: tracking issue"
+          "claim": "Studio thread: November 2026 (cont. 2)"
         },
         {
           "kind": "public_problem_observation",
           "source": "github-issues",
-          "url": "https://github.com/charlesguse/wing-commander/issues/889",
-          "observedAt": "2026-11-28T08:25:21.028036+00:00",
+          "url": "https://github.com/smansfield635-create/smansfield635-create.github.io/issues/7163",
+          "observedAt": "2026-11-28T20:33:01.291102+00:00",
           "verified": true,
-          "claim": "Maintenance backlog (one tracking issue for small defects)"
+          "claim": "Generosity Harvest \u2014 current continuation index (HELD; November 20, 2026)"
+        },
+        {
+          "kind": "public_problem_observation",
+          "source": "github-issues",
+          "url": "https://github.com/KEYFLOWOS/KEYFLOWOS/issues/273",
+          "observedAt": "2026-11-28T20:33:01.291106+00:00",
+          "verified": true,
+          "claim": "V1 lane coordination thread (continuation of #80)"
+        },
+        {
+          "kind": "public_problem_observation",
+          "source": "github-issues",
+          "url": "https://github.com/bighauss/Sportsedge/issues/57",
+          "observedAt": "2026-11-28T20:33:01.291107+00:00",
+          "verified": true,
+          "claim": "SportsEdge agent relay \u2014 coordination and CBB Constructions lane"
         }
       ],
       "guardrails": [
@@ -182,7 +250,7 @@
           "kind": "public_problem_observation",
           "source": "github-issues",
           "url": "https://github.com/cgidzinski/Xendelta-Hub/issues/397",
-          "observedAt": "2026-11-28T08:25:21.901273+00:00",
+          "observedAt": "2026-11-28T20:33:03.955359+00:00",
           "verified": true,
           "claim": "XenKitchen: book covers, a bookshelf picker, and PDF export"
         },
@@ -190,7 +258,7 @@
           "kind": "public_problem_observation",
           "source": "github-issues",
           "url": "https://github.com/mealie-recipes/mealie/issues/1306",
-          "observedAt": "2026-11-28T08:25:21.901275+00:00",
+          "observedAt": "2026-11-28T20:33:03.955361+00:00",
           "verified": true,
           "claim": "[v1.0.0b] [Task] - Export Recipes and Cookbooks to PDF"
         },
@@ -198,7 +266,7 @@
           "kind": "public_problem_observation",
           "source": "github-issues",
           "url": "https://github.com/IamTugy/recipes/issues/21",
-          "observedAt": "2026-11-28T08:25:21.901278+00:00",
+          "observedAt": "2026-11-28T20:33:03.955363+00:00",
           "verified": true,
           "claim": "Cookbook/collection PDF export"
         },
@@ -206,7 +274,7 @@
           "kind": "public_problem_observation",
           "source": "github-issues",
           "url": "https://github.com/Benkendorfer/recipe-manager/issues/7",
-          "observedAt": "2026-11-28T08:25:21.901283+00:00",
+          "observedAt": "2026-11-28T20:33:03.955367+00:00",
           "verified": true,
           "claim": "Import recipes from PDF files"
         },
@@ -214,7 +282,7 @@
           "kind": "public_problem_observation",
           "source": "github-issues",
           "url": "https://github.com/mathnauleau/commeat/issues/3",
-          "observedAt": "2026-11-28T08:25:21.901282+00:00",
+          "observedAt": "2026-11-28T20:33:03.955366+00:00",
           "verified": true,
           "claim": "Later: Print full cookbook PDF"
         },
@@ -222,7 +290,7 @@
           "kind": "public_problem_observation",
           "source": "github-issues",
           "url": "https://github.com/guevara/read-it-later/issues/7826",
-          "observedAt": "2026-11-28T08:25:21.901286+00:00",
+          "observedAt": "2026-11-28T20:33:03.955370+00:00",
           "verified": true,
           "claim": "Rust Language Cheat Sheet"
         },
@@ -230,7 +298,7 @@
           "kind": "public_problem_observation",
           "source": "github-issues",
           "url": "https://github.com/guevara/read-it-later/issues/7825",
-          "observedAt": "2026-11-28T08:25:21.901288+00:00",
+          "observedAt": "2026-11-28T20:33:03.955372+00:00",
           "verified": true,
           "claim": "Rust Language Cheat Sheet"
         },
@@ -238,7 +306,7 @@
           "kind": "public_problem_observation",
           "source": "github-issues",
           "url": "https://github.com/guevara/read-it-later/issues/7824",
-          "observedAt": "2026-11-28T08:25:21.901289+00:00",
+          "observedAt": "2026-11-28T20:33:03.955373+00:00",
           "verified": true,
           "claim": "Rust Language Cheat Sheet"
         }
