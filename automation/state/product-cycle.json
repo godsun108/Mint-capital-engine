@@ -2130,9 +2130,24 @@
         ]
       },
       "jobs": []
+    },
+    {
+      "candidateId": "candidate:express-auth:scout-001",
+      "candidateFingerprint": "dc11ff435b6953d183416fc96b4ee7fda9e57824d13fdbbffc078db743987385",
+      "at": "2026-11-30T09:47:28.344Z",
+      "cycleId": "20261130-0143",
+      "status": "REJECTED",
+      "gate": {
+        "ok": false,
+        "reasons": [
+          "missing_verified_demand_evidence",
+          "insufficient_distinct_demand_sources"
+        ]
+      },
+      "jobs": []
     }
   ],
   "queue": [],
-  "lastRunAt": "2026-11-29T21:16:07.084Z",
-  "lastExecutorRunAt": "2026-11-29T21:16:07.305Z"
+  "lastRunAt": "2026-11-30T09:47:28.344Z",
+  "lastExecutorRunAt": "2026-11-30T09:47:28.519Z"
 }
