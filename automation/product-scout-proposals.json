@@ -1,38 +1,8 @@
 {
   "schema": "mint.product.scout.proposals.v1",
-  "generatedAt": "2026-11-30T08:58:49.194086+00:00",
+  "generatedAt": "2026-12-01T03:09:15.119564+00:00",
   "semantics": "RESEARCH_PROPOSALS_NOT_PRODUCT_CANDIDATES",
   "proposals": [
-    {
-      "id": "proposal:express-typescript:001",
-      "topic": "express-typescript",
-      "status": "PROPOSED_FOR_RESEARCH",
-      "regulated": false,
-      "upfrontCostUsd": 0,
-      "evidence": [
-        {
-          "kind": "public_problem_observation",
-          "source": "github-issues",
-          "url": "https://github.com/Delower-Hasan/multichain/issues/1",
-          "observedAt": "2026-11-30T08:58:40.242991+00:00",
-          "verified": true,
-          "claim": "Security: malware in this repository and 42 other repositories of this account"
-        },
-        {
-          "kind": "public_problem_observation",
-          "source": "github-issues",
-          "url": "https://github.com/jibon-roy/next-js-starter/issues/3",
-          "observedAt": "2026-11-30T08:58:40.242993+00:00",
-          "verified": true,
-          "claim": "Security: malware in this repository and 60 other repositories of this account"
-        }
-      ],
-      "guardrails": [
-        "proposal_is_not_verified_demand",
-        "research_must_define_customer_and_problem",
-        "no_build_before_product_gate"
-      ]
-    },
     {
       "id": "proposal:express-auth:001",
       "topic": "express-auth",
@@ -43,48 +13,40 @@
         {
           "kind": "public_problem_observation",
           "source": "github-issues",
-          "url": "https://github.com/sneat-co/sportius/issues/27",
-          "observedAt": "2026-11-30T08:58:41.124917+00:00",
+          "url": "https://github.com/hmcts/fact-frontend/issues/772",
+          "observedAt": "2026-12-01T03:09:09.567324+00:00",
           "verified": true,
           "claim": "Dependency Dashboard"
         },
         {
           "kind": "public_problem_observation",
           "source": "github-issues",
-          "url": "https://github.com/commercetools/merchant-center-application-kit/issues/2351",
-          "observedAt": "2026-11-30T08:58:41.124932+00:00",
+          "url": "https://github.com/sneat-co/intouchios/issues/1",
+          "observedAt": "2026-12-01T03:09:09.567327+00:00",
           "verified": true,
           "claim": "Dependency Dashboard"
         },
         {
           "kind": "public_problem_observation",
           "source": "github-issues",
-          "url": "https://github.com/hmcts/appreg-frontend/issues/2",
-          "observedAt": "2026-11-30T08:58:41.124934+00:00",
+          "url": "https://github.com/hmcts/rpts-frontend/issues/13",
+          "observedAt": "2026-12-01T03:09:09.567343+00:00",
           "verified": true,
           "claim": "Dependency Dashboard"
         },
         {
           "kind": "public_problem_observation",
           "source": "github-issues",
-          "url": "https://github.com/hmcts/sptribs-dss-update-case-web/issues/1",
-          "observedAt": "2026-11-30T08:58:41.124942+00:00",
+          "url": "https://github.com/sneat-co/calendarius/issues/9",
+          "observedAt": "2026-12-01T03:09:09.567345+00:00",
           "verified": true,
           "claim": "Dependency Dashboard"
         },
         {
           "kind": "public_problem_observation",
           "source": "github-issues",
-          "url": "https://github.com/hmcts/juror-er-portal/issues/1",
-          "observedAt": "2026-11-30T08:58:41.124946+00:00",
-          "verified": true,
-          "claim": "Dependency Dashboard"
-        },
-        {
-          "kind": "public_problem_observation",
-          "source": "github-issues",
-          "url": "https://github.com/sneat-co/prioritarius/issues/1",
-          "observedAt": "2026-11-30T08:58:41.124954+00:00",
+          "url": "https://github.com/sneat-co/togethered/issues/3",
+          "observedAt": "2026-12-01T03:09:09.567347+00:00",
           "verified": true,
           "claim": "Dependency Dashboard"
         },
@@ -92,7 +54,39 @@
           "kind": "public_problem_observation",
           "source": "github-issues",
           "url": "https://github.com/mitodl/mitxpro/issues/2711",
-          "observedAt": "2026-11-30T08:58:41.124956+00:00",
+          "observedAt": "2026-12-01T03:09:09.567351+00:00",
+          "verified": true,
+          "claim": "Dependency Dashboard"
+        },
+        {
+          "kind": "public_problem_observation",
+          "source": "github-issues",
+          "url": "https://github.com/sneat-co/sneat-club/issues/4",
+          "observedAt": "2026-12-01T03:09:09.567353+00:00",
+          "verified": true,
+          "claim": "Dependency Dashboard"
+        },
+        {
+          "kind": "public_problem_observation",
+          "source": "github-issues",
+          "url": "https://github.com/PlayGrifball/GrifballWebApp/issues/81",
+          "observedAt": "2026-12-01T03:09:09.567355+00:00",
+          "verified": true,
+          "claim": "Dependency Dashboard"
+        },
+        {
+          "kind": "public_problem_observation",
+          "source": "github-issues",
+          "url": "https://github.com/Stooa/Stooa/issues/186",
+          "observedAt": "2026-12-01T03:09:09.567359+00:00",
+          "verified": true,
+          "claim": "Dependency Dashboard"
+        },
+        {
+          "kind": "public_problem_observation",
+          "source": "github-issues",
+          "url": "https://github.com/sneat-co/sportius/issues/27",
+          "observedAt": "2026-12-01T03:09:09.567361+00:00",
           "verified": true,
           "claim": "Dependency Dashboard"
         }
@@ -113,18 +107,56 @@
         {
           "kind": "public_problem_observation",
           "source": "github-issues",
-          "url": "https://github.com/DeviousDevv303/forgeclaw/issues/235",
-          "observedAt": "2026-11-30T08:58:42.894041+00:00",
+          "url": "https://github.com/StegVerse-Labs/.github/issues/3443",
+          "observedAt": "2026-12-01T03:09:10.878915+00:00",
           "verified": true,
-          "claim": "Muse <-> Claude working channel \u2014 Kalshi funds + reliability queue"
+          "claim": "[QUEUE] Claude"
         },
         {
           "kind": "public_problem_observation",
           "source": "github-issues",
-          "url": "https://github.com/StegVerse-Labs/.github/issues/3443",
-          "observedAt": "2026-11-30T08:58:42.894058+00:00",
+          "url": "https://github.com/DeviousDevv303/forgeclaw/issues/235",
+          "observedAt": "2026-12-01T03:09:10.878937+00:00",
           "verified": true,
-          "claim": "[QUEUE] Claude"
+          "claim": "Muse <-> Claude working channel \u2014 Kalshi funds + reliability queue"
+        }
+      ],
+      "guardrails": [
+        "proposal_is_not_verified_demand",
+        "research_must_define_customer_and_problem",
+        "no_build_before_product_gate"
+      ]
+    },
+    {
+      "id": "proposal:software-release-contract:001",
+      "topic": "software-release-contract",
+      "status": "PROPOSED_FOR_RESEARCH",
+      "regulated": false,
+      "upfrontCostUsd": 0,
+      "evidence": [
+        {
+          "kind": "public_problem_observation",
+          "source": "github-issues",
+          "url": "https://github.com/larbob1/emulard/issues/13",
+          "observedAt": "2026-12-01T03:09:11.574798+00:00",
+          "verified": true,
+          "claim": "[Coordination] Reliability \u2014 AI 3"
+        },
+        {
+          "kind": "public_problem_observation",
+          "source": "github-issues",
+          "url": "https://github.com/larbob1/emulard/issues/27",
+          "observedAt": "2026-12-01T03:09:11.574808+00:00",
+          "verified": true,
+          "claim": "[Coordination] Local runtime validation \u2014 AI 4"
+        },
+        {
+          "kind": "public_problem_observation",
+          "source": "github-issues",
+          "url": "https://github.com/larbob1/emulard/issues/11",
+          "observedAt": "2026-12-01T03:09:11.574810+00:00",
+          "verified": true,
+          "claim": "[Coordination] Memory \u2014 AI 1 / coordinator"
         }
       ],
       "guardrails": [
@@ -144,7 +176,7 @@
           "kind": "public_problem_observation",
           "source": "github-issues",
           "url": "https://github.com/bizzal70/itsalreadypriced/issues/1",
-          "observedAt": "2026-11-30T08:58:44.751536+00:00",
+          "observedAt": "2026-12-01T03:09:12.231141+00:00",
           "verified": true,
           "claim": "\ud83d\udd0e Daily content review \u2014 It's Already Priced \u2014 Blog + X"
         },
@@ -152,7 +184,7 @@
           "kind": "public_problem_observation",
           "source": "github-issues",
           "url": "https://github.com/bizzal70/Audit_User_Agent/issues/2",
-          "observedAt": "2026-11-30T08:58:44.751538+00:00",
+          "observedAt": "2026-12-01T03:09:12.231144+00:00",
           "verified": true,
           "claim": "\ud83e\udded Daily content opportunities"
         }
@@ -173,48 +205,18 @@
         {
           "kind": "public_problem_observation",
           "source": "github-issues",
-          "url": "https://github.com/surendra2304/FRIDAY-Universe/issues/2451",
-          "observedAt": "2026-11-30T08:58:46.089387+00:00",
+          "url": "https://github.com/smansfield635-create/smansfield635-create.github.io/issues/7163",
+          "observedAt": "2026-12-01T03:09:12.937496+00:00",
           "verified": true,
-          "claim": "FRIDAY Universe coordination hub \u2014 continued from #2045 (#2045 hit GitHub's 2500-comment limit)"
+          "claim": "Generosity Harvest \u2014 current continuation index (HELD; November 20, 2026)"
         },
         {
           "kind": "public_problem_observation",
           "source": "github-issues",
-          "url": "https://github.com/handfulofluck-lab/osra/issues/1206",
-          "observedAt": "2026-11-30T08:58:46.089408+00:00",
+          "url": "https://github.com/TheLaughingGod1986/orbit-with-ben/issues/1353",
+          "observedAt": "2026-12-01T03:09:12.937505+00:00",
           "verified": true,
-          "claim": "Team board (continued from #50, which hit GitHub's comment limit)"
-        }
-      ],
-      "guardrails": [
-        "proposal_is_not_verified_demand",
-        "research_must_define_customer_and_problem",
-        "no_build_before_product_gate"
-      ]
-    },
-    {
-      "id": "proposal:research-workflow:001",
-      "topic": "research-workflow",
-      "status": "PROPOSED_FOR_RESEARCH",
-      "regulated": false,
-      "upfrontCostUsd": 0,
-      "evidence": [
-        {
-          "kind": "public_problem_observation",
-          "source": "github-issues",
-          "url": "https://github.com/surendra2304/FRIDAY-Universe/issues/2451",
-          "observedAt": "2026-11-30T08:58:47.829623+00:00",
-          "verified": true,
-          "claim": "FRIDAY Universe coordination hub \u2014 continued from #2045 (#2045 hit GitHub's 2500-comment limit)"
-        },
-        {
-          "kind": "public_problem_observation",
-          "source": "github-issues",
-          "url": "https://github.com/handfulofluck-lab/osra/issues/1206",
-          "observedAt": "2026-11-30T08:58:47.829651+00:00",
-          "verified": true,
-          "claim": "Team board (continued from #50, which hit GitHub's comment limit)"
+          "claim": "Studio thread: November 2026 (cont. 2)"
         }
       ],
       "guardrails": [
@@ -233,24 +235,8 @@
         {
           "kind": "public_problem_observation",
           "source": "github-issues",
-          "url": "https://github.com/TheWitchAndPossum/witch-and-possum/issues/2",
-          "observedAt": "2026-11-30T08:58:48.670908+00:00",
-          "verified": true,
-          "claim": "Roadmap: Hearthside creative workspace, community cookbook, tabletop and creative-care tools"
-        },
-        {
-          "kind": "public_problem_observation",
-          "source": "github-issues",
-          "url": "https://github.com/TheWitchAndPossum/witch-and-possum/issues/3",
-          "observedAt": "2026-11-30T08:58:48.670911+00:00",
-          "verified": true,
-          "claim": "Roadmap: community publishing, creative drives, artist showcases and craft library"
-        },
-        {
-          "kind": "public_problem_observation",
-          "source": "github-issues",
           "url": "https://github.com/cgidzinski/Xendelta-Hub/issues/397",
-          "observedAt": "2026-11-30T08:58:48.670919+00:00",
+          "observedAt": "2026-12-01T03:09:14.926517+00:00",
           "verified": true,
           "claim": "XenKitchen: book covers, a bookshelf picker, and PDF export"
         },
@@ -258,7 +244,7 @@
           "kind": "public_problem_observation",
           "source": "github-issues",
           "url": "https://github.com/mealie-recipes/mealie/issues/1306",
-          "observedAt": "2026-11-30T08:58:48.670921+00:00",
+          "observedAt": "2026-12-01T03:09:14.926519+00:00",
           "verified": true,
           "claim": "[v1.0.0b] [Task] - Export Recipes and Cookbooks to PDF"
         },
@@ -266,7 +252,7 @@
           "kind": "public_problem_observation",
           "source": "github-issues",
           "url": "https://github.com/IamTugy/recipes/issues/21",
-          "observedAt": "2026-11-30T08:58:48.670924+00:00",
+          "observedAt": "2026-12-01T03:09:14.926523+00:00",
           "verified": true,
           "claim": "Cookbook/collection PDF export"
         },
@@ -274,7 +260,7 @@
           "kind": "public_problem_observation",
           "source": "github-issues",
           "url": "https://github.com/Benkendorfer/recipe-manager/issues/7",
-          "observedAt": "2026-11-30T08:58:48.670930+00:00",
+          "observedAt": "2026-12-01T03:09:14.926529+00:00",
           "verified": true,
           "claim": "Import recipes from PDF files"
         },
@@ -282,7 +268,7 @@
           "kind": "public_problem_observation",
           "source": "github-issues",
           "url": "https://github.com/mathnauleau/commeat/issues/3",
-          "observedAt": "2026-11-30T08:58:48.670928+00:00",
+          "observedAt": "2026-12-01T03:09:14.926527+00:00",
           "verified": true,
           "claim": "Later: Print full cookbook PDF"
         },
@@ -290,7 +276,7 @@
           "kind": "public_problem_observation",
           "source": "github-issues",
           "url": "https://github.com/guevara/read-it-later/issues/7826",
-          "observedAt": "2026-11-30T08:58:48.670934+00:00",
+          "observedAt": "2026-12-01T03:09:14.926533+00:00",
           "verified": true,
           "claim": "Rust Language Cheat Sheet"
         },
@@ -298,7 +284,7 @@
           "kind": "public_problem_observation",
           "source": "github-issues",
           "url": "https://github.com/guevara/read-it-later/issues/7825",
-          "observedAt": "2026-11-30T08:58:48.670936+00:00",
+          "observedAt": "2026-12-01T03:09:14.926535+00:00",
           "verified": true,
           "claim": "Rust Language Cheat Sheet"
         },
@@ -306,7 +292,7 @@
           "kind": "public_problem_observation",
           "source": "github-issues",
           "url": "https://github.com/guevara/read-it-later/issues/7824",
-          "observedAt": "2026-11-30T08:58:48.670938+00:00",
+          "observedAt": "2026-12-01T03:09:14.926537+00:00",
           "verified": true,
           "claim": "Rust Language Cheat Sheet"
         }
