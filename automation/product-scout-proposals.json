@@ -1,38 +1,8 @@
 {
   "schema": "mint.product.scout.proposals.v1",
-  "generatedAt": "2026-12-02T03:31:39.619368+00:00",
+  "generatedAt": "2026-12-03T08:13:36.975501+00:00",
   "semantics": "RESEARCH_PROPOSALS_NOT_PRODUCT_CANDIDATES",
   "proposals": [
-    {
-      "id": "proposal:express-typescript:001",
-      "topic": "express-typescript",
-      "status": "PROPOSED_FOR_RESEARCH",
-      "regulated": false,
-      "upfrontCostUsd": 0,
-      "evidence": [
-        {
-          "kind": "public_problem_observation",
-          "source": "github-issues",
-          "url": "https://github.com/linqinghao/agents-radar/issues/284",
-          "observedAt": "2026-12-02T03:31:30.583147+00:00",
-          "verified": true,
-          "claim": "\ud83c\udfa8 Generative UI Ecosystem Digest 2026-12-01"
-        },
-        {
-          "kind": "public_problem_observation",
-          "source": "github-issues",
-          "url": "https://github.com/linqinghao/agents-radar/issues/274",
-          "observedAt": "2026-12-02T03:31:30.583167+00:00",
-          "verified": true,
-          "claim": "\ud83c\udfa8 Generative UI Ecosystem Digest 2026-11-26"
-        }
-      ],
-      "guardrails": [
-        "proposal_is_not_verified_demand",
-        "research_must_define_customer_and_problem",
-        "no_build_before_product_gate"
-      ]
-    },
     {
       "id": "proposal:express-auth:001",
       "topic": "express-auth",
@@ -43,24 +13,32 @@
         {
           "kind": "public_problem_observation",
           "source": "github-issues",
-          "url": "https://github.com/sneat-co/prioritarius/issues/1",
-          "observedAt": "2026-12-02T03:31:31.726243+00:00",
+          "url": "https://github.com/hmcts/nfdiv-frontend/issues/3049",
+          "observedAt": "2026-12-03T08:13:27.578237+00:00",
           "verified": true,
           "claim": "Dependency Dashboard"
         },
         {
           "kind": "public_problem_observation",
           "source": "github-issues",
-          "url": "https://github.com/sneat-co/calendarius/issues/9",
-          "observedAt": "2026-12-02T03:31:31.726244+00:00",
+          "url": "https://github.com/sneat-co/intouchios/issues/1",
+          "observedAt": "2026-12-03T08:13:27.578241+00:00",
           "verified": true,
           "claim": "Dependency Dashboard"
         },
         {
           "kind": "public_problem_observation",
           "source": "github-issues",
-          "url": "https://github.com/sneat-co/videostreaming/issues/1",
-          "observedAt": "2026-12-02T03:31:31.726248+00:00",
+          "url": "https://github.com/sneat-co/colivius/issues/12",
+          "observedAt": "2026-12-03T08:13:27.578242+00:00",
+          "verified": true,
+          "claim": "Dependency Dashboard"
+        },
+        {
+          "kind": "public_problem_observation",
+          "source": "github-issues",
+          "url": "https://github.com/sneat-co/sneat-club/issues/4",
+          "observedAt": "2026-12-03T08:13:27.578245+00:00",
           "verified": true,
           "claim": "Dependency Dashboard"
         },
@@ -68,47 +46,23 @@
           "kind": "public_problem_observation",
           "source": "github-issues",
           "url": "https://github.com/sneat-co/circleus/issues/1",
-          "observedAt": "2026-12-02T03:31:31.726251+00:00",
+          "observedAt": "2026-12-03T08:13:27.578246+00:00",
           "verified": true,
           "claim": "Dependency Dashboard"
         },
         {
           "kind": "public_problem_observation",
           "source": "github-issues",
-          "url": "https://github.com/sneat-co/eventius/issues/41",
-          "observedAt": "2026-12-02T03:31:31.726253+00:00",
+          "url": "https://github.com/sneat-co/togethered/issues/3",
+          "observedAt": "2026-12-03T08:13:27.578248+00:00",
           "verified": true,
           "claim": "Dependency Dashboard"
         },
         {
           "kind": "public_problem_observation",
           "source": "github-issues",
-          "url": "https://github.com/sneat-co/sportius/issues/27",
-          "observedAt": "2026-12-02T03:31:31.726254+00:00",
-          "verified": true,
-          "claim": "Dependency Dashboard"
-        },
-        {
-          "kind": "public_problem_observation",
-          "source": "github-issues",
-          "url": "https://github.com/hmcts/nfdiv-frontend/issues/3049",
-          "observedAt": "2026-12-02T03:31:31.726255+00:00",
-          "verified": true,
-          "claim": "Dependency Dashboard"
-        },
-        {
-          "kind": "public_problem_observation",
-          "source": "github-issues",
-          "url": "https://github.com/sneat-co/communitycentrum/issues/1",
-          "observedAt": "2026-12-02T03:31:31.726257+00:00",
-          "verified": true,
-          "claim": "Dependency Dashboard"
-        },
-        {
-          "kind": "public_problem_observation",
-          "source": "github-issues",
-          "url": "https://github.com/hmcts/wa-reporting-frontend/issues/11",
-          "observedAt": "2026-12-02T03:31:31.726259+00:00",
+          "url": "https://github.com/sneat-co/prioritarius/issues/1",
+          "observedAt": "2026-12-03T08:13:27.578253+00:00",
           "verified": true,
           "claim": "Dependency Dashboard"
         },
@@ -116,25 +70,47 @@
           "kind": "public_problem_observation",
           "source": "github-issues",
           "url": "https://github.com/sneat-co/sneat-ext-template/issues/17",
-          "observedAt": "2026-12-02T03:31:31.726261+00:00",
+          "observedAt": "2026-12-03T08:13:27.578254+00:00",
           "verified": true,
           "claim": "Dependency Dashboard"
         },
         {
           "kind": "public_problem_observation",
           "source": "github-issues",
-          "url": "https://github.com/hmcts/wa-task-batch-service/issues/87",
-          "observedAt": "2026-12-02T03:31:31.726262+00:00",
+          "url": "https://github.com/Stooa/Stooa/issues/186",
+          "observedAt": "2026-12-03T08:13:27.578255+00:00",
           "verified": true,
           "claim": "Dependency Dashboard"
+        }
+      ],
+      "guardrails": [
+        "proposal_is_not_verified_demand",
+        "research_must_define_customer_and_problem",
+        "no_build_before_product_gate"
+      ]
+    },
+    {
+      "id": "proposal:venture-economics:001",
+      "topic": "venture-economics",
+      "status": "PROPOSED_FOR_RESEARCH",
+      "regulated": false,
+      "upfrontCostUsd": 0,
+      "evidence": [
+        {
+          "kind": "public_problem_observation",
+          "source": "github-issues",
+          "url": "https://github.com/anthropics/claude-code/issues/38335",
+          "observedAt": "2026-12-03T08:13:28.456591+00:00",
+          "verified": true,
+          "claim": "[BUG] Claude Max plan session limits exhausted abnormally fast since March 23, 2026 (CLI usage)"
         },
         {
           "kind": "public_problem_observation",
           "source": "github-issues",
-          "url": "https://github.com/hmcts/sptribs-dss-update-case-web/issues/1",
-          "observedAt": "2026-12-02T03:31:31.726265+00:00",
+          "url": "https://github.com/anthropics/claude-code/issues/16157",
+          "observedAt": "2026-12-03T08:13:28.456595+00:00",
           "verified": true,
-          "claim": "Dependency Dashboard"
+          "claim": "[BUG] Instantly hitting usage limits with Max subscription"
         }
       ],
       "guardrails": [
@@ -154,7 +130,7 @@
           "kind": "public_problem_observation",
           "source": "github-issues",
           "url": "https://github.com/kingimann/OkaySpaceGameEngine/issues/422",
-          "observedAt": "2026-12-02T03:31:33.564417+00:00",
+          "observedAt": "2026-12-03T08:13:29.731275+00:00",
           "verified": true,
           "claim": "\ud83d\udcac Claude \u2194 Grok coordination"
         },
@@ -162,7 +138,7 @@
           "kind": "public_problem_observation",
           "source": "github-issues",
           "url": "https://github.com/StegVerse-Labs/.github/issues/3443",
-          "observedAt": "2026-12-02T03:31:33.564438+00:00",
+          "observedAt": "2026-12-03T08:13:29.731282+00:00",
           "verified": true,
           "claim": "[QUEUE] Claude"
         },
@@ -170,9 +146,47 @@
           "kind": "public_problem_observation",
           "source": "github-issues",
           "url": "https://github.com/DeviousDevv303/forgeclaw/issues/235",
-          "observedAt": "2026-12-02T03:31:33.564424+00:00",
+          "observedAt": "2026-12-03T08:13:29.731295+00:00",
           "verified": true,
           "claim": "Muse <-> Claude working channel \u2014 Kalshi funds + reliability queue"
+        }
+      ],
+      "guardrails": [
+        "proposal_is_not_verified_demand",
+        "research_must_define_customer_and_problem",
+        "no_build_before_product_gate"
+      ]
+    },
+    {
+      "id": "proposal:software-release-contract:001",
+      "topic": "software-release-contract",
+      "status": "PROPOSED_FOR_RESEARCH",
+      "regulated": false,
+      "upfrontCostUsd": 0,
+      "evidence": [
+        {
+          "kind": "public_problem_observation",
+          "source": "github-issues",
+          "url": "https://github.com/OptimumAF/Circadian-Predictive-Coding/issues/18",
+          "observedAt": "2026-12-03T08:13:31.376650+00:00",
+          "verified": true,
+          "claim": "Circadian project tracker \u2014 active work, roadmap and agent progress"
+        },
+        {
+          "kind": "public_problem_observation",
+          "source": "github-issues",
+          "url": "https://github.com/xiaoyxue/chr/issues/237",
+          "observedAt": "2026-12-03T08:13:31.376667+00:00",
+          "verified": true,
+          "claim": "[tracking] Project status, active work and open issues (part 4)"
+        },
+        {
+          "kind": "public_problem_observation",
+          "source": "github-issues",
+          "url": "https://github.com/mit-pdos/etcd-grove/issues/8",
+          "observedAt": "2026-12-03T08:13:31.376651+00:00",
+          "verified": true,
+          "claim": "How we coordinate concurrent work: claim issues"
         }
       ],
       "guardrails": [
@@ -192,7 +206,7 @@
           "kind": "public_problem_observation",
           "source": "github-issues",
           "url": "https://github.com/cgidzinski/Xendelta-Hub/issues/397",
-          "observedAt": "2026-12-02T03:31:39.216485+00:00",
+          "observedAt": "2026-12-03T08:13:36.553122+00:00",
           "verified": true,
           "claim": "XenKitchen: book covers, a bookshelf picker, and PDF export"
         },
@@ -200,7 +214,7 @@
           "kind": "public_problem_observation",
           "source": "github-issues",
           "url": "https://github.com/mealie-recipes/mealie/issues/1306",
-          "observedAt": "2026-12-02T03:31:39.216487+00:00",
+          "observedAt": "2026-12-03T08:13:36.553123+00:00",
           "verified": true,
           "claim": "[v1.0.0b] [Task] - Export Recipes and Cookbooks to PDF"
         },
@@ -208,7 +222,7 @@
           "kind": "public_problem_observation",
           "source": "github-issues",
           "url": "https://github.com/IamTugy/recipes/issues/21",
-          "observedAt": "2026-12-02T03:31:39.216490+00:00",
+          "observedAt": "2026-12-03T08:13:36.553127+00:00",
           "verified": true,
           "claim": "Cookbook/collection PDF export"
         },
@@ -216,7 +230,7 @@
           "kind": "public_problem_observation",
           "source": "github-issues",
           "url": "https://github.com/Benkendorfer/recipe-manager/issues/7",
-          "observedAt": "2026-12-02T03:31:39.216494+00:00",
+          "observedAt": "2026-12-03T08:13:36.553131+00:00",
           "verified": true,
           "claim": "Import recipes from PDF files"
         },
@@ -224,7 +238,7 @@
           "kind": "public_problem_observation",
           "source": "github-issues",
           "url": "https://github.com/mathnauleau/commeat/issues/3",
-          "observedAt": "2026-12-02T03:31:39.216493+00:00",
+          "observedAt": "2026-12-03T08:13:36.553130+00:00",
           "verified": true,
           "claim": "Later: Print full cookbook PDF"
         },
@@ -232,7 +246,7 @@
           "kind": "public_problem_observation",
           "source": "github-issues",
           "url": "https://github.com/guevara/read-it-later/issues/7826",
-          "observedAt": "2026-12-02T03:31:39.216497+00:00",
+          "observedAt": "2026-12-03T08:13:36.553134+00:00",
           "verified": true,
           "claim": "Rust Language Cheat Sheet"
         },
@@ -240,7 +254,7 @@
           "kind": "public_problem_observation",
           "source": "github-issues",
           "url": "https://github.com/guevara/read-it-later/issues/7825",
-          "observedAt": "2026-12-02T03:31:39.216498+00:00",
+          "observedAt": "2026-12-03T08:13:36.553135+00:00",
           "verified": true,
           "claim": "Rust Language Cheat Sheet"
         },
@@ -248,7 +262,7 @@
           "kind": "public_problem_observation",
           "source": "github-issues",
           "url": "https://github.com/guevara/read-it-later/issues/7824",
-          "observedAt": "2026-12-02T03:31:39.216500+00:00",
+          "observedAt": "2026-12-03T08:13:36.553137+00:00",
           "verified": true,
           "claim": "Rust Language Cheat Sheet"
         }
