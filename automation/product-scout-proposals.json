@@ -1,6 +1,6 @@
 {
   "schema": "mint.product.scout.proposals.v1",
-  "generatedAt": "2026-12-08T02:35:43.662692+00:00",
+  "generatedAt": "2026-12-08T19:02:58.615044+00:00",
   "semantics": "RESEARCH_PROPOSALS_NOT_PRODUCT_CANDIDATES",
   "proposals": [
     {
@@ -14,7 +14,7 @@
           "kind": "public_problem_observation",
           "source": "github-issues",
           "url": "https://github.com/linqinghao/agents-radar/issues/274",
-          "observedAt": "2026-12-08T02:35:33.763859+00:00",
+          "observedAt": "2026-12-08T19:02:45.172617+00:00",
           "verified": true,
           "claim": "\ud83c\udfa8 Generative UI Ecosystem Digest 2026-11-26"
         },
@@ -22,7 +22,7 @@
           "kind": "public_problem_observation",
           "source": "github-issues",
           "url": "https://github.com/linqinghao/agents-radar/issues/284",
-          "observedAt": "2026-12-08T02:35:33.763862+00:00",
+          "observedAt": "2026-12-08T19:02:45.172623+00:00",
           "verified": true,
           "claim": "\ud83c\udfa8 Generative UI Ecosystem Digest 2026-12-01"
         }
@@ -43,74 +43,120 @@
         {
           "kind": "public_problem_observation",
           "source": "github-issues",
-          "url": "https://github.com/sneat-co/sneat-ext-template/issues/17",
-          "observedAt": "2026-12-08T02:35:35.911152+00:00",
+          "url": "https://github.com/hmcts/nfdiv-frontend/issues/3049",
+          "observedAt": "2026-12-08T19:02:47.375679+00:00",
           "verified": true,
           "claim": "Dependency Dashboard"
         },
         {
           "kind": "public_problem_observation",
           "source": "github-issues",
-          "url": "https://github.com/sneat-co/top7/issues/2",
-          "observedAt": "2026-12-08T02:35:35.911161+00:00",
+          "url": "https://github.com/sneat-co/prioritarius/issues/1",
+          "observedAt": "2026-12-08T19:02:47.375699+00:00",
           "verified": true,
           "claim": "Dependency Dashboard"
         },
         {
           "kind": "public_problem_observation",
           "source": "github-issues",
-          "url": "https://github.com/sneat-co/videostreaming/issues/1",
-          "observedAt": "2026-12-08T02:35:35.911166+00:00",
+          "url": "https://github.com/hmcts/rpts-frontend/issues/13",
+          "observedAt": "2026-12-08T19:02:47.375708+00:00",
           "verified": true,
           "claim": "Dependency Dashboard"
         },
         {
           "kind": "public_problem_observation",
           "source": "github-issues",
-          "url": "https://github.com/sneat-co/sportius/issues/27",
-          "observedAt": "2026-12-08T02:35:35.911167+00:00",
+          "url": "https://github.com/sneat-co/qnastage/issues/2",
+          "observedAt": "2026-12-08T19:02:47.375717+00:00",
           "verified": true,
           "claim": "Dependency Dashboard"
         },
         {
           "kind": "public_problem_observation",
           "source": "github-issues",
-          "url": "https://github.com/PlayGrifball/GrifballWebApp/issues/81",
-          "observedAt": "2026-12-08T02:35:35.911172+00:00",
+          "url": "https://github.com/dto-btn/ssc-assistant/issues/990",
+          "observedAt": "2026-12-08T19:02:47.375719+00:00",
           "verified": true,
           "claim": "Dependency Dashboard"
         },
         {
           "kind": "public_problem_observation",
           "source": "github-issues",
-          "url": "https://github.com/sneat-co/intouchios/issues/1",
-          "observedAt": "2026-12-08T02:35:35.911173+00:00",
+          "url": "https://github.com/hmcts/pcs-frontend/issues/10",
+          "observedAt": "2026-12-08T19:02:47.375733+00:00",
           "verified": true,
           "claim": "Dependency Dashboard"
+        }
+      ],
+      "guardrails": [
+        "proposal_is_not_verified_demand",
+        "research_must_define_customer_and_problem",
+        "no_build_before_product_gate"
+      ]
+    },
+    {
+      "id": "proposal:venture-economics:001",
+      "topic": "venture-economics",
+      "status": "PROPOSED_FOR_RESEARCH",
+      "regulated": false,
+      "upfrontCostUsd": 0,
+      "evidence": [
+        {
+          "kind": "public_problem_observation",
+          "source": "github-issues",
+          "url": "https://github.com/YehorBabenko88/math/issues/153",
+          "observedAt": "2026-12-08T19:02:48.907100+00:00",
+          "verified": true,
+          "claim": "MATH UNIVERSE \u2014 ROUND 01 \u2014 AGENT K \u2014 Proof engine"
         },
         {
           "kind": "public_problem_observation",
           "source": "github-issues",
-          "url": "https://github.com/Pixel-Eucaristico/DOMUS/issues/25",
-          "observedAt": "2026-12-08T02:35:35.911175+00:00",
+          "url": "https://github.com/YehorBabenko88/math/issues/165",
+          "observedAt": "2026-12-08T19:02:48.907102+00:00",
           "verified": true,
-          "claim": "Dependency Dashboard"
+          "claim": "MATH UNIVERSE \u2014 ROUND 01 \u2014 AGENT W \u2014 Scientific literature"
         },
         {
           "kind": "public_problem_observation",
           "source": "github-issues",
-          "url": "https://github.com/sneat-co/calendarius/issues/9",
-          "observedAt": "2026-12-08T02:35:35.911176+00:00",
+          "url": "https://github.com/YehorBabenko88/math/issues/154",
+          "observedAt": "2026-12-08T19:02:48.907104+00:00",
           "verified": true,
-          "claim": "Dependency Dashboard"
+          "claim": "MATH UNIVERSE \u2014 ROUND 01 \u2014 AGENT L \u2014 Experiment engine"
         },
         {
           "kind": "public_problem_observation",
           "source": "github-issues",
-          "url": "https://github.com/hmcts/juror-er-portal/issues/1",
-          "observedAt": "2026-12-08T02:35:35.911180+00:00",
+          "url": "https://github.com/YehorBabenko88/math/issues/144",
+          "observedAt": "2026-12-08T19:02:48.907119+00:00",
           "verified": true,
-          "claim": "Dependency Dashboard"
+          "claim": "MATH UNIVERSE \u2014 ROUND 01 \u2014 AGENT B \u2014 Grid data contracts"
+        },
+        {
+          "kind": "public_problem_observation",
+          "source": "github-issues",
+          "url": "https://github.com/YehorBabenko88/math/issues/143",
+          "observedAt": "2026-12-08T19:02:48.907128+00:00",
+          "verified": true,
+          "claim": "MATH UNIVERSE \u2014 ROUND 01 \u2014 AGENT A \u2014 Architecture & SDK"
+        },
+        {
+          "kind": "public_problem_observation",
+          "source": "github-issues",
+          "url": "https://github.com/YehorBabenko88/math/issues/155",
+          "observedAt": "2026-12-08T19:02:48.907134+00:00",
+          "verified": true,
+          "claim": "MATH UNIVERSE \u2014 ROUND 01 \u2014 AGENT M \u2014 Method router"
+        },
+        {
+          "kind": "public_problem_observation",
+          "source": "github-issues",
+          "url": "https://github.com/YehorBabenko88/math/issues/152",
+          "observedAt": "2026-12-08T19:02:48.907149+00:00",
+          "verified": true,
+          "claim": "MATH UNIVERSE \u2014 ROUND 01 \u2014 AGENT J \u2014 Discovery engine"
         }
       ],
       "guardrails": [
@@ -129,126 +175,18 @@
         {
           "kind": "public_problem_observation",
           "source": "github-issues",
-          "url": "https://github.com/autonomous-ai/lampOS/issues/9075",
-          "observedAt": "2026-12-08T02:35:38.828280+00:00",
+          "url": "https://github.com/brycejmurrin/f1-game/issues/1780",
+          "observedAt": "2026-12-08T19:02:52.604050+00:00",
           "verified": true,
-          "claim": "lampOS: the Queue (continued from #7814)"
+          "claim": "Board"
         },
         {
           "kind": "public_problem_observation",
           "source": "github-issues",
-          "url": "https://github.com/StegVerse-Labs/.github/issues/3446",
-          "observedAt": "2026-12-08T02:35:38.828283+00:00",
+          "url": "https://github.com/banodoco/astrid-dev/issues/2693",
+          "observedAt": "2026-12-08T19:02:52.604082+00:00",
           "verified": true,
-          "claim": "[QUEUE] Kimi"
-        }
-      ],
-      "guardrails": [
-        "proposal_is_not_verified_demand",
-        "research_must_define_customer_and_problem",
-        "no_build_before_product_gate"
-      ]
-    },
-    {
-      "id": "proposal:evidence-packets:001",
-      "topic": "evidence-packets",
-      "status": "PROPOSED_FOR_RESEARCH",
-      "regulated": false,
-      "upfrontCostUsd": 0,
-      "evidence": [
-        {
-          "kind": "public_problem_observation",
-          "source": "github-issues",
-          "url": "https://github.com/autonomous-ai/lampOS/issues/9075",
-          "observedAt": "2026-12-08T02:35:40.732333+00:00",
-          "verified": true,
-          "claim": "lampOS: the Queue (continued from #7814)"
-        },
-        {
-          "kind": "public_problem_observation",
-          "source": "github-issues",
-          "url": "https://github.com/StegVerse-Labs/.github/issues/3446",
-          "observedAt": "2026-12-08T02:35:40.732337+00:00",
-          "verified": true,
-          "claim": "[QUEUE] Kimi"
-        }
-      ],
-      "guardrails": [
-        "proposal_is_not_verified_demand",
-        "research_must_define_customer_and_problem",
-        "no_build_before_product_gate"
-      ]
-    },
-    {
-      "id": "proposal:cookbook-export:001",
-      "topic": "cookbook-export",
-      "status": "PROPOSED_FOR_RESEARCH",
-      "regulated": false,
-      "upfrontCostUsd": 0,
-      "evidence": [
-        {
-          "kind": "public_problem_observation",
-          "source": "github-issues",
-          "url": "https://github.com/cgidzinski/Xendelta-Hub/issues/397",
-          "observedAt": "2026-12-08T02:35:43.251151+00:00",
-          "verified": true,
-          "claim": "XenKitchen: book covers, a bookshelf picker, and PDF export"
-        },
-        {
-          "kind": "public_problem_observation",
-          "source": "github-issues",
-          "url": "https://github.com/mealie-recipes/mealie/issues/1306",
-          "observedAt": "2026-12-08T02:35:43.251152+00:00",
-          "verified": true,
-          "claim": "[v1.0.0b] [Task] - Export Recipes and Cookbooks to PDF"
-        },
-        {
-          "kind": "public_problem_observation",
-          "source": "github-issues",
-          "url": "https://github.com/IamTugy/recipes/issues/21",
-          "observedAt": "2026-12-08T02:35:43.251155+00:00",
-          "verified": true,
-          "claim": "Cookbook/collection PDF export"
-        },
-        {
-          "kind": "public_problem_observation",
-          "source": "github-issues",
-          "url": "https://github.com/Benkendorfer/recipe-manager/issues/7",
-          "observedAt": "2026-12-08T02:35:43.251159+00:00",
-          "verified": true,
-          "claim": "Import recipes from PDF files"
-        },
-        {
-          "kind": "public_problem_observation",
-          "source": "github-issues",
-          "url": "https://github.com/mathnauleau/commeat/issues/3",
-          "observedAt": "2026-12-08T02:35:43.251157+00:00",
-          "verified": true,
-          "claim": "Later: Print full cookbook PDF"
-        },
-        {
-          "kind": "public_problem_observation",
-          "source": "github-issues",
-          "url": "https://github.com/guevara/read-it-later/issues/7826",
-          "observedAt": "2026-12-08T02:35:43.251162+00:00",
-          "verified": true,
-          "claim": "Rust Language Cheat Sheet"
-        },
-        {
-          "kind": "public_problem_observation",
-          "source": "github-issues",
-          "url": "https://github.com/guevara/read-it-later/issues/7825",
-          "observedAt": "2026-12-08T02:35:43.251163+00:00",
-          "verified": true,
-          "claim": "Rust Language Cheat Sheet"
-        },
-        {
-          "kind": "public_problem_observation",
-          "source": "github-issues",
-          "url": "https://github.com/guevara/read-it-later/issues/7824",
-          "observedAt": "2026-12-08T02:35:43.251164+00:00",
-          "verified": true,
-          "claim": "Rust Language Cheat Sheet"
+          "claim": "board: lane core plan 38"
         }
       ],
       "guardrails": [
