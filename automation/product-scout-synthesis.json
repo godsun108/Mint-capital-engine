@@ -1,6 +1,6 @@
 {
   "schema": "mint.product.scout.synthesis.v1",
-  "generatedAt": "2026-12-10T03:36:51.320868+00:00",
+  "generatedAt": "2026-12-10T23:30:25.091594+00:00",
   "clusters": [
     {
       "topic": "express-typescript",
@@ -22,183 +22,108 @@
       "distinctSources": 20,
       "relatedPairs": [
         {
-          "a": "https://github.com/hmcts/rpts-frontend/issues/13",
-          "b": "https://github.com/hmcts/opal-frontend-common-node-lib/issues/3",
-          "similarity": 1.0
-        },
-        {
-          "a": "https://github.com/hmcts/rpts-frontend/issues/13",
-          "b": "https://github.com/sneat-co/videostreaming/issues/1",
-          "similarity": 1.0
-        },
-        {
-          "a": "https://github.com/hmcts/rpts-frontend/issues/13",
-          "b": "https://github.com/hmcts/nfdiv-frontend/issues/3049",
-          "similarity": 1.0
-        },
-        {
-          "a": "https://github.com/hmcts/rpts-frontend/issues/13",
-          "b": "https://github.com/Pixel-Eucaristico/DOMUS/issues/25",
-          "similarity": 1.0
-        },
-        {
-          "a": "https://github.com/hmcts/rpts-frontend/issues/13",
-          "b": "https://github.com/sneat-co/sneat-ext-template/issues/17",
-          "similarity": 1.0
-        },
-        {
-          "a": "https://github.com/hmcts/rpts-frontend/issues/13",
-          "b": "https://github.com/sneat-co/prioritarius/issues/1",
-          "similarity": 1.0
-        },
-        {
-          "a": "https://github.com/hmcts/rpts-frontend/issues/13",
+          "a": "https://github.com/sneat-co/togethered/issues/3",
           "b": "https://github.com/sneat-co/sportius/issues/27",
           "similarity": 1.0
         },
         {
-          "a": "https://github.com/hmcts/rpts-frontend/issues/13",
-          "b": "https://github.com/PlayGrifball/GrifballWebApp/issues/81",
+          "a": "https://github.com/sneat-co/togethered/issues/3",
+          "b": "https://github.com/sneat-co/qnastage/issues/2",
           "similarity": 1.0
         },
         {
-          "a": "https://github.com/hmcts/opal-frontend-common-node-lib/issues/3",
-          "b": "https://github.com/sneat-co/videostreaming/issues/1",
+          "a": "https://github.com/sneat-co/togethered/issues/3",
+          "b": "https://github.com/hmcts/fact-frontend/issues/772",
           "similarity": 1.0
         },
         {
-          "a": "https://github.com/hmcts/opal-frontend-common-node-lib/issues/3",
-          "b": "https://github.com/hmcts/nfdiv-frontend/issues/3049",
+          "a": "https://github.com/sneat-co/togethered/issues/3",
+          "b": "https://github.com/mitodl/mitxpro/issues/2711",
           "similarity": 1.0
         },
         {
-          "a": "https://github.com/hmcts/opal-frontend-common-node-lib/issues/3",
-          "b": "https://github.com/Pixel-Eucaristico/DOMUS/issues/25",
+          "a": "https://github.com/sneat-co/togethered/issues/3",
+          "b": "https://github.com/hmcts/sptribs-dss-update-case-web/issues/1",
           "similarity": 1.0
         },
         {
-          "a": "https://github.com/hmcts/opal-frontend-common-node-lib/issues/3",
-          "b": "https://github.com/sneat-co/sneat-ext-template/issues/17",
-          "similarity": 1.0
-        },
-        {
-          "a": "https://github.com/hmcts/opal-frontend-common-node-lib/issues/3",
-          "b": "https://github.com/sneat-co/prioritarius/issues/1",
-          "similarity": 1.0
-        },
-        {
-          "a": "https://github.com/hmcts/opal-frontend-common-node-lib/issues/3",
-          "b": "https://github.com/sneat-co/sportius/issues/27",
-          "similarity": 1.0
-        },
-        {
-          "a": "https://github.com/hmcts/opal-frontend-common-node-lib/issues/3",
-          "b": "https://github.com/PlayGrifball/GrifballWebApp/issues/81",
-          "similarity": 1.0
-        },
-        {
-          "a": "https://github.com/sneat-co/videostreaming/issues/1",
-          "b": "https://github.com/hmcts/nfdiv-frontend/issues/3049",
-          "similarity": 1.0
-        },
-        {
-          "a": "https://github.com/sneat-co/videostreaming/issues/1",
-          "b": "https://github.com/Pixel-Eucaristico/DOMUS/issues/25",
-          "similarity": 1.0
-        },
-        {
-          "a": "https://github.com/sneat-co/videostreaming/issues/1",
-          "b": "https://github.com/sneat-co/sneat-ext-template/issues/17",
-          "similarity": 1.0
-        },
-        {
-          "a": "https://github.com/sneat-co/videostreaming/issues/1",
-          "b": "https://github.com/sneat-co/prioritarius/issues/1",
-          "similarity": 1.0
-        },
-        {
-          "a": "https://github.com/sneat-co/videostreaming/issues/1",
-          "b": "https://github.com/sneat-co/sportius/issues/27",
-          "similarity": 1.0
-        },
-        {
-          "a": "https://github.com/sneat-co/videostreaming/issues/1",
-          "b": "https://github.com/PlayGrifball/GrifballWebApp/issues/81",
-          "similarity": 1.0
-        },
-        {
-          "a": "https://github.com/hmcts/nfdiv-frontend/issues/3049",
-          "b": "https://github.com/Pixel-Eucaristico/DOMUS/issues/25",
-          "similarity": 1.0
-        },
-        {
-          "a": "https://github.com/hmcts/nfdiv-frontend/issues/3049",
-          "b": "https://github.com/sneat-co/sneat-ext-template/issues/17",
-          "similarity": 1.0
-        },
-        {
-          "a": "https://github.com/hmcts/nfdiv-frontend/issues/3049",
-          "b": "https://github.com/sneat-co/prioritarius/issues/1",
-          "similarity": 1.0
-        },
-        {
-          "a": "https://github.com/hmcts/nfdiv-frontend/issues/3049",
-          "b": "https://github.com/sneat-co/sportius/issues/27",
-          "similarity": 1.0
-        },
-        {
-          "a": "https://github.com/hmcts/nfdiv-frontend/issues/3049",
-          "b": "https://github.com/PlayGrifball/GrifballWebApp/issues/81",
-          "similarity": 1.0
-        },
-        {
-          "a": "https://github.com/Pixel-Eucaristico/DOMUS/issues/25",
-          "b": "https://github.com/sneat-co/sneat-ext-template/issues/17",
-          "similarity": 1.0
-        },
-        {
-          "a": "https://github.com/Pixel-Eucaristico/DOMUS/issues/25",
-          "b": "https://github.com/sneat-co/prioritarius/issues/1",
-          "similarity": 1.0
-        },
-        {
-          "a": "https://github.com/Pixel-Eucaristico/DOMUS/issues/25",
-          "b": "https://github.com/sneat-co/sportius/issues/27",
-          "similarity": 1.0
-        },
-        {
-          "a": "https://github.com/Pixel-Eucaristico/DOMUS/issues/25",
-          "b": "https://github.com/PlayGrifball/GrifballWebApp/issues/81",
-          "similarity": 1.0
-        },
-        {
-          "a": "https://github.com/sneat-co/sneat-ext-template/issues/17",
-          "b": "https://github.com/sneat-co/prioritarius/issues/1",
-          "similarity": 1.0
-        },
-        {
-          "a": "https://github.com/sneat-co/sneat-ext-template/issues/17",
-          "b": "https://github.com/sneat-co/sportius/issues/27",
-          "similarity": 1.0
-        },
-        {
-          "a": "https://github.com/sneat-co/sneat-ext-template/issues/17",
-          "b": "https://github.com/PlayGrifball/GrifballWebApp/issues/81",
-          "similarity": 1.0
-        },
-        {
-          "a": "https://github.com/sneat-co/prioritarius/issues/1",
-          "b": "https://github.com/sneat-co/sportius/issues/27",
-          "similarity": 1.0
-        },
-        {
-          "a": "https://github.com/sneat-co/prioritarius/issues/1",
-          "b": "https://github.com/PlayGrifball/GrifballWebApp/issues/81",
+          "a": "https://github.com/sneat-co/togethered/issues/3",
+          "b": "https://github.com/commercetools/merchant-center-application-kit/issues/2351",
           "similarity": 1.0
         },
         {
           "a": "https://github.com/sneat-co/sportius/issues/27",
-          "b": "https://github.com/PlayGrifball/GrifballWebApp/issues/81",
+          "b": "https://github.com/sneat-co/qnastage/issues/2",
+          "similarity": 1.0
+        },
+        {
+          "a": "https://github.com/sneat-co/sportius/issues/27",
+          "b": "https://github.com/hmcts/fact-frontend/issues/772",
+          "similarity": 1.0
+        },
+        {
+          "a": "https://github.com/sneat-co/sportius/issues/27",
+          "b": "https://github.com/mitodl/mitxpro/issues/2711",
+          "similarity": 1.0
+        },
+        {
+          "a": "https://github.com/sneat-co/sportius/issues/27",
+          "b": "https://github.com/hmcts/sptribs-dss-update-case-web/issues/1",
+          "similarity": 1.0
+        },
+        {
+          "a": "https://github.com/sneat-co/sportius/issues/27",
+          "b": "https://github.com/commercetools/merchant-center-application-kit/issues/2351",
+          "similarity": 1.0
+        },
+        {
+          "a": "https://github.com/sneat-co/qnastage/issues/2",
+          "b": "https://github.com/hmcts/fact-frontend/issues/772",
+          "similarity": 1.0
+        },
+        {
+          "a": "https://github.com/sneat-co/qnastage/issues/2",
+          "b": "https://github.com/mitodl/mitxpro/issues/2711",
+          "similarity": 1.0
+        },
+        {
+          "a": "https://github.com/sneat-co/qnastage/issues/2",
+          "b": "https://github.com/hmcts/sptribs-dss-update-case-web/issues/1",
+          "similarity": 1.0
+        },
+        {
+          "a": "https://github.com/sneat-co/qnastage/issues/2",
+          "b": "https://github.com/commercetools/merchant-center-application-kit/issues/2351",
+          "similarity": 1.0
+        },
+        {
+          "a": "https://github.com/hmcts/fact-frontend/issues/772",
+          "b": "https://github.com/mitodl/mitxpro/issues/2711",
+          "similarity": 1.0
+        },
+        {
+          "a": "https://github.com/hmcts/fact-frontend/issues/772",
+          "b": "https://github.com/hmcts/sptribs-dss-update-case-web/issues/1",
+          "similarity": 1.0
+        },
+        {
+          "a": "https://github.com/hmcts/fact-frontend/issues/772",
+          "b": "https://github.com/commercetools/merchant-center-application-kit/issues/2351",
+          "similarity": 1.0
+        },
+        {
+          "a": "https://github.com/mitodl/mitxpro/issues/2711",
+          "b": "https://github.com/hmcts/sptribs-dss-update-case-web/issues/1",
+          "similarity": 1.0
+        },
+        {
+          "a": "https://github.com/mitodl/mitxpro/issues/2711",
+          "b": "https://github.com/commercetools/merchant-center-application-kit/issues/2351",
+          "similarity": 1.0
+        },
+        {
+          "a": "https://github.com/hmcts/sptribs-dss-update-case-web/issues/1",
+          "b": "https://github.com/commercetools/merchant-center-application-kit/issues/2351",
           "similarity": 1.0
         }
       ],
@@ -209,22 +134,22 @@
       "topic": "venture-economics",
       "observationCount": 20,
       "distinctSources": 20,
-      "relatedPairs": [],
-      "promotionEligible": false,
+      "relatedPairs": [
+        {
+          "a": "https://github.com/arunakulat/dutchbay-epc-model/issues/1353",
+          "b": "https://github.com/LowcountryDigitalWorks/gas-engine/issues/31",
+          "similarity": 0.25
+        }
+      ],
+      "promotionEligible": true,
       "semantics": "SYNTHESIS_ONLY_RESEARCH_MUST_CHALLENGE"
     },
     {
       "topic": "procedural-assets",
       "observationCount": 20,
       "distinctSources": 20,
-      "relatedPairs": [
-        {
-          "a": "https://github.com/AIFreedomTrustFederation/www.aifreedomtrust.com/issues/82",
-          "b": "https://github.com/kingimann/OkaySpaceGameEngine/issues/422",
-          "similarity": 0.5
-        }
-      ],
-      "promotionEligible": true,
+      "relatedPairs": [],
+      "promotionEligible": false,
       "semantics": "SYNTHESIS_ONLY_RESEARCH_MUST_CHALLENGE"
     },
     {
@@ -233,9 +158,9 @@
       "distinctSources": 20,
       "relatedPairs": [
         {
-          "a": "https://github.com/autonomous-ai/lampOS/issues/9075",
-          "b": "https://github.com/StegVerse-Labs/.github/issues/3450",
-          "similarity": 0.2
+          "a": "https://github.com/arunakulat/dutchbay-epc-model/issues/1353",
+          "b": "https://github.com/LowcountryDigitalWorks/gas-engine/issues/31",
+          "similarity": 0.25
         }
       ],
       "promotionEligible": true,
@@ -269,92 +194,22 @@
       "topic": "research-workflow",
       "observationCount": 20,
       "distinctSources": 20,
-      "relatedPairs": [],
-      "promotionEligible": false,
+      "relatedPairs": [
+        {
+          "a": "https://github.com/arunakulat/dutchbay-epc-model/issues/1353",
+          "b": "https://github.com/LowcountryDigitalWorks/gas-engine/issues/31",
+          "similarity": 0.25
+        }
+      ],
+      "promotionEligible": true,
       "semantics": "SYNTHESIS_ONLY_RESEARCH_MUST_CHALLENGE"
     },
     {
       "topic": "cookbook-export",
-      "observationCount": 19,
-      "distinctSources": 19,
-      "relatedPairs": [
-        {
-          "a": "https://github.com/Antonfsp/Recettes/issues/17",
-          "b": "https://github.com/8-prime/Tasky/issues/32",
-          "similarity": 0.2
-        },
-        {
-          "a": "https://github.com/Antonfsp/Recettes/issues/17",
-          "b": "https://github.com/mealie-recipes/mealie/issues/1306",
-          "similarity": 0.2
-        },
-        {
-          "a": "https://github.com/8-prime/Tasky/issues/32",
-          "b": "https://github.com/cgidzinski/Xendelta-Hub/issues/397",
-          "similarity": 0.182
-        },
-        {
-          "a": "https://github.com/8-prime/Tasky/issues/32",
-          "b": "https://github.com/mealie-recipes/mealie/issues/1306",
-          "similarity": 0.333
-        },
-        {
-          "a": "https://github.com/8-prime/Tasky/issues/32",
-          "b": "https://github.com/IamTugy/recipes/issues/21",
-          "similarity": 0.429
-        },
-        {
-          "a": "https://github.com/8-prime/Tasky/issues/32",
-          "b": "https://github.com/mathnauleau/commeat/issues/3",
-          "similarity": 0.222
-        },
-        {
-          "a": "https://github.com/8-prime/Tasky/issues/32",
-          "b": "https://github.com/Benkendorfer/recipe-manager/issues/7",
-          "similarity": 0.25
-        },
-        {
-          "a": "https://github.com/cgidzinski/Xendelta-Hub/issues/397",
-          "b": "https://github.com/mealie-recipes/mealie/issues/1306",
-          "similarity": 0.182
-        },
-        {
-          "a": "https://github.com/cgidzinski/Xendelta-Hub/issues/397",
-          "b": "https://github.com/IamTugy/recipes/issues/21",
-          "similarity": 0.222
-        },
-        {
-          "a": "https://github.com/mealie-recipes/mealie/issues/1306",
-          "b": "https://github.com/IamTugy/recipes/issues/21",
-          "similarity": 0.25
-        },
-        {
-          "a": "https://github.com/mealie-recipes/mealie/issues/1306",
-          "b": "https://github.com/Benkendorfer/recipe-manager/issues/7",
-          "similarity": 0.25
-        },
-        {
-          "a": "https://github.com/IamTugy/recipes/issues/21",
-          "b": "https://github.com/mathnauleau/commeat/issues/3",
-          "similarity": 0.286
-        },
-        {
-          "a": "https://github.com/guevara/read-it-later/issues/7826",
-          "b": "https://github.com/guevara/read-it-later/issues/7825",
-          "similarity": 1.0
-        },
-        {
-          "a": "https://github.com/guevara/read-it-later/issues/7826",
-          "b": "https://github.com/guevara/read-it-later/issues/7824",
-          "similarity": 1.0
-        },
-        {
-          "a": "https://github.com/guevara/read-it-later/issues/7825",
-          "b": "https://github.com/guevara/read-it-later/issues/7824",
-          "similarity": 1.0
-        }
-      ],
-      "promotionEligible": true,
+      "observationCount": 0,
+      "distinctSources": 0,
+      "relatedPairs": [],
+      "promotionEligible": false,
       "semantics": "SYNTHESIS_ONLY_RESEARCH_MUST_CHALLENGE"
     },
     {
