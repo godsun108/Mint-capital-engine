@@ -1,11 +1,11 @@
 {
   "schema": "mint.product.scout.proposals.v1",
-  "generatedAt": "2026-12-13T04:53:50.680468+00:00",
+  "generatedAt": "2026-12-13T22:14:00.416482+00:00",
   "semantics": "RESEARCH_PROPOSALS_NOT_PRODUCT_CANDIDATES",
   "proposals": [
     {
-      "id": "proposal:express-auth:001",
-      "topic": "express-auth",
+      "id": "proposal:research-workflow:001",
+      "topic": "research-workflow",
       "status": "PROPOSED_FOR_RESEARCH",
       "regulated": false,
       "upfrontCostUsd": 0,
@@ -13,96 +13,18 @@
         {
           "kind": "public_problem_observation",
           "source": "github-issues",
-          "url": "https://github.com/hmcts/nfdiv-frontend/issues/3049",
-          "observedAt": "2026-12-13T04:53:44.175267+00:00",
+          "url": "https://github.com/d6g8k5htny-coder/main/issues/819",
+          "observedAt": "2026-12-13T22:13:59.536202+00:00",
           "verified": true,
-          "claim": "Dependency Dashboard"
+          "claim": "Agent Message Board (continued from #738)"
         },
         {
           "kind": "public_problem_observation",
           "source": "github-issues",
-          "url": "https://github.com/sneat-co/top7/issues/2",
-          "observedAt": "2026-12-13T04:53:44.175292+00:00",
+          "url": "https://github.com/brycejmurrin/f1-game/issues/1780",
+          "observedAt": "2026-12-13T22:13:59.536204+00:00",
           "verified": true,
-          "claim": "Dependency Dashboard"
-        },
-        {
-          "kind": "public_problem_observation",
-          "source": "github-issues",
-          "url": "https://github.com/hmcts/juror-er-portal/issues/1",
-          "observedAt": "2026-12-13T04:53:44.175309+00:00",
-          "verified": true,
-          "claim": "Dependency Dashboard"
-        },
-        {
-          "kind": "public_problem_observation",
-          "source": "github-issues",
-          "url": "https://github.com/sneat-co/qnastage/issues/2",
-          "observedAt": "2026-12-13T04:53:44.175312+00:00",
-          "verified": true,
-          "claim": "Dependency Dashboard"
-        },
-        {
-          "kind": "public_problem_observation",
-          "source": "github-issues",
-          "url": "https://github.com/hmcts/cath-service/issues/3",
-          "observedAt": "2026-12-13T04:53:44.175320+00:00",
-          "verified": true,
-          "claim": "Dependency Dashboard"
-        },
-        {
-          "kind": "public_problem_observation",
-          "source": "github-issues",
-          "url": "https://github.com/hmcts/fact-frontend/issues/772",
-          "observedAt": "2026-12-13T04:53:44.175328+00:00",
-          "verified": true,
-          "claim": "Dependency Dashboard"
-        },
-        {
-          "kind": "public_problem_observation",
-          "source": "github-issues",
-          "url": "https://github.com/aisecnomad/Nexus-TatarusGate/issues/1",
-          "observedAt": "2026-12-13T04:53:44.175294+00:00",
-          "verified": true,
-          "claim": "Coordination Merge Ledger (CML)"
-        },
-        {
-          "kind": "public_problem_observation",
-          "source": "github-issues",
-          "url": "https://github.com/AIFreedomTrustFederation/www.aifreedomtrust.com/issues/98",
-          "observedAt": "2026-12-13T04:53:44.175317+00:00",
-          "verified": true,
-          "claim": "ALO\u2019ha Federation Validator Ledger \u2014 V53 | PR receipts, coordination and main reconciliation"
-        }
-      ],
-      "guardrails": [
-        "proposal_is_not_verified_demand",
-        "research_must_define_customer_and_problem",
-        "no_build_before_product_gate"
-      ]
-    },
-    {
-      "id": "proposal:procedural-assets:001",
-      "topic": "procedural-assets",
-      "status": "PROPOSED_FOR_RESEARCH",
-      "regulated": false,
-      "upfrontCostUsd": 0,
-      "evidence": [
-        {
-          "kind": "public_problem_observation",
-          "source": "github-issues",
-          "url": "https://github.com/AIFreedomTrustFederation/www.aifreedomtrust.com/issues/82",
-          "observedAt": "2026-12-13T04:53:45.648672+00:00",
-          "verified": true,
-          "claim": "Claude \u2194 GPT coordination"
-        },
-        {
-          "kind": "public_problem_observation",
-          "source": "github-issues",
-          "url": "https://github.com/kingimann/OkaySpaceGameEngine/issues/422",
-          "observedAt": "2026-12-13T04:53:45.648697+00:00",
-          "verified": true,
-          "claim": "\ud83d\udcac Claude \u2194 Grok coordination"
+          "claim": "Board"
         }
       ],
       "guardrails": [
@@ -122,7 +44,7 @@
           "kind": "public_problem_observation",
           "source": "github-issues",
           "url": "https://github.com/Antonfsp/Recettes/issues/17",
-          "observedAt": "2026-12-13T04:53:50.135556+00:00",
+          "observedAt": "2026-12-13T22:14:00.100229+00:00",
           "verified": true,
           "claim": "Export Event Recipes as Printable A4 Handout Sheet"
         },
@@ -130,7 +52,7 @@
           "kind": "public_problem_observation",
           "source": "github-issues",
           "url": "https://github.com/8-prime/Tasky/issues/32",
-          "observedAt": "2026-12-13T04:53:50.135558+00:00",
+          "observedAt": "2026-12-13T22:14:00.100231+00:00",
           "verified": true,
           "claim": "Export recipes as PDF in a classic cookbook style"
         },
@@ -138,7 +60,7 @@
           "kind": "public_problem_observation",
           "source": "github-issues",
           "url": "https://github.com/mealie-recipes/mealie/issues/1306",
-          "observedAt": "2026-12-13T04:53:50.135568+00:00",
+          "observedAt": "2026-12-13T22:14:00.100241+00:00",
           "verified": true,
           "claim": "[v1.0.0b] [Task] - Export Recipes and Cookbooks to PDF"
         },
@@ -146,7 +68,7 @@
           "kind": "public_problem_observation",
           "source": "github-issues",
           "url": "https://github.com/cgidzinski/Xendelta-Hub/issues/397",
-          "observedAt": "2026-12-13T04:53:50.135567+00:00",
+          "observedAt": "2026-12-13T22:14:00.100240+00:00",
           "verified": true,
           "claim": "XenKitchen: book covers, a bookshelf picker, and PDF export"
         },
@@ -154,7 +76,7 @@
           "kind": "public_problem_observation",
           "source": "github-issues",
           "url": "https://github.com/IamTugy/recipes/issues/21",
-          "observedAt": "2026-12-13T04:53:50.135572+00:00",
+          "observedAt": "2026-12-13T22:14:00.100245+00:00",
           "verified": true,
           "claim": "Cookbook/collection PDF export"
         },
@@ -162,7 +84,7 @@
           "kind": "public_problem_observation",
           "source": "github-issues",
           "url": "https://github.com/mathnauleau/commeat/issues/3",
-          "observedAt": "2026-12-13T04:53:50.135575+00:00",
+          "observedAt": "2026-12-13T22:14:00.100248+00:00",
           "verified": true,
           "claim": "Later: Print full cookbook PDF"
         },
@@ -170,7 +92,7 @@
           "kind": "public_problem_observation",
           "source": "github-issues",
           "url": "https://github.com/Benkendorfer/recipe-manager/issues/7",
-          "observedAt": "2026-12-13T04:53:50.135585+00:00",
+          "observedAt": "2026-12-13T22:14:00.100250+00:00",
           "verified": true,
           "claim": "Import recipes from PDF files"
         },
@@ -178,7 +100,7 @@
           "kind": "public_problem_observation",
           "source": "github-issues",
           "url": "https://github.com/guevara/read-it-later/issues/7826",
-          "observedAt": "2026-12-13T04:53:50.135588+00:00",
+          "observedAt": "2026-12-13T22:14:00.100259+00:00",
           "verified": true,
           "claim": "Rust Language Cheat Sheet"
         },
@@ -186,7 +108,7 @@
           "kind": "public_problem_observation",
           "source": "github-issues",
           "url": "https://github.com/guevara/read-it-later/issues/7825",
-          "observedAt": "2026-12-13T04:53:50.135590+00:00",
+          "observedAt": "2026-12-13T22:14:00.100261+00:00",
           "verified": true,
           "claim": "Rust Language Cheat Sheet"
         },
@@ -194,7 +116,7 @@
           "kind": "public_problem_observation",
           "source": "github-issues",
           "url": "https://github.com/guevara/read-it-later/issues/7824",
-          "observedAt": "2026-12-13T04:53:50.135591+00:00",
+          "observedAt": "2026-12-13T22:14:00.100263+00:00",
           "verified": true,
           "claim": "Rust Language Cheat Sheet"
         }
