@@ -1,6 +1,6 @@
 {
   "schema": "mint.product.scout.proposals.v1",
-  "generatedAt": "2026-12-12T09:54:50.687264+00:00",
+  "generatedAt": "2026-12-13T04:53:50.680468+00:00",
   "semantics": "RESEARCH_PROPOSALS_NOT_PRODUCT_CANDIDATES",
   "proposals": [
     {
@@ -13,144 +13,66 @@
         {
           "kind": "public_problem_observation",
           "source": "github-issues",
-          "url": "https://github.com/commercetools/merchant-center-application-kit/issues/2351",
-          "observedAt": "2026-12-12T09:54:43.337616+00:00",
+          "url": "https://github.com/hmcts/nfdiv-frontend/issues/3049",
+          "observedAt": "2026-12-13T04:53:44.175267+00:00",
           "verified": true,
           "claim": "Dependency Dashboard"
         },
         {
           "kind": "public_problem_observation",
           "source": "github-issues",
-          "url": "https://github.com/hmcts/pre-portal/issues/1",
-          "observedAt": "2026-12-12T09:54:43.337620+00:00",
+          "url": "https://github.com/sneat-co/top7/issues/2",
+          "observedAt": "2026-12-13T04:53:44.175292+00:00",
           "verified": true,
           "claim": "Dependency Dashboard"
         },
         {
           "kind": "public_problem_observation",
           "source": "github-issues",
-          "url": "https://github.com/Meeovi/AlternateFramework/issues/4",
-          "observedAt": "2026-12-12T09:54:43.337621+00:00",
+          "url": "https://github.com/hmcts/juror-er-portal/issues/1",
+          "observedAt": "2026-12-13T04:53:44.175309+00:00",
           "verified": true,
           "claim": "Dependency Dashboard"
         },
         {
           "kind": "public_problem_observation",
           "source": "github-issues",
-          "url": "https://github.com/mitodl/mitxpro/issues/2711",
-          "observedAt": "2026-12-12T09:54:43.337625+00:00",
+          "url": "https://github.com/sneat-co/qnastage/issues/2",
+          "observedAt": "2026-12-13T04:53:44.175312+00:00",
           "verified": true,
           "claim": "Dependency Dashboard"
-        }
-      ],
-      "guardrails": [
-        "proposal_is_not_verified_demand",
-        "research_must_define_customer_and_problem",
-        "no_build_before_product_gate"
-      ]
-    },
-    {
-      "id": "proposal:venture-economics:001",
-      "topic": "venture-economics",
-      "status": "PROPOSED_FOR_RESEARCH",
-      "regulated": false,
-      "upfrontCostUsd": 0,
-      "evidence": [
-        {
-          "kind": "public_problem_observation",
-          "source": "github-issues",
-          "url": "https://github.com/YehorBabenko88/math/issues/161",
-          "observedAt": "2026-12-12T09:54:44.008905+00:00",
-          "verified": true,
-          "claim": "MATH UNIVERSE \u2014 ROUND 01 \u2014 AGENT S \u2014 Terminan research UI"
         },
         {
           "kind": "public_problem_observation",
           "source": "github-issues",
-          "url": "https://github.com/YehorBabenko88/math/issues/154",
-          "observedAt": "2026-12-12T09:54:44.008928+00:00",
+          "url": "https://github.com/hmcts/cath-service/issues/3",
+          "observedAt": "2026-12-13T04:53:44.175320+00:00",
           "verified": true,
-          "claim": "MATH UNIVERSE \u2014 ROUND 01 \u2014 AGENT L \u2014 Experiment engine"
+          "claim": "Dependency Dashboard"
         },
         {
           "kind": "public_problem_observation",
           "source": "github-issues",
-          "url": "https://github.com/YehorBabenko88/math/issues/143",
-          "observedAt": "2026-12-12T09:54:44.008931+00:00",
+          "url": "https://github.com/hmcts/fact-frontend/issues/772",
+          "observedAt": "2026-12-13T04:53:44.175328+00:00",
           "verified": true,
-          "claim": "MATH UNIVERSE \u2014 ROUND 01 \u2014 AGENT A \u2014 Architecture & SDK"
+          "claim": "Dependency Dashboard"
         },
         {
           "kind": "public_problem_observation",
           "source": "github-issues",
-          "url": "https://github.com/YehorBabenko88/math/issues/144",
-          "observedAt": "2026-12-12T09:54:44.008934+00:00",
+          "url": "https://github.com/aisecnomad/Nexus-TatarusGate/issues/1",
+          "observedAt": "2026-12-13T04:53:44.175294+00:00",
           "verified": true,
-          "claim": "MATH UNIVERSE \u2014 ROUND 01 \u2014 AGENT B \u2014 Grid data contracts"
+          "claim": "Coordination Merge Ledger (CML)"
         },
         {
           "kind": "public_problem_observation",
           "source": "github-issues",
-          "url": "https://github.com/YehorBabenko88/math/issues/142",
-          "observedAt": "2026-12-12T09:54:44.008935+00:00",
+          "url": "https://github.com/AIFreedomTrustFederation/www.aifreedomtrust.com/issues/98",
+          "observedAt": "2026-12-13T04:53:44.175317+00:00",
           "verified": true,
-          "claim": "MATH UNIVERSE \u2014 MASTER \u2014 Autonomous Scientific Research Engine"
-        },
-        {
-          "kind": "public_problem_observation",
-          "source": "github-issues",
-          "url": "https://github.com/YehorBabenko88/math/issues/165",
-          "observedAt": "2026-12-12T09:54:44.008937+00:00",
-          "verified": true,
-          "claim": "MATH UNIVERSE \u2014 ROUND 01 \u2014 AGENT W \u2014 Scientific literature"
-        },
-        {
-          "kind": "public_problem_observation",
-          "source": "github-issues",
-          "url": "https://github.com/YehorBabenko88/math/issues/153",
-          "observedAt": "2026-12-12T09:54:44.008938+00:00",
-          "verified": true,
-          "claim": "MATH UNIVERSE \u2014 ROUND 01 \u2014 AGENT K \u2014 Proof engine"
-        },
-        {
-          "kind": "public_problem_observation",
-          "source": "github-issues",
-          "url": "https://github.com/YehorBabenko88/math/issues/163",
-          "observedAt": "2026-12-12T09:54:44.008939+00:00",
-          "verified": true,
-          "claim": "MATH UNIVERSE \u2014 ROUND 01 \u2014 AGENT U \u2014 Independent mathematical QA"
-        },
-        {
-          "kind": "public_problem_observation",
-          "source": "github-issues",
-          "url": "https://github.com/YehorBabenko88/math/issues/162",
-          "observedAt": "2026-12-12T09:54:44.008940+00:00",
-          "verified": true,
-          "claim": "MATH UNIVERSE \u2014 ROUND 01 \u2014 AGENT T \u2014 Tester validation"
-        },
-        {
-          "kind": "public_problem_observation",
-          "source": "github-issues",
-          "url": "https://github.com/YehorBabenko88/math/issues/152",
-          "observedAt": "2026-12-12T09:54:44.008941+00:00",
-          "verified": true,
-          "claim": "MATH UNIVERSE \u2014 ROUND 01 \u2014 AGENT J \u2014 Discovery engine"
-        },
-        {
-          "kind": "public_problem_observation",
-          "source": "github-issues",
-          "url": "https://github.com/YehorBabenko88/math/issues/150",
-          "observedAt": "2026-12-12T09:54:44.008943+00:00",
-          "verified": true,
-          "claim": "MATH UNIVERSE \u2014 ROUND 01 \u2014 AGENT H \u2014 Probability & information"
-        },
-        {
-          "kind": "public_problem_observation",
-          "source": "github-issues",
-          "url": "https://github.com/YehorBabenko88/math/issues/155",
-          "observedAt": "2026-12-12T09:54:44.008947+00:00",
-          "verified": true,
-          "claim": "MATH UNIVERSE \u2014 ROUND 01 \u2014 AGENT M \u2014 Method router"
+          "claim": "ALO\u2019ha Federation Validator Ledger \u2014 V53 | PR receipts, coordination and main reconciliation"
         }
       ],
       "guardrails": [
@@ -170,7 +92,7 @@
           "kind": "public_problem_observation",
           "source": "github-issues",
           "url": "https://github.com/AIFreedomTrustFederation/www.aifreedomtrust.com/issues/82",
-          "observedAt": "2026-12-12T09:54:44.863011+00:00",
+          "observedAt": "2026-12-13T04:53:45.648672+00:00",
           "verified": true,
           "claim": "Claude \u2194 GPT coordination"
         },
@@ -178,93 +100,9 @@
           "kind": "public_problem_observation",
           "source": "github-issues",
           "url": "https://github.com/kingimann/OkaySpaceGameEngine/issues/422",
-          "observedAt": "2026-12-12T09:54:44.863024+00:00",
+          "observedAt": "2026-12-13T04:53:45.648697+00:00",
           "verified": true,
           "claim": "\ud83d\udcac Claude \u2194 Grok coordination"
-        }
-      ],
-      "guardrails": [
-        "proposal_is_not_verified_demand",
-        "research_must_define_customer_and_problem",
-        "no_build_before_product_gate"
-      ]
-    },
-    {
-      "id": "proposal:software-release-contract:001",
-      "topic": "software-release-contract",
-      "status": "PROPOSED_FOR_RESEARCH",
-      "regulated": false,
-      "upfrontCostUsd": 0,
-      "evidence": [
-        {
-          "kind": "public_problem_observation",
-          "source": "github-issues",
-          "url": "https://github.com/YehorBabenko88/math/issues/142",
-          "observedAt": "2026-12-12T09:54:45.682517+00:00",
-          "verified": true,
-          "claim": "MATH UNIVERSE \u2014 MASTER \u2014 Autonomous Scientific Research Engine"
-        },
-        {
-          "kind": "public_problem_observation",
-          "source": "github-issues",
-          "url": "https://github.com/YehorBabenko88/math/issues/151",
-          "observedAt": "2026-12-12T09:54:45.682520+00:00",
-          "verified": true,
-          "claim": "MATH UNIVERSE \u2014 ROUND 01 \u2014 AGENT I \u2014 Dynamics & spectra"
-        },
-        {
-          "kind": "public_problem_observation",
-          "source": "github-issues",
-          "url": "https://github.com/ImpressiveLLC/FaceoftheCabin/issues/656",
-          "observedAt": "2026-12-12T09:54:45.682518+00:00",
-          "verified": true,
-          "claim": "Coordination board 2 (successor to #244): Cowork, Code, Codex handoffs and merge queue"
-        },
-        {
-          "kind": "public_problem_observation",
-          "source": "github-issues",
-          "url": "https://github.com/rempemat-eng/appify/issues/149",
-          "observedAt": "2026-12-12T09:54:45.682523+00:00",
-          "verified": true,
-          "claim": "NapAttack Codex coordination: four chats, task ownership and Claude handoffs"
-        }
-      ],
-      "guardrails": [
-        "proposal_is_not_verified_demand",
-        "research_must_define_customer_and_problem",
-        "no_build_before_product_gate"
-      ]
-    },
-    {
-      "id": "proposal:research-workflow:001",
-      "topic": "research-workflow",
-      "status": "PROPOSED_FOR_RESEARCH",
-      "regulated": false,
-      "upfrontCostUsd": 0,
-      "evidence": [
-        {
-          "kind": "public_problem_observation",
-          "source": "github-issues",
-          "url": "https://github.com/YehorBabenko88/math/issues/165",
-          "observedAt": "2026-12-12T09:54:48.992717+00:00",
-          "verified": true,
-          "claim": "MATH UNIVERSE \u2014 ROUND 01 \u2014 AGENT W \u2014 Scientific literature"
-        },
-        {
-          "kind": "public_problem_observation",
-          "source": "github-issues",
-          "url": "https://github.com/YehorBabenko88/math/issues/162",
-          "observedAt": "2026-12-12T09:54:48.992719+00:00",
-          "verified": true,
-          "claim": "MATH UNIVERSE \u2014 ROUND 01 \u2014 AGENT T \u2014 Tester validation"
-        },
-        {
-          "kind": "public_problem_observation",
-          "source": "github-issues",
-          "url": "https://github.com/YehorBabenko88/math/issues/152",
-          "observedAt": "2026-12-12T09:54:48.992721+00:00",
-          "verified": true,
-          "claim": "MATH UNIVERSE \u2014 ROUND 01 \u2014 AGENT J \u2014 Discovery engine"
         }
       ],
       "guardrails": [
@@ -284,7 +122,7 @@
           "kind": "public_problem_observation",
           "source": "github-issues",
           "url": "https://github.com/Antonfsp/Recettes/issues/17",
-          "observedAt": "2026-12-12T09:54:49.965164+00:00",
+          "observedAt": "2026-12-13T04:53:50.135556+00:00",
           "verified": true,
           "claim": "Export Event Recipes as Printable A4 Handout Sheet"
         },
@@ -292,7 +130,7 @@
           "kind": "public_problem_observation",
           "source": "github-issues",
           "url": "https://github.com/8-prime/Tasky/issues/32",
-          "observedAt": "2026-12-12T09:54:49.965166+00:00",
+          "observedAt": "2026-12-13T04:53:50.135558+00:00",
           "verified": true,
           "claim": "Export recipes as PDF in a classic cookbook style"
         },
@@ -300,7 +138,7 @@
           "kind": "public_problem_observation",
           "source": "github-issues",
           "url": "https://github.com/mealie-recipes/mealie/issues/1306",
-          "observedAt": "2026-12-12T09:54:49.965176+00:00",
+          "observedAt": "2026-12-13T04:53:50.135568+00:00",
           "verified": true,
           "claim": "[v1.0.0b] [Task] - Export Recipes and Cookbooks to PDF"
         },
@@ -308,7 +146,7 @@
           "kind": "public_problem_observation",
           "source": "github-issues",
           "url": "https://github.com/cgidzinski/Xendelta-Hub/issues/397",
-          "observedAt": "2026-12-12T09:54:49.965174+00:00",
+          "observedAt": "2026-12-13T04:53:50.135567+00:00",
           "verified": true,
           "claim": "XenKitchen: book covers, a bookshelf picker, and PDF export"
         },
@@ -316,7 +154,7 @@
           "kind": "public_problem_observation",
           "source": "github-issues",
           "url": "https://github.com/IamTugy/recipes/issues/21",
-          "observedAt": "2026-12-12T09:54:49.965179+00:00",
+          "observedAt": "2026-12-13T04:53:50.135572+00:00",
           "verified": true,
           "claim": "Cookbook/collection PDF export"
         },
@@ -324,7 +162,7 @@
           "kind": "public_problem_observation",
           "source": "github-issues",
           "url": "https://github.com/mathnauleau/commeat/issues/3",
-          "observedAt": "2026-12-12T09:54:49.965182+00:00",
+          "observedAt": "2026-12-13T04:53:50.135575+00:00",
           "verified": true,
           "claim": "Later: Print full cookbook PDF"
         },
@@ -332,7 +170,7 @@
           "kind": "public_problem_observation",
           "source": "github-issues",
           "url": "https://github.com/Benkendorfer/recipe-manager/issues/7",
-          "observedAt": "2026-12-12T09:54:49.965184+00:00",
+          "observedAt": "2026-12-13T04:53:50.135585+00:00",
           "verified": true,
           "claim": "Import recipes from PDF files"
         },
@@ -340,7 +178,7 @@
           "kind": "public_problem_observation",
           "source": "github-issues",
           "url": "https://github.com/guevara/read-it-later/issues/7826",
-          "observedAt": "2026-12-12T09:54:49.965189+00:00",
+          "observedAt": "2026-12-13T04:53:50.135588+00:00",
           "verified": true,
           "claim": "Rust Language Cheat Sheet"
         },
@@ -348,7 +186,7 @@
           "kind": "public_problem_observation",
           "source": "github-issues",
           "url": "https://github.com/guevara/read-it-later/issues/7825",
-          "observedAt": "2026-12-12T09:54:49.965191+00:00",
+          "observedAt": "2026-12-13T04:53:50.135590+00:00",
           "verified": true,
           "claim": "Rust Language Cheat Sheet"
         },
@@ -356,7 +194,7 @@
           "kind": "public_problem_observation",
           "source": "github-issues",
           "url": "https://github.com/guevara/read-it-later/issues/7824",
-          "observedAt": "2026-12-12T09:54:49.965192+00:00",
+          "observedAt": "2026-12-13T04:53:50.135591+00:00",
           "verified": true,
           "claim": "Rust Language Cheat Sheet"
         }
