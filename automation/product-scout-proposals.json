@@ -1,6 +1,6 @@
 {
   "schema": "mint.product.scout.proposals.v1",
-  "generatedAt": "2026-12-15T14:25:09.254587+00:00",
+  "generatedAt": "2026-12-16T08:49:10.892772+00:00",
   "semantics": "RESEARCH_PROPOSALS_NOT_PRODUCT_CANDIDATES",
   "proposals": [
     {
@@ -14,7 +14,7 @@
           "kind": "public_problem_observation",
           "source": "github-issues",
           "url": "https://github.com/reyn-nova/run-ios/issues/1",
-          "observedAt": "2026-12-15T14:24:56.796504+00:00",
+          "observedAt": "2026-12-16T08:48:57.430434+00:00",
           "verified": true,
           "claim": "Security: malware in this repository and 57 other repositories of this account"
         },
@@ -22,7 +22,7 @@
           "kind": "public_problem_observation",
           "source": "github-issues",
           "url": "https://github.com/wardvisual/straightforward-med-ims/issues/2",
-          "observedAt": "2026-12-15T14:24:56.796505+00:00",
+          "observedAt": "2026-12-16T08:48:57.430435+00:00",
           "verified": true,
           "claim": "Security: malware in this repository and 56 other repositories of this account"
         }
@@ -43,16 +43,16 @@
         {
           "kind": "public_problem_observation",
           "source": "github-issues",
-          "url": "https://github.com/hmcts/cath-service/issues/3",
-          "observedAt": "2026-12-15T14:24:58.276383+00:00",
+          "url": "https://github.com/PlayGrifball/GrifballWebApp/issues/81",
+          "observedAt": "2026-12-16T08:48:58.918784+00:00",
           "verified": true,
           "claim": "Dependency Dashboard"
         },
         {
           "kind": "public_problem_observation",
           "source": "github-issues",
-          "url": "https://github.com/dto-btn/ssc-assistant/issues/990",
-          "observedAt": "2026-12-15T14:24:58.276388+00:00",
+          "url": "https://github.com/hmcts/nfdiv-frontend/issues/3049",
+          "observedAt": "2026-12-16T08:48:58.918824+00:00",
           "verified": true,
           "claim": "Dependency Dashboard"
         },
@@ -60,7 +60,7 @@
           "kind": "public_problem_observation",
           "source": "github-issues",
           "url": "https://github.com/commercetools/merchant-center-application-kit/issues/2351",
-          "observedAt": "2026-12-15T14:24:58.276393+00:00",
+          "observedAt": "2026-12-16T08:48:58.918825+00:00",
           "verified": true,
           "claim": "Dependency Dashboard"
         },
@@ -68,25 +68,25 @@
           "kind": "public_problem_observation",
           "source": "github-issues",
           "url": "https://github.com/sneat-co/prioritarius/issues/1",
-          "observedAt": "2026-12-15T14:24:58.276401+00:00",
+          "observedAt": "2026-12-16T08:48:58.918836+00:00",
           "verified": true,
           "claim": "Dependency Dashboard"
         },
         {
           "kind": "public_problem_observation",
           "source": "github-issues",
-          "url": "https://github.com/sneat-co/calendarius/issues/9",
-          "observedAt": "2026-12-15T14:24:58.276404+00:00",
+          "url": "https://github.com/amaybaum-prod/supabase/issues/116",
+          "observedAt": "2026-12-16T08:48:58.918834+00:00",
           "verified": true,
-          "claim": "Dependency Dashboard"
+          "claim": "studio-0.0.9.tgz: 226 vulnerabilities (highest severity is: 10.0) [master] (reachable) - autoclosed"
         },
         {
           "kind": "public_problem_observation",
           "source": "github-issues",
-          "url": "https://github.com/sneat-co/circleus/issues/1",
-          "observedAt": "2026-12-15T14:24:58.276407+00:00",
+          "url": "https://github.com/amaybaum-prod/supabase/issues/26",
+          "observedAt": "2026-12-16T08:48:58.918835+00:00",
           "verified": true,
-          "claim": "Dependency Dashboard"
+          "claim": "studio-0.0.9.tgz: 229 vulnerabilities (highest severity is: 10.0) [master] (reachable)"
         }
       ],
       "guardrails": [
@@ -105,18 +105,18 @@
         {
           "kind": "public_problem_observation",
           "source": "github-issues",
-          "url": "https://github.com/banodoco/otto/issues/132",
-          "observedAt": "2026-12-15T14:25:05.364958+00:00",
+          "url": "https://github.com/akiojin/gwt/issues/3431",
+          "observedAt": "2026-12-16T08:49:05.187948+00:00",
           "verified": true,
-          "claim": "Otto dispatch mechanism \u2014 boards-and-hosts lane \u2014 agent-hosts-and-boards manager board"
+          "claim": "SPEC: PM \u30a8\u30fc\u30b8\u30a7\u30f3\u30c8 \u2014 \u5e38\u99d0\u30d7\u30ed\u30b8\u30a7\u30af\u30c8\u30de\u30cd\u30fc\u30b8\u30e3\u30fc\uff08\u552f\u4e00\u306e\u5bfe\u8a71\u7a93\u53e3\u30fbIssue \u5206\u89e3/\u767b\u9332/\u8a08\u753b\u30fb\u610f\u5473\u7684\u9806\u5e8f\u6c7a\u5b9a\u30fbMonitor \u7d4c\u7531\u8d77\u52d5\u6307\u793a\uff09"
         },
         {
           "kind": "public_problem_observation",
           "source": "github-issues",
-          "url": "https://github.com/banodoco/otto/issues/130",
-          "observedAt": "2026-12-15T14:25:05.364959+00:00",
+          "url": "https://github.com/akiojin/gwt/issues/4777",
+          "observedAt": "2026-12-16T08:49:05.187975+00:00",
           "verified": true,
-          "claim": "Otto dispatch mechanism \u2014 boards-and-hosts lane \u2014 declared-workspace-shapes manager board"
+          "claim": "SPEC: \u30a8\u30fc\u30b8\u30a7\u30f3\u30c8\u7a93\u3092\u81ea\u7531\u914d\u7f6e\u30ad\u30e3\u30f3\u30d0\u30b9\u304b\u3089\u30bf\u30d6\uff0f\u5206\u5272\u3078\u79fb\u3057\u3001\u8d70\u3063\u3066\u3044\u308b\u5168\u30a8\u30fc\u30b8\u30a7\u30f3\u30c8\u304c\u4e00\u76ee\u3067\u898b\u3048\u308b\u9762\u3092\u4f5c\u308b"
         }
       ],
       "guardrails": [
@@ -136,7 +136,7 @@
           "kind": "public_problem_observation",
           "source": "github-issues",
           "url": "https://github.com/Antonfsp/Recettes/issues/17",
-          "observedAt": "2026-12-15T14:25:08.842169+00:00",
+          "observedAt": "2026-12-16T08:49:10.087025+00:00",
           "verified": true,
           "claim": "Export Event Recipes as Printable A4 Handout Sheet"
         },
@@ -144,7 +144,7 @@
           "kind": "public_problem_observation",
           "source": "github-issues",
           "url": "https://github.com/8-prime/Tasky/issues/32",
-          "observedAt": "2026-12-15T14:25:08.842171+00:00",
+          "observedAt": "2026-12-16T08:49:10.087026+00:00",
           "verified": true,
           "claim": "Export recipes as PDF in a classic cookbook style"
         },
@@ -152,7 +152,7 @@
           "kind": "public_problem_observation",
           "source": "github-issues",
           "url": "https://github.com/mealie-recipes/mealie/issues/1306",
-          "observedAt": "2026-12-15T14:25:08.842179+00:00",
+          "observedAt": "2026-12-16T08:49:10.087034+00:00",
           "verified": true,
           "claim": "[v1.0.0b] [Task] - Export Recipes and Cookbooks to PDF"
         },
@@ -160,7 +160,7 @@
           "kind": "public_problem_observation",
           "source": "github-issues",
           "url": "https://github.com/cgidzinski/Xendelta-Hub/issues/397",
-          "observedAt": "2026-12-15T14:25:08.842177+00:00",
+          "observedAt": "2026-12-16T08:49:10.087032+00:00",
           "verified": true,
           "claim": "XenKitchen: book covers, a bookshelf picker, and PDF export"
         },
@@ -168,7 +168,7 @@
           "kind": "public_problem_observation",
           "source": "github-issues",
           "url": "https://github.com/IamTugy/recipes/issues/21",
-          "observedAt": "2026-12-15T14:25:08.842196+00:00",
+          "observedAt": "2026-12-16T08:49:10.087036+00:00",
           "verified": true,
           "claim": "Cookbook/collection PDF export"
         },
@@ -176,7 +176,7 @@
           "kind": "public_problem_observation",
           "source": "github-issues",
           "url": "https://github.com/mathnauleau/commeat/issues/3",
-          "observedAt": "2026-12-15T14:25:08.842200+00:00",
+          "observedAt": "2026-12-16T08:49:10.087039+00:00",
           "verified": true,
           "claim": "Later: Print full cookbook PDF"
         },
@@ -184,7 +184,7 @@
           "kind": "public_problem_observation",
           "source": "github-issues",
           "url": "https://github.com/Benkendorfer/recipe-manager/issues/7",
-          "observedAt": "2026-12-15T14:25:08.842202+00:00",
+          "observedAt": "2026-12-16T08:49:10.087041+00:00",
           "verified": true,
           "claim": "Import recipes from PDF files"
         },
@@ -192,7 +192,7 @@
           "kind": "public_problem_observation",
           "source": "github-issues",
           "url": "https://github.com/guevara/read-it-later/issues/7826",
-          "observedAt": "2026-12-15T14:25:08.842205+00:00",
+          "observedAt": "2026-12-16T08:49:10.087044+00:00",
           "verified": true,
           "claim": "Rust Language Cheat Sheet"
         },
@@ -200,7 +200,7 @@
           "kind": "public_problem_observation",
           "source": "github-issues",
           "url": "https://github.com/guevara/read-it-later/issues/7825",
-          "observedAt": "2026-12-15T14:25:08.842206+00:00",
+          "observedAt": "2026-12-16T08:49:10.087046+00:00",
           "verified": true,
           "claim": "Rust Language Cheat Sheet"
         },
@@ -208,7 +208,7 @@
           "kind": "public_problem_observation",
           "source": "github-issues",
           "url": "https://github.com/guevara/read-it-later/issues/7824",
-          "observedAt": "2026-12-15T14:25:08.842207+00:00",
+          "observedAt": "2026-12-16T08:49:10.087047+00:00",
           "verified": true,
           "claim": "Rust Language Cheat Sheet"
         }
