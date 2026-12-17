@@ -28,40 +28,64 @@
         {
           "kind": "public_problem_observation",
           "source": "github-issues",
-          "url": "https://github.com/DimaMend/openclaw/issues/6",
-          "observedAt": "2026-12-17T13:44:45.173659+00:00",
-          "verified": true,
-          "claim": "core-1.24.0.tgz: 35 vulnerabilities (highest severity is: 9.9)"
-        },
-        {
-          "kind": "public_problem_observation",
-          "source": "github-issues",
-          "url": "https://github.com/Datarails/mcp-outlet/issues/18",
-          "observedAt": "2026-12-17T13:44:45.173671+00:00",
-          "verified": true,
-          "claim": "sdk-1.12.0.tgz: 22 vulnerabilities (highest severity is: 9.1) reachable"
-        },
-        {
-          "kind": "public_problem_observation",
-          "source": "github-issues",
-          "url": "https://github.com/sneat-co/eventius/issues/41",
-          "observedAt": "2026-12-17T13:44:45.173660+00:00",
+          "url": "https://github.com/commercetools/merchant-center-application-kit/issues/2351",
+          "observedAt": "2026-12-17T22:27:57.675591+00:00",
           "verified": true,
           "claim": "Dependency Dashboard"
         },
         {
           "kind": "public_problem_observation",
           "source": "github-issues",
-          "url": "https://github.com/mitodl/mitxpro/issues/2711",
-          "observedAt": "2026-12-17T13:44:45.173665+00:00",
+          "url": "https://github.com/sneat-co/circleus/issues/1",
+          "observedAt": "2026-12-17T22:27:57.675619+00:00",
           "verified": true,
           "claim": "Dependency Dashboard"
+        },
+        {
+          "kind": "public_problem_observation",
+          "source": "github-issues",
+          "url": "https://github.com/sneat-co/prioritarius/issues/1",
+          "observedAt": "2026-12-17T22:27:57.675653+00:00",
+          "verified": true,
+          "claim": "Dependency Dashboard"
+        },
+        {
+          "kind": "public_problem_observation",
+          "source": "github-issues",
+          "url": "https://github.com/amaybaum-prod/supabase/issues/116",
+          "observedAt": "2026-12-17T22:27:57.675601+00:00",
+          "verified": true,
+          "claim": "studio-0.0.9.tgz: 238 vulnerabilities (highest severity is: 10.0) [master] (reachable) - autoclosed"
+        },
+        {
+          "kind": "public_problem_observation",
+          "source": "github-issues",
+          "url": "https://github.com/amaybaum-prod/supabase/issues/26",
+          "observedAt": "2026-12-17T22:27:57.675605+00:00",
+          "verified": true,
+          "claim": "studio-0.0.9.tgz: 238 vulnerabilities (highest severity is: 10.0) [master] (reachable)"
+        },
+        {
+          "kind": "public_problem_observation",
+          "source": "github-issues",
+          "url": "https://github.com/Thmsnrtn/AcreOS/issues/1043",
+          "observedAt": "2026-12-17T22:27:57.675608+00:00",
+          "verified": true,
+          "claim": "Cloud \u2194 Desk coordination"
+        },
+        {
+          "kind": "public_problem_observation",
+          "source": "github-issues",
+          "url": "https://github.com/samantha-claw/fairshare-web/issues/3",
+          "observedAt": "2026-12-17T22:27:57.675615+00:00",
+          "verified": true,
+          "claim": "Coordination"
         }
       ],
       "status": "DISCOVERED_SOURCE_BACKED",
       "provenance": {
         "proposalId": "proposal:express-auth:001",
-        "promotedAt": "2026-12-17T13:44:53.062146+00:00",
+        "promotedAt": "2026-12-17T22:28:06.024989+00:00",
         "semantics": "SOURCE_BACKED_CANDIDATE_RESEARCH_STILL_REQUIRED"
       }
     }
