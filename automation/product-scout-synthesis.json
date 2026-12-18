@@ -1,6 +1,6 @@
 {
   "schema": "mint.product.scout.synthesis.v1",
-  "generatedAt": "2026-12-18T13:21:05.529529+00:00",
+  "generatedAt": "2026-12-18T22:26:00.073768+00:00",
   "clusters": [
     {
       "topic": "express-typescript",
@@ -16,9 +16,19 @@
       "distinctSources": 20,
       "relatedPairs": [
         {
-          "a": "https://github.com/amaybaum-prod/supabase/issues/26",
-          "b": "https://github.com/amaybaum-prod/supabase/issues/116",
-          "similarity": 0.7
+          "a": "https://github.com/commercetools/merchant-center-application-kit/issues/2351",
+          "b": "https://github.com/Pixel-Eucaristico/DOMUS/issues/25",
+          "similarity": 1.0
+        },
+        {
+          "a": "https://github.com/commercetools/merchant-center-application-kit/issues/2351",
+          "b": "https://github.com/sneat-co/videostreaming/issues/1",
+          "similarity": 1.0
+        },
+        {
+          "a": "https://github.com/commercetools/merchant-center-application-kit/issues/2351",
+          "b": "https://github.com/sneat-co/circleus/issues/1",
+          "similarity": 1.0
         },
         {
           "a": "https://github.com/Thmsnrtn/AcreOS/issues/1043",
@@ -26,23 +36,23 @@
           "similarity": 0.333
         },
         {
-          "a": "https://github.com/hmcts/wa-reporting-frontend/issues/11",
-          "b": "https://github.com/hmcts/fact-public-frontend/issues/1",
-          "similarity": 1.0
-        },
-        {
-          "a": "https://github.com/hmcts/wa-reporting-frontend/issues/11",
-          "b": "https://github.com/hmcts/pcs-frontend/issues/10",
-          "similarity": 1.0
-        },
-        {
-          "a": "https://github.com/samantha-claw/fairshare-web/issues/3",
-          "b": "https://github.com/aisecnomad/Nexus-TatarusGate/issues/1",
+          "a": "https://github.com/aisecnomad/Nexus-TatarusGate/issues/1",
+          "b": "https://github.com/samantha-claw/fairshare-web/issues/3",
           "similarity": 0.25
         },
         {
-          "a": "https://github.com/hmcts/fact-public-frontend/issues/1",
-          "b": "https://github.com/hmcts/pcs-frontend/issues/10",
+          "a": "https://github.com/Pixel-Eucaristico/DOMUS/issues/25",
+          "b": "https://github.com/sneat-co/videostreaming/issues/1",
+          "similarity": 1.0
+        },
+        {
+          "a": "https://github.com/Pixel-Eucaristico/DOMUS/issues/25",
+          "b": "https://github.com/sneat-co/circleus/issues/1",
+          "similarity": 1.0
+        },
+        {
+          "a": "https://github.com/sneat-co/videostreaming/issues/1",
+          "b": "https://github.com/sneat-co/circleus/issues/1",
           "similarity": 1.0
         }
       ],
@@ -85,14 +95,8 @@
       "topic": "evidence-packets",
       "observationCount": 20,
       "distinctSources": 20,
-      "relatedPairs": [
-        {
-          "a": "https://github.com/weijunswj/ai-agent-toolkit/issues/421",
-          "b": "https://github.com/Swooshz-com/swooshz-quote-auto-generator/issues/143",
-          "similarity": 0.2
-        }
-      ],
-      "promotionEligible": true,
+      "relatedPairs": [],
+      "promotionEligible": false,
       "semantics": "SYNTHESIS_ONLY_RESEARCH_MUST_CHALLENGE"
     },
     {
@@ -109,8 +113,8 @@
       "distinctSources": 20,
       "relatedPairs": [
         {
-          "a": "https://github.com/d6g8k5htny-coder/main/issues/819",
-          "b": "https://github.com/brycejmurrin/f1-game/issues/1780",
+          "a": "https://github.com/brycejmurrin/f1-game/issues/1780",
+          "b": "https://github.com/d6g8k5htny-coder/main/issues/819",
           "similarity": 0.2
         }
       ],
@@ -203,56 +207,74 @@
     },
     {
       "topic": "browser-arcade",
-      "observationCount": 0,
-      "distinctSources": 0,
-      "relatedPairs": [],
-      "promotionEligible": false,
+      "observationCount": 20,
+      "distinctSources": 20,
+      "relatedPairs": [
+        {
+          "a": "https://github.com/zhuyansen/agent-skills-hub/issues/26",
+          "b": "https://github.com/Tammilanit/canccuplatform-next/issues/42",
+          "similarity": 0.2
+        }
+      ],
+      "promotionEligible": true,
       "semantics": "SYNTHESIS_ONLY_RESEARCH_MUST_CHALLENGE"
     },
     {
       "topic": "earth-data",
-      "observationCount": 0,
-      "distinctSources": 0,
+      "observationCount": 3,
+      "distinctSources": 3,
       "relatedPairs": [],
       "promotionEligible": false,
       "semantics": "SYNTHESIS_ONLY_RESEARCH_MUST_CHALLENGE"
     },
     {
       "topic": "camera-discovery",
-      "observationCount": 0,
-      "distinctSources": 0,
+      "observationCount": 15,
+      "distinctSources": 15,
       "relatedPairs": [],
       "promotionEligible": false,
       "semantics": "SYNTHESIS_ONLY_RESEARCH_MUST_CHALLENGE"
     },
     {
       "topic": "forecasting",
-      "observationCount": 0,
-      "distinctSources": 0,
+      "observationCount": 20,
+      "distinctSources": 20,
       "relatedPairs": [],
       "promotionEligible": false,
       "semantics": "SYNTHESIS_ONLY_RESEARCH_MUST_CHALLENGE"
     },
     {
       "topic": "goal-os",
-      "observationCount": 0,
-      "distinctSources": 0,
-      "relatedPairs": [],
-      "promotionEligible": false,
+      "observationCount": 20,
+      "distinctSources": 20,
+      "relatedPairs": [
+        {
+          "a": "https://github.com/copperisbetter-lang/Wvlrp/issues/29",
+          "b": "https://github.com/Sventography/Nova_Tutoring_expo/issues/11",
+          "similarity": 0.182
+        }
+      ],
+      "promotionEligible": true,
       "semantics": "SYNTHESIS_ONLY_RESEARCH_MUST_CHALLENGE"
     },
     {
       "topic": "editorial-evidence",
-      "observationCount": 0,
-      "distinctSources": 0,
-      "relatedPairs": [],
-      "promotionEligible": false,
+      "observationCount": 20,
+      "distinctSources": 20,
+      "relatedPairs": [
+        {
+          "a": "https://github.com/mantoshkumar1/mantoshkumar1.github.io/issues/98",
+          "b": "https://github.com/banodoco/astrid-dev/issues/2696",
+          "similarity": 0.222
+        }
+      ],
+      "promotionEligible": true,
       "semantics": "SYNTHESIS_ONLY_RESEARCH_MUST_CHALLENGE"
     },
     {
       "topic": "subscription-service",
-      "observationCount": 0,
-      "distinctSources": 0,
+      "observationCount": 20,
+      "distinctSources": 20,
       "relatedPairs": [],
       "promotionEligible": false,
       "semantics": "SYNTHESIS_ONLY_RESEARCH_MUST_CHALLENGE"

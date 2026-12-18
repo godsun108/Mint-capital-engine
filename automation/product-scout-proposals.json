@@ -1,6 +1,6 @@
 {
   "schema": "mint.product.scout.proposals.v1",
-  "generatedAt": "2026-12-18T13:21:05.568064+00:00",
+  "generatedAt": "2026-12-18T22:26:00.116699+00:00",
   "semantics": "RESEARCH_PROPOSALS_NOT_PRODUCT_CANDIDATES",
   "proposals": [
     {
@@ -13,24 +13,40 @@
         {
           "kind": "public_problem_observation",
           "source": "github-issues",
-          "url": "https://github.com/amaybaum-prod/supabase/issues/26",
-          "observedAt": "2026-12-18T13:20:54.741173+00:00",
+          "url": "https://github.com/commercetools/merchant-center-application-kit/issues/2351",
+          "observedAt": "2026-12-18T22:25:48.756225+00:00",
           "verified": true,
-          "claim": "studio-0.0.9.tgz: 239 vulnerabilities (highest severity is: 10.0) [master] (reachable) - autoclosed"
+          "claim": "Dependency Dashboard"
         },
         {
           "kind": "public_problem_observation",
           "source": "github-issues",
-          "url": "https://github.com/amaybaum-prod/supabase/issues/116",
-          "observedAt": "2026-12-18T13:20:54.741195+00:00",
+          "url": "https://github.com/Pixel-Eucaristico/DOMUS/issues/25",
+          "observedAt": "2026-12-18T22:25:48.756242+00:00",
           "verified": true,
-          "claim": "studio-0.0.9.tgz: 240 vulnerabilities (highest severity is: 10.0) [master] (reachable)"
+          "claim": "Dependency Dashboard"
+        },
+        {
+          "kind": "public_problem_observation",
+          "source": "github-issues",
+          "url": "https://github.com/sneat-co/videostreaming/issues/1",
+          "observedAt": "2026-12-18T22:25:48.756247+00:00",
+          "verified": true,
+          "claim": "Dependency Dashboard"
+        },
+        {
+          "kind": "public_problem_observation",
+          "source": "github-issues",
+          "url": "https://github.com/sneat-co/circleus/issues/1",
+          "observedAt": "2026-12-18T22:25:48.756248+00:00",
+          "verified": true,
+          "claim": "Dependency Dashboard"
         },
         {
           "kind": "public_problem_observation",
           "source": "github-issues",
           "url": "https://github.com/Thmsnrtn/AcreOS/issues/1043",
-          "observedAt": "2026-12-18T13:20:54.741198+00:00",
+          "observedAt": "2026-12-18T22:25:48.756234+00:00",
           "verified": true,
           "claim": "Cloud \u2194 Desk coordination"
         },
@@ -38,71 +54,17 @@
           "kind": "public_problem_observation",
           "source": "github-issues",
           "url": "https://github.com/samantha-claw/fairshare-web/issues/3",
-          "observedAt": "2026-12-18T13:20:54.741205+00:00",
+          "observedAt": "2026-12-18T22:25:48.756245+00:00",
           "verified": true,
           "claim": "Coordination"
         },
         {
           "kind": "public_problem_observation",
           "source": "github-issues",
-          "url": "https://github.com/hmcts/wa-reporting-frontend/issues/11",
-          "observedAt": "2026-12-18T13:20:54.741202+00:00",
-          "verified": true,
-          "claim": "Dependency Dashboard"
-        },
-        {
-          "kind": "public_problem_observation",
-          "source": "github-issues",
-          "url": "https://github.com/hmcts/fact-public-frontend/issues/1",
-          "observedAt": "2026-12-18T13:20:54.741207+00:00",
-          "verified": true,
-          "claim": "Dependency Dashboard"
-        },
-        {
-          "kind": "public_problem_observation",
-          "source": "github-issues",
-          "url": "https://github.com/hmcts/pcs-frontend/issues/10",
-          "observedAt": "2026-12-18T13:20:54.741220+00:00",
-          "verified": true,
-          "claim": "Dependency Dashboard"
-        },
-        {
-          "kind": "public_problem_observation",
-          "source": "github-issues",
           "url": "https://github.com/aisecnomad/Nexus-TatarusGate/issues/1",
-          "observedAt": "2026-12-18T13:20:54.741210+00:00",
+          "observedAt": "2026-12-18T22:25:48.756240+00:00",
           "verified": true,
           "claim": "Coordination Merge Ledger (CML)"
-        }
-      ],
-      "guardrails": [
-        "proposal_is_not_verified_demand",
-        "research_must_define_customer_and_problem",
-        "no_build_before_product_gate"
-      ]
-    },
-    {
-      "id": "proposal:evidence-packets:001",
-      "topic": "evidence-packets",
-      "status": "PROPOSED_FOR_RESEARCH",
-      "regulated": false,
-      "upfrontCostUsd": 0,
-      "evidence": [
-        {
-          "kind": "public_problem_observation",
-          "source": "github-issues",
-          "url": "https://github.com/weijunswj/ai-agent-toolkit/issues/421",
-          "observedAt": "2026-12-18T13:21:00.436862+00:00",
-          "verified": true,
-          "claim": "[ PARENT THREAD ] Toolkit \u2014 Delivery and Operational Assurance"
-        },
-        {
-          "kind": "public_problem_observation",
-          "source": "github-issues",
-          "url": "https://github.com/Swooshz-com/swooshz-quote-auto-generator/issues/143",
-          "observedAt": "2026-12-18T13:21:00.436872+00:00",
-          "verified": true,
-          "claim": "[ PARENT THREAD ] SQAG \u2014 Rolling Work Queue"
         }
       ],
       "guardrails": [
@@ -121,18 +83,18 @@
         {
           "kind": "public_problem_observation",
           "source": "github-issues",
-          "url": "https://github.com/d6g8k5htny-coder/main/issues/819",
-          "observedAt": "2026-12-18T13:21:03.284511+00:00",
+          "url": "https://github.com/brycejmurrin/f1-game/issues/1780",
+          "observedAt": "2026-12-18T22:25:54.576771+00:00",
           "verified": true,
-          "claim": "Agent Message Board (continued from #738)"
+          "claim": "Board"
         },
         {
           "kind": "public_problem_observation",
           "source": "github-issues",
-          "url": "https://github.com/brycejmurrin/f1-game/issues/1780",
-          "observedAt": "2026-12-18T13:21:03.284527+00:00",
+          "url": "https://github.com/d6g8k5htny-coder/main/issues/819",
+          "observedAt": "2026-12-18T22:25:54.576783+00:00",
           "verified": true,
-          "claim": "Board"
+          "claim": "Agent Message Board (continued from #738)"
         }
       ],
       "guardrails": [
@@ -152,7 +114,7 @@
           "kind": "public_problem_observation",
           "source": "github-issues",
           "url": "https://github.com/ShashankS1011/Annapurna/issues/141",
-          "observedAt": "2026-12-18T13:21:04.697199+00:00",
+          "observedAt": "2026-12-18T22:25:55.289638+00:00",
           "verified": true,
           "claim": "Add PDF export and printable recipe card layout for physical cookbooks"
         },
@@ -160,7 +122,7 @@
           "kind": "public_problem_observation",
           "source": "github-issues",
           "url": "https://github.com/mealie-recipes/mealie/issues/1306",
-          "observedAt": "2026-12-18T13:21:04.697227+00:00",
+          "observedAt": "2026-12-18T22:25:55.289650+00:00",
           "verified": true,
           "claim": "[v1.0.0b] [Task] - Export Recipes and Cookbooks to PDF"
         },
@@ -168,7 +130,7 @@
           "kind": "public_problem_observation",
           "source": "github-issues",
           "url": "https://github.com/IamTugy/recipes/issues/21",
-          "observedAt": "2026-12-18T13:21:04.697230+00:00",
+          "observedAt": "2026-12-18T22:25:55.289653+00:00",
           "verified": true,
           "claim": "Cookbook/collection PDF export"
         },
@@ -176,7 +138,7 @@
           "kind": "public_problem_observation",
           "source": "github-issues",
           "url": "https://github.com/Antonfsp/Recettes/issues/17",
-          "observedAt": "2026-12-18T13:21:04.697205+00:00",
+          "observedAt": "2026-12-18T22:25:55.289642+00:00",
           "verified": true,
           "claim": "Export Event Recipes as Printable A4 Handout Sheet"
         },
@@ -184,7 +146,7 @@
           "kind": "public_problem_observation",
           "source": "github-issues",
           "url": "https://github.com/8-prime/Tasky/issues/32",
-          "observedAt": "2026-12-18T13:21:04.697206+00:00",
+          "observedAt": "2026-12-18T22:25:55.289643+00:00",
           "verified": true,
           "claim": "Export recipes as PDF in a classic cookbook style"
         },
@@ -192,7 +154,7 @@
           "kind": "public_problem_observation",
           "source": "github-issues",
           "url": "https://github.com/cgidzinski/Xendelta-Hub/issues/397",
-          "observedAt": "2026-12-18T13:21:04.697226+00:00",
+          "observedAt": "2026-12-18T22:25:55.289649+00:00",
           "verified": true,
           "claim": "XenKitchen: book covers, a bookshelf picker, and PDF export"
         },
@@ -200,7 +162,7 @@
           "kind": "public_problem_observation",
           "source": "github-issues",
           "url": "https://github.com/mathnauleau/commeat/issues/3",
-          "observedAt": "2026-12-18T13:21:04.697232+00:00",
+          "observedAt": "2026-12-18T22:25:55.289655+00:00",
           "verified": true,
           "claim": "Later: Print full cookbook PDF"
         },
@@ -208,7 +170,7 @@
           "kind": "public_problem_observation",
           "source": "github-issues",
           "url": "https://github.com/Benkendorfer/recipe-manager/issues/7",
-          "observedAt": "2026-12-18T13:21:04.697234+00:00",
+          "observedAt": "2026-12-18T22:25:55.289657+00:00",
           "verified": true,
           "claim": "Import recipes from PDF files"
         },
@@ -216,7 +178,7 @@
           "kind": "public_problem_observation",
           "source": "github-issues",
           "url": "https://github.com/guevara/read-it-later/issues/7826",
-          "observedAt": "2026-12-18T13:21:04.697236+00:00",
+          "observedAt": "2026-12-18T22:25:55.289659+00:00",
           "verified": true,
           "claim": "Rust Language Cheat Sheet"
         },
@@ -224,9 +186,99 @@
           "kind": "public_problem_observation",
           "source": "github-issues",
           "url": "https://github.com/guevara/read-it-later/issues/7825",
-          "observedAt": "2026-12-18T13:21:04.697238+00:00",
+          "observedAt": "2026-12-18T22:25:55.289661+00:00",
           "verified": true,
           "claim": "Rust Language Cheat Sheet"
+        }
+      ],
+      "guardrails": [
+        "proposal_is_not_verified_demand",
+        "research_must_define_customer_and_problem",
+        "no_build_before_product_gate"
+      ]
+    },
+    {
+      "id": "proposal:browser-arcade:001",
+      "topic": "browser-arcade",
+      "status": "PROPOSED_FOR_RESEARCH",
+      "regulated": false,
+      "upfrontCostUsd": 0,
+      "evidence": [
+        {
+          "kind": "public_problem_observation",
+          "source": "github-issues",
+          "url": "https://github.com/zhuyansen/agent-skills-hub/issues/26",
+          "observedAt": "2026-12-18T22:25:56.024744+00:00",
+          "verified": true,
+          "claim": "\u89c6\u9891\u9875\u6bcf\u65e5\u8865\u5145\u62a5\u544a / Video page daily review"
+        },
+        {
+          "kind": "public_problem_observation",
+          "source": "github-issues",
+          "url": "https://github.com/Tammilanit/canccuplatform-next/issues/42",
+          "observedAt": "2026-12-18T22:25:56.024759+00:00",
+          "verified": true,
+          "claim": "Daily digest"
+        }
+      ],
+      "guardrails": [
+        "proposal_is_not_verified_demand",
+        "research_must_define_customer_and_problem",
+        "no_build_before_product_gate"
+      ]
+    },
+    {
+      "id": "proposal:goal-os:001",
+      "topic": "goal-os",
+      "status": "PROPOSED_FOR_RESEARCH",
+      "regulated": false,
+      "upfrontCostUsd": 0,
+      "evidence": [
+        {
+          "kind": "public_problem_observation",
+          "source": "github-issues",
+          "url": "https://github.com/copperisbetter-lang/Wvlrp/issues/29",
+          "observedAt": "2026-12-18T22:25:58.399414+00:00",
+          "verified": true,
+          "claim": "[GATOR COMMS] Shared coordination room \ud83d\udd14"
+        },
+        {
+          "kind": "public_problem_observation",
+          "source": "github-issues",
+          "url": "https://github.com/Sventography/Nova_Tutoring_expo/issues/11",
+          "observedAt": "2026-12-18T22:25:58.399432+00:00",
+          "verified": true,
+          "claim": "Shared development coordination \u2014 Chapter 1 stability + Nova 2.0 expansion"
+        }
+      ],
+      "guardrails": [
+        "proposal_is_not_verified_demand",
+        "research_must_define_customer_and_problem",
+        "no_build_before_product_gate"
+      ]
+    },
+    {
+      "id": "proposal:editorial-evidence:001",
+      "topic": "editorial-evidence",
+      "status": "PROPOSED_FOR_RESEARCH",
+      "regulated": false,
+      "upfrontCostUsd": 0,
+      "evidence": [
+        {
+          "kind": "public_problem_observation",
+          "source": "github-issues",
+          "url": "https://github.com/mantoshkumar1/mantoshkumar1.github.io/issues/98",
+          "observedAt": "2026-12-18T22:25:59.113756+00:00",
+          "verified": true,
+          "claim": "Website central control board \u2014 status, routing, and release handoff"
+        },
+        {
+          "kind": "public_problem_observation",
+          "source": "github-issues",
+          "url": "https://github.com/banodoco/astrid-dev/issues/2696",
+          "observedAt": "2026-12-18T22:25:59.113759+00:00",
+          "verified": true,
+          "claim": "board: release 17 lead"
         }
       ],
       "guardrails": [
