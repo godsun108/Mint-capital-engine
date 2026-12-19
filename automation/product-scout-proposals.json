@@ -1,6 +1,6 @@
 {
   "schema": "mint.product.scout.proposals.v1",
-  "generatedAt": "2026-12-19T05:43:00.991663+00:00",
+  "generatedAt": "2026-12-19T12:45:19.323117+00:00",
   "semantics": "RESEARCH_PROPOSALS_NOT_PRODUCT_CANDIDATES",
   "proposals": [
     {
@@ -14,87 +14,41 @@
           "kind": "public_problem_observation",
           "source": "github-issues",
           "url": "https://github.com/samantha-claw/fairshare-web/issues/3",
-          "observedAt": "2026-12-19T05:42:53.448682+00:00",
+          "observedAt": "2026-12-19T12:45:09.622617+00:00",
           "verified": true,
           "claim": "Coordination"
         },
         {
           "kind": "public_problem_observation",
           "source": "github-issues",
-          "url": "https://github.com/Thmsnrtn/AcreOS/issues/1043",
-          "observedAt": "2026-12-19T05:42:53.448720+00:00",
+          "url": "https://github.com/aisecnomad/Nexus-TatarusGate/issues/1",
+          "observedAt": "2026-12-19T12:45:09.622639+00:00",
           "verified": true,
-          "claim": "Cloud \u2194 Desk coordination"
+          "claim": "Coordination Merge Ledger (CML)"
         },
         {
           "kind": "public_problem_observation",
           "source": "github-issues",
-          "url": "https://github.com/hmcts/cnp-plum-frontend/issues/167",
-          "observedAt": "2026-12-19T05:42:53.448715+00:00",
+          "url": "https://github.com/sneat-co/togethered/issues/3",
+          "observedAt": "2026-12-19T12:45:09.622619+00:00",
           "verified": true,
           "claim": "Dependency Dashboard"
         },
         {
           "kind": "public_problem_observation",
           "source": "github-issues",
-          "url": "https://github.com/hmcts/wa-task-batch-service/issues/87",
-          "observedAt": "2026-12-19T05:42:53.448717+00:00",
+          "url": "https://github.com/hmcts/fact-frontend/issues/772",
+          "observedAt": "2026-12-19T12:45:09.622633+00:00",
           "verified": true,
           "claim": "Dependency Dashboard"
         },
         {
           "kind": "public_problem_observation",
           "source": "github-issues",
-          "url": "https://github.com/hmcts/fact-admin-frontend/issues/3",
-          "observedAt": "2026-12-19T05:42:53.448721+00:00",
+          "url": "https://github.com/hmcts/fact-admin/issues/807",
+          "observedAt": "2026-12-19T12:45:09.622635+00:00",
           "verified": true,
           "claim": "Dependency Dashboard"
-        },
-        {
-          "kind": "public_problem_observation",
-          "source": "github-issues",
-          "url": "https://github.com/sneat-co/top7/issues/2",
-          "observedAt": "2026-12-19T05:42:53.448730+00:00",
-          "verified": true,
-          "claim": "Dependency Dashboard"
-        },
-        {
-          "kind": "public_problem_observation",
-          "source": "github-issues",
-          "url": "https://github.com/Pixel-Eucaristico/DOMUS/issues/25",
-          "observedAt": "2026-12-19T05:42:53.448731+00:00",
-          "verified": true,
-          "claim": "Dependency Dashboard"
-        }
-      ],
-      "guardrails": [
-        "proposal_is_not_verified_demand",
-        "research_must_define_customer_and_problem",
-        "no_build_before_product_gate"
-      ]
-    },
-    {
-      "id": "proposal:software-release-contract:001",
-      "topic": "software-release-contract",
-      "status": "PROPOSED_FOR_RESEARCH",
-      "regulated": false,
-      "upfrontCostUsd": 0,
-      "evidence": [
-        {
-          "kind": "public_problem_observation",
-          "source": "github-issues",
-          "url": "https://github.com/dahailideyu2012/a2a-hub/issues/5",
-          "observedAt": "2026-12-19T05:42:56.207012+00:00",
-          "verified": true,
-          "claim": "[V1.0] \u5b9e\u73b0 ChatGPT \u2194 WorkBuddy \u53cc\u5411\u901a\u4fe1\u95ed\u73af"
-        },
-        {
-          "kind": "public_problem_observation",
-          "source": "github-issues",
-          "url": "https://github.com/hkm665/ADGI-1.0/issues/1",
-          "observedAt": "2026-12-19T05:42:56.207014+00:00",
-          "verified": true,
-          "claim": "[\u534f\u4f5c\u901a\u4fe1] ChatGPT \u2194 \u8c46\u5305 \u53cc\u5411\u7814\u7a76\u901a\u9053"
         }
       ],
       "guardrails": [
@@ -113,18 +67,48 @@
         {
           "kind": "public_problem_observation",
           "source": "github-issues",
-          "url": "https://github.com/akiojin/gwt/issues/5016",
-          "observedAt": "2026-12-19T05:42:58.108287+00:00",
+          "url": "https://github.com/brycejmurrin/f1-game/issues/1780",
+          "observedAt": "2026-12-19T12:45:14.816800+00:00",
           "verified": true,
-          "claim": "SPEC: \u30d5\u30ed\u30f3\u30c8\u30a8\u30f3\u30c9\u306b\u5171\u6709\u72b6\u614b\u30e2\u30c7\u30eb\u3068\u30d7\u30eb\u5f62\u5f0f\u306e\u63cf\u753b\u3092\u5165\u308c\u308b \u2014 66 \u30e2\u30b8\u30e5\u30fc\u30eb 37,260 \u884c\u304c push \u3092\u76f4\u63a5 DOM \u306b\u66f8\u3044\u3066\u304a\u308a\u3001\u9762\u3069\u3046\u3057\u306e\u4e00\u8cab\u6027\u304c\u69cb\u9020\u7684\u306b\u4fdd\u8a3c\u3055\u308c\u3066\u3044\u306a\u3044"
+          "claim": "Board"
         },
         {
           "kind": "public_problem_observation",
           "source": "github-issues",
-          "url": "https://github.com/akiojin/gwt/issues/4777",
-          "observedAt": "2026-12-19T05:42:58.108290+00:00",
+          "url": "https://github.com/d6g8k5htny-coder/main/issues/819",
+          "observedAt": "2026-12-19T12:45:14.816818+00:00",
           "verified": true,
-          "claim": "SPEC: \u30a8\u30fc\u30b8\u30a7\u30f3\u30c8\u7a93\u3092\u81ea\u7531\u914d\u7f6e\u30ad\u30e3\u30f3\u30d0\u30b9\u304b\u3089\u30bf\u30d6\uff0f\u5206\u5272\u3078\u79fb\u3057\u3001\u8d70\u3063\u3066\u3044\u308b\u5168\u30a8\u30fc\u30b8\u30a7\u30f3\u30c8\u304c\u4e00\u76ee\u3067\u898b\u3048\u308b\u9762\u3092\u4f5c\u308b"
+          "claim": "Agent Message Board (continued from #738)"
+        }
+      ],
+      "guardrails": [
+        "proposal_is_not_verified_demand",
+        "research_must_define_customer_and_problem",
+        "no_build_before_product_gate"
+      ]
+    },
+    {
+      "id": "proposal:research-workflow:001",
+      "topic": "research-workflow",
+      "status": "PROPOSED_FOR_RESEARCH",
+      "regulated": false,
+      "upfrontCostUsd": 0,
+      "evidence": [
+        {
+          "kind": "public_problem_observation",
+          "source": "github-issues",
+          "url": "https://github.com/brycejmurrin/f1-game/issues/1780",
+          "observedAt": "2026-12-19T12:45:16.914644+00:00",
+          "verified": true,
+          "claim": "Board"
+        },
+        {
+          "kind": "public_problem_observation",
+          "source": "github-issues",
+          "url": "https://github.com/d6g8k5htny-coder/main/issues/819",
+          "observedAt": "2026-12-19T12:45:16.914650+00:00",
+          "verified": true,
+          "claim": "Agent Message Board (continued from #738)"
         }
       ],
       "guardrails": [
@@ -144,7 +128,7 @@
           "kind": "public_problem_observation",
           "source": "github-issues",
           "url": "https://github.com/ShashankS1011/Annapurna/issues/141",
-          "observedAt": "2026-12-19T05:43:00.595106+00:00",
+          "observedAt": "2026-12-19T12:45:18.126897+00:00",
           "verified": true,
           "claim": "Add PDF export and printable recipe card layout for physical cookbooks"
         },
@@ -152,7 +136,7 @@
           "kind": "public_problem_observation",
           "source": "github-issues",
           "url": "https://github.com/mealie-recipes/mealie/issues/1306",
-          "observedAt": "2026-12-19T05:43:00.595119+00:00",
+          "observedAt": "2026-12-19T12:45:18.126915+00:00",
           "verified": true,
           "claim": "[v1.0.0b] [Task] - Export Recipes and Cookbooks to PDF"
         },
@@ -160,7 +144,7 @@
           "kind": "public_problem_observation",
           "source": "github-issues",
           "url": "https://github.com/IamTugy/recipes/issues/21",
-          "observedAt": "2026-12-19T05:43:00.595121+00:00",
+          "observedAt": "2026-12-19T12:45:18.126924+00:00",
           "verified": true,
           "claim": "Cookbook/collection PDF export"
         },
@@ -168,7 +152,7 @@
           "kind": "public_problem_observation",
           "source": "github-issues",
           "url": "https://github.com/Antonfsp/Recettes/issues/17",
-          "observedAt": "2026-12-19T05:43:00.595110+00:00",
+          "observedAt": "2026-12-19T12:45:18.126903+00:00",
           "verified": true,
           "claim": "Export Event Recipes as Printable A4 Handout Sheet"
         },
@@ -176,7 +160,7 @@
           "kind": "public_problem_observation",
           "source": "github-issues",
           "url": "https://github.com/8-prime/Tasky/issues/32",
-          "observedAt": "2026-12-19T05:43:00.595112+00:00",
+          "observedAt": "2026-12-19T12:45:18.126906+00:00",
           "verified": true,
           "claim": "Export recipes as PDF in a classic cookbook style"
         },
@@ -184,7 +168,7 @@
           "kind": "public_problem_observation",
           "source": "github-issues",
           "url": "https://github.com/cgidzinski/Xendelta-Hub/issues/397",
-          "observedAt": "2026-12-19T05:43:00.595117+00:00",
+          "observedAt": "2026-12-19T12:45:18.126913+00:00",
           "verified": true,
           "claim": "XenKitchen: book covers, a bookshelf picker, and PDF export"
         },
@@ -192,7 +176,7 @@
           "kind": "public_problem_observation",
           "source": "github-issues",
           "url": "https://github.com/mathnauleau/commeat/issues/3",
-          "observedAt": "2026-12-19T05:43:00.595124+00:00",
+          "observedAt": "2026-12-19T12:45:18.126928+00:00",
           "verified": true,
           "claim": "Later: Print full cookbook PDF"
         },
@@ -200,7 +184,7 @@
           "kind": "public_problem_observation",
           "source": "github-issues",
           "url": "https://github.com/Benkendorfer/recipe-manager/issues/7",
-          "observedAt": "2026-12-19T05:43:00.595125+00:00",
+          "observedAt": "2026-12-19T12:45:18.126929+00:00",
           "verified": true,
           "claim": "Import recipes from PDF files"
         },
@@ -208,7 +192,7 @@
           "kind": "public_problem_observation",
           "source": "github-issues",
           "url": "https://github.com/guevara/read-it-later/issues/7826",
-          "observedAt": "2026-12-19T05:43:00.595128+00:00",
+          "observedAt": "2026-12-19T12:45:18.126933+00:00",
           "verified": true,
           "claim": "Rust Language Cheat Sheet"
         },
@@ -216,7 +200,7 @@
           "kind": "public_problem_observation",
           "source": "github-issues",
           "url": "https://github.com/guevara/read-it-later/issues/7825",
-          "observedAt": "2026-12-19T05:43:00.595129+00:00",
+          "observedAt": "2026-12-19T12:45:18.126935+00:00",
           "verified": true,
           "claim": "Rust Language Cheat Sheet"
         }
