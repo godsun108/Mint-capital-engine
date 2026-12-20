@@ -1,6 +1,6 @@
 {
   "schema": "mint.product.scout.proposals.v1",
-  "generatedAt": "2026-12-20T12:51:15.849704+00:00",
+  "generatedAt": "2026-12-20T21:55:15.715164+00:00",
   "semantics": "RESEARCH_PROPOSALS_NOT_PRODUCT_CANDIDATES",
   "proposals": [
     {
@@ -13,34 +13,116 @@
         {
           "kind": "public_problem_observation",
           "source": "github-issues",
-          "url": "https://github.com/Meeovi/AlternateFramework/issues/4",
-          "observedAt": "2026-12-20T12:51:07.718083+00:00",
+          "url": "https://github.com/Thmsnrtn/AcreOS/issues/1043",
+          "observedAt": "2026-12-20T21:55:07.086841+00:00",
           "verified": true,
-          "claim": "Dependency Dashboard"
+          "claim": "Cloud \u2194 Desk coordination"
         },
         {
           "kind": "public_problem_observation",
           "source": "github-issues",
-          "url": "https://github.com/hmcts/cath-service/issues/3",
-          "observedAt": "2026-12-20T12:51:07.718085+00:00",
+          "url": "https://github.com/samantha-claw/fairshare-web/issues/3",
+          "observedAt": "2026-12-20T21:55:07.086842+00:00",
           "verified": true,
-          "claim": "Dependency Dashboard"
+          "claim": "Coordination"
+        }
+      ],
+      "guardrails": [
+        "proposal_is_not_verified_demand",
+        "research_must_define_customer_and_problem",
+        "no_build_before_product_gate"
+      ]
+    },
+    {
+      "id": "proposal:venture-economics:001",
+      "topic": "venture-economics",
+      "status": "PROPOSED_FOR_RESEARCH",
+      "regulated": false,
+      "upfrontCostUsd": 0,
+      "evidence": [
+        {
+          "kind": "public_problem_observation",
+          "source": "github-issues",
+          "url": "https://github.com/abovebeyond4north-netizen/prime-agent/issues/82",
+          "observedAt": "2026-12-20T21:55:07.845757+00:00",
+          "verified": true,
+          "claim": "Project execution coordination backlog"
         },
         {
           "kind": "public_problem_observation",
           "source": "github-issues",
-          "url": "https://github.com/PlayGrifball/GrifballWebApp/issues/81",
-          "observedAt": "2026-12-20T12:51:07.718086+00:00",
+          "url": "https://github.com/ShoreList/ShoreList/issues/645",
+          "observedAt": "2026-12-20T21:55:07.845788+00:00",
           "verified": true,
-          "claim": "Dependency Dashboard"
+          "claim": "Project Vanguard: coordinated tourism-to-business revenue execution"
+        }
+      ],
+      "guardrails": [
+        "proposal_is_not_verified_demand",
+        "research_must_define_customer_and_problem",
+        "no_build_before_product_gate"
+      ]
+    },
+    {
+      "id": "proposal:software-release-contract:001",
+      "topic": "software-release-contract",
+      "status": "PROPOSED_FOR_RESEARCH",
+      "regulated": false,
+      "upfrontCostUsd": 0,
+      "evidence": [
+        {
+          "kind": "public_problem_observation",
+          "source": "github-issues",
+          "url": "https://github.com/banodoco/astrid-dev/issues/4341",
+          "observedAt": "2026-12-20T21:55:09.550648+00:00",
+          "verified": true,
+          "claim": "board: release 18 lead"
         },
         {
           "kind": "public_problem_observation",
           "source": "github-issues",
-          "url": "https://github.com/hmcts/fact-frontend/issues/772",
-          "observedAt": "2026-12-20T12:51:07.718087+00:00",
+          "url": "https://github.com/jerryyyu/shengji/issues/1263",
+          "observedAt": "2026-12-20T21:55:09.550650+00:00",
           "verified": true,
-          "claim": "Dependency Dashboard"
+          "claim": "Investigation board (release 50 \u2192)"
+        },
+        {
+          "kind": "public_problem_observation",
+          "source": "github-issues",
+          "url": "https://github.com/brycejmurrin/f1-game/issues/1780",
+          "observedAt": "2026-12-20T21:55:09.550661+00:00",
+          "verified": true,
+          "claim": "Board"
+        }
+      ],
+      "guardrails": [
+        "proposal_is_not_verified_demand",
+        "research_must_define_customer_and_problem",
+        "no_build_before_product_gate"
+      ]
+    },
+    {
+      "id": "proposal:evidence-packets:001",
+      "topic": "evidence-packets",
+      "status": "PROPOSED_FOR_RESEARCH",
+      "regulated": false,
+      "upfrontCostUsd": 0,
+      "evidence": [
+        {
+          "kind": "public_problem_observation",
+          "source": "github-issues",
+          "url": "https://github.com/jerryyyu/shengji/issues/1263",
+          "observedAt": "2026-12-20T21:55:11.152843+00:00",
+          "verified": true,
+          "claim": "Investigation board (release 50 \u2192)"
+        },
+        {
+          "kind": "public_problem_observation",
+          "source": "github-issues",
+          "url": "https://github.com/brycejmurrin/f1-game/issues/1780",
+          "observedAt": "2026-12-20T21:55:11.152860+00:00",
+          "verified": true,
+          "claim": "Board"
         }
       ],
       "guardrails": [
@@ -60,7 +142,7 @@
           "kind": "public_problem_observation",
           "source": "github-issues",
           "url": "https://github.com/ShashankS1011/Annapurna/issues/141",
-          "observedAt": "2026-12-20T12:51:15.114453+00:00",
+          "observedAt": "2026-12-20T21:55:15.311927+00:00",
           "verified": true,
           "claim": "Add PDF export and printable recipe card layout for physical cookbooks"
         },
@@ -68,7 +150,7 @@
           "kind": "public_problem_observation",
           "source": "github-issues",
           "url": "https://github.com/mealie-recipes/mealie/issues/1306",
-          "observedAt": "2026-12-20T12:51:15.114463+00:00",
+          "observedAt": "2026-12-20T21:55:15.311938+00:00",
           "verified": true,
           "claim": "[v1.0.0b] [Task] - Export Recipes and Cookbooks to PDF"
         },
@@ -76,7 +158,7 @@
           "kind": "public_problem_observation",
           "source": "github-issues",
           "url": "https://github.com/IamTugy/recipes/issues/21",
-          "observedAt": "2026-12-20T12:51:15.114465+00:00",
+          "observedAt": "2026-12-20T21:55:15.311941+00:00",
           "verified": true,
           "claim": "Cookbook/collection PDF export"
         },
@@ -84,7 +166,7 @@
           "kind": "public_problem_observation",
           "source": "github-issues",
           "url": "https://github.com/Antonfsp/Recettes/issues/17",
-          "observedAt": "2026-12-20T12:51:15.114456+00:00",
+          "observedAt": "2026-12-20T21:55:15.311930+00:00",
           "verified": true,
           "claim": "Export Event Recipes as Printable A4 Handout Sheet"
         },
@@ -92,7 +174,7 @@
           "kind": "public_problem_observation",
           "source": "github-issues",
           "url": "https://github.com/8-prime/Tasky/issues/32",
-          "observedAt": "2026-12-20T12:51:15.114457+00:00",
+          "observedAt": "2026-12-20T21:55:15.311931+00:00",
           "verified": true,
           "claim": "Export recipes as PDF in a classic cookbook style"
         },
@@ -100,7 +182,7 @@
           "kind": "public_problem_observation",
           "source": "github-issues",
           "url": "https://github.com/cgidzinski/Xendelta-Hub/issues/397",
-          "observedAt": "2026-12-20T12:51:15.114462+00:00",
+          "observedAt": "2026-12-20T21:55:15.311937+00:00",
           "verified": true,
           "claim": "XenKitchen: book covers, a bookshelf picker, and PDF export"
         },
@@ -108,7 +190,7 @@
           "kind": "public_problem_observation",
           "source": "github-issues",
           "url": "https://github.com/mathnauleau/commeat/issues/3",
-          "observedAt": "2026-12-20T12:51:15.114467+00:00",
+          "observedAt": "2026-12-20T21:55:15.311943+00:00",
           "verified": true,
           "claim": "Later: Print full cookbook PDF"
         },
@@ -116,7 +198,7 @@
           "kind": "public_problem_observation",
           "source": "github-issues",
           "url": "https://github.com/Benkendorfer/recipe-manager/issues/7",
-          "observedAt": "2026-12-20T12:51:15.114468+00:00",
+          "observedAt": "2026-12-20T21:55:15.311946+00:00",
           "verified": true,
           "claim": "Import recipes from PDF files"
         }
