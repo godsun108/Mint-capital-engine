@@ -1,6 +1,6 @@
 {
   "schema": "mint.product.scout.proposals.v1",
-  "generatedAt": "2026-12-20T05:38:25.808153+00:00",
+  "generatedAt": "2026-12-20T12:51:15.849704+00:00",
   "semantics": "RESEARCH_PROPOSALS_NOT_PRODUCT_CANDIDATES",
   "proposals": [
     {
@@ -13,78 +13,34 @@
         {
           "kind": "public_problem_observation",
           "source": "github-issues",
-          "url": "https://github.com/commercetools/merchant-center-application-kit/issues/2351",
-          "observedAt": "2026-12-20T05:38:10.868398+00:00",
+          "url": "https://github.com/Meeovi/AlternateFramework/issues/4",
+          "observedAt": "2026-12-20T12:51:07.718083+00:00",
           "verified": true,
           "claim": "Dependency Dashboard"
         },
         {
           "kind": "public_problem_observation",
           "source": "github-issues",
-          "url": "https://github.com/hmcts/juror-er-portal/issues/1",
-          "observedAt": "2026-12-20T05:38:10.868412+00:00",
+          "url": "https://github.com/hmcts/cath-service/issues/3",
+          "observedAt": "2026-12-20T12:51:07.718085+00:00",
           "verified": true,
           "claim": "Dependency Dashboard"
-        }
-      ],
-      "guardrails": [
-        "proposal_is_not_verified_demand",
-        "research_must_define_customer_and_problem",
-        "no_build_before_product_gate"
-      ]
-    },
-    {
-      "id": "proposal:software-release-contract:001",
-      "topic": "software-release-contract",
-      "status": "PROPOSED_FOR_RESEARCH",
-      "regulated": false,
-      "upfrontCostUsd": 0,
-      "evidence": [
-        {
-          "kind": "public_problem_observation",
-          "source": "github-issues",
-          "url": "https://github.com/KtotheG/Flight/issues/1",
-          "observedAt": "2026-12-20T05:38:14.207822+00:00",
-          "verified": true,
-          "claim": "Parallel delivery workstreams \u2014 Grok and ChatGPT"
         },
         {
           "kind": "public_problem_observation",
           "source": "github-issues",
-          "url": "https://github.com/hkm665/ADGI-1.0/issues/1",
-          "observedAt": "2026-12-20T05:38:14.207868+00:00",
+          "url": "https://github.com/PlayGrifball/GrifballWebApp/issues/81",
+          "observedAt": "2026-12-20T12:51:07.718086+00:00",
           "verified": true,
-          "claim": "[\u534f\u4f5c\u901a\u4fe1] ChatGPT \u2194 \u8c46\u5305 \u53cc\u5411\u7814\u7a76\u901a\u9053"
-        }
-      ],
-      "guardrails": [
-        "proposal_is_not_verified_demand",
-        "research_must_define_customer_and_problem",
-        "no_build_before_product_gate"
-      ]
-    },
-    {
-      "id": "proposal:evidence-packets:001",
-      "topic": "evidence-packets",
-      "status": "PROPOSED_FOR_RESEARCH",
-      "regulated": false,
-      "upfrontCostUsd": 0,
-      "evidence": [
-        {
-          "kind": "public_problem_observation",
-          "source": "github-issues",
-          "url": "https://github.com/weijunswj/ai-agent-toolkit/issues/421",
-          "observedAt": "2026-12-20T05:38:16.231150+00:00",
-          "verified": true,
-          "claim": "[ PARENT THREAD ] Toolkit \u2014 Delivery and Operational Assurance"
+          "claim": "Dependency Dashboard"
         },
         {
           "kind": "public_problem_observation",
           "source": "github-issues",
-          "url": "https://github.com/Swooshz-com/swooshz-quote-auto-generator/issues/143",
-          "observedAt": "2026-12-20T05:38:16.231161+00:00",
+          "url": "https://github.com/hmcts/fact-frontend/issues/772",
+          "observedAt": "2026-12-20T12:51:07.718087+00:00",
           "verified": true,
-          "claim": "[ PARENT THREAD ] SQAG \u2014 Rolling Work Queue"
+          "claim": "Dependency Dashboard"
         }
       ],
       "guardrails": [
@@ -104,7 +60,7 @@
           "kind": "public_problem_observation",
           "source": "github-issues",
           "url": "https://github.com/ShashankS1011/Annapurna/issues/141",
-          "observedAt": "2026-12-20T05:38:19.383289+00:00",
+          "observedAt": "2026-12-20T12:51:15.114453+00:00",
           "verified": true,
           "claim": "Add PDF export and printable recipe card layout for physical cookbooks"
         },
@@ -112,7 +68,7 @@
           "kind": "public_problem_observation",
           "source": "github-issues",
           "url": "https://github.com/mealie-recipes/mealie/issues/1306",
-          "observedAt": "2026-12-20T05:38:19.383301+00:00",
+          "observedAt": "2026-12-20T12:51:15.114463+00:00",
           "verified": true,
           "claim": "[v1.0.0b] [Task] - Export Recipes and Cookbooks to PDF"
         },
@@ -120,7 +76,7 @@
           "kind": "public_problem_observation",
           "source": "github-issues",
           "url": "https://github.com/IamTugy/recipes/issues/21",
-          "observedAt": "2026-12-20T05:38:19.383305+00:00",
+          "observedAt": "2026-12-20T12:51:15.114465+00:00",
           "verified": true,
           "claim": "Cookbook/collection PDF export"
         },
@@ -128,7 +84,7 @@
           "kind": "public_problem_observation",
           "source": "github-issues",
           "url": "https://github.com/Antonfsp/Recettes/issues/17",
-          "observedAt": "2026-12-20T05:38:19.383292+00:00",
+          "observedAt": "2026-12-20T12:51:15.114456+00:00",
           "verified": true,
           "claim": "Export Event Recipes as Printable A4 Handout Sheet"
         },
@@ -136,7 +92,7 @@
           "kind": "public_problem_observation",
           "source": "github-issues",
           "url": "https://github.com/8-prime/Tasky/issues/32",
-          "observedAt": "2026-12-20T05:38:19.383293+00:00",
+          "observedAt": "2026-12-20T12:51:15.114457+00:00",
           "verified": true,
           "claim": "Export recipes as PDF in a classic cookbook style"
         },
@@ -144,7 +100,7 @@
           "kind": "public_problem_observation",
           "source": "github-issues",
           "url": "https://github.com/cgidzinski/Xendelta-Hub/issues/397",
-          "observedAt": "2026-12-20T05:38:19.383300+00:00",
+          "observedAt": "2026-12-20T12:51:15.114462+00:00",
           "verified": true,
           "claim": "XenKitchen: book covers, a bookshelf picker, and PDF export"
         },
@@ -152,7 +108,7 @@
           "kind": "public_problem_observation",
           "source": "github-issues",
           "url": "https://github.com/mathnauleau/commeat/issues/3",
-          "observedAt": "2026-12-20T05:38:19.383308+00:00",
+          "observedAt": "2026-12-20T12:51:15.114467+00:00",
           "verified": true,
           "claim": "Later: Print full cookbook PDF"
         },
@@ -160,175 +116,9 @@
           "kind": "public_problem_observation",
           "source": "github-issues",
           "url": "https://github.com/Benkendorfer/recipe-manager/issues/7",
-          "observedAt": "2026-12-20T05:38:19.383310+00:00",
+          "observedAt": "2026-12-20T12:51:15.114468+00:00",
           "verified": true,
           "claim": "Import recipes from PDF files"
-        },
-        {
-          "kind": "public_problem_observation",
-          "source": "github-issues",
-          "url": "https://github.com/guevara/read-it-later/issues/7826",
-          "observedAt": "2026-12-20T05:38:19.383313+00:00",
-          "verified": true,
-          "claim": "Rust Language Cheat Sheet"
-        },
-        {
-          "kind": "public_problem_observation",
-          "source": "github-issues",
-          "url": "https://github.com/guevara/read-it-later/issues/7825",
-          "observedAt": "2026-12-20T05:38:19.383315+00:00",
-          "verified": true,
-          "claim": "Rust Language Cheat Sheet"
-        }
-      ],
-      "guardrails": [
-        "proposal_is_not_verified_demand",
-        "research_must_define_customer_and_problem",
-        "no_build_before_product_gate"
-      ]
-    },
-    {
-      "id": "proposal:browser-arcade:001",
-      "topic": "browser-arcade",
-      "status": "PROPOSED_FOR_RESEARCH",
-      "regulated": false,
-      "upfrontCostUsd": 0,
-      "evidence": [
-        {
-          "kind": "public_problem_observation",
-          "source": "github-issues",
-          "url": "https://github.com/Tammilanit/canccuplatform-next/issues/42",
-          "observedAt": "2026-12-20T05:38:20.391648+00:00",
-          "verified": true,
-          "claim": "Daily digest"
-        },
-        {
-          "kind": "public_problem_observation",
-          "source": "github-issues",
-          "url": "https://github.com/zhuyansen/agent-skills-hub/issues/26",
-          "observedAt": "2026-12-20T05:38:20.391650+00:00",
-          "verified": true,
-          "claim": "\u89c6\u9891\u9875\u6bcf\u65e5\u8865\u5145\u62a5\u544a / Video page daily review"
-        }
-      ],
-      "guardrails": [
-        "proposal_is_not_verified_demand",
-        "research_must_define_customer_and_problem",
-        "no_build_before_product_gate"
-      ]
-    },
-    {
-      "id": "proposal:forecasting:001",
-      "topic": "forecasting",
-      "status": "PROPOSED_FOR_RESEARCH",
-      "regulated": false,
-      "upfrontCostUsd": 0,
-      "evidence": [
-        {
-          "kind": "public_problem_observation",
-          "source": "github-issues",
-          "url": "https://github.com/leenadav/Self-Evolving/issues/392",
-          "observedAt": "2026-12-20T05:38:22.657858+00:00",
-          "verified": true,
-          "claim": "Research mailbox for Astra and Claude Opus"
-        },
-        {
-          "kind": "public_problem_observation",
-          "source": "github-issues",
-          "url": "https://github.com/dkaps6/imtiredofthis/issues/535",
-          "observedAt": "2026-12-20T05:38:22.657868+00:00",
-          "verified": true,
-          "claim": "GPT-5.6 + Claude joint research control room"
-        }
-      ],
-      "guardrails": [
-        "proposal_is_not_verified_demand",
-        "research_must_define_customer_and_problem",
-        "no_build_before_product_gate"
-      ]
-    },
-    {
-      "id": "proposal:goal-os:001",
-      "topic": "goal-os",
-      "status": "PROPOSED_FOR_RESEARCH",
-      "regulated": false,
-      "upfrontCostUsd": 0,
-      "evidence": [
-        {
-          "kind": "public_problem_observation",
-          "source": "github-issues",
-          "url": "https://github.com/copperisbetter-lang/Wvlrp/issues/29",
-          "observedAt": "2026-12-20T05:38:23.634847+00:00",
-          "verified": true,
-          "claim": "[GATOR COMMS] Shared coordination room \ud83d\udd14"
-        },
-        {
-          "kind": "public_problem_observation",
-          "source": "github-issues",
-          "url": "https://github.com/Sventography/Nova_Tutoring_expo/issues/11",
-          "observedAt": "2026-12-20T05:38:23.634869+00:00",
-          "verified": true,
-          "claim": "Shared development coordination \u2014 Chapter 1 stability + Nova 2.0 expansion"
-        }
-      ],
-      "guardrails": [
-        "proposal_is_not_verified_demand",
-        "research_must_define_customer_and_problem",
-        "no_build_before_product_gate"
-      ]
-    },
-    {
-      "id": "proposal:editorial-evidence:001",
-      "topic": "editorial-evidence",
-      "status": "PROPOSED_FOR_RESEARCH",
-      "regulated": false,
-      "upfrontCostUsd": 0,
-      "evidence": [
-        {
-          "kind": "public_problem_observation",
-          "source": "github-issues",
-          "url": "https://github.com/banodoco/astrid-dev/issues/4341",
-          "observedAt": "2026-12-20T05:38:24.664476+00:00",
-          "verified": true,
-          "claim": "board: release 18 lead"
-        },
-        {
-          "kind": "public_problem_observation",
-          "source": "github-issues",
-          "url": "https://github.com/mantoshkumar1/mantoshkumar1.github.io/issues/98",
-          "observedAt": "2026-12-20T05:38:24.664486+00:00",
-          "verified": true,
-          "claim": "Website central control board \u2014 status, routing, and release handoff"
-        }
-      ],
-      "guardrails": [
-        "proposal_is_not_verified_demand",
-        "research_must_define_customer_and_problem",
-        "no_build_before_product_gate"
-      ]
-    },
-    {
-      "id": "proposal:subscription-service:001",
-      "topic": "subscription-service",
-      "status": "PROPOSED_FOR_RESEARCH",
-      "regulated": false,
-      "upfrontCostUsd": 0,
-      "evidence": [
-        {
-          "kind": "public_problem_observation",
-          "source": "github-issues",
-          "url": "https://github.com/weijunswj/ai-agent-toolkit/issues/421",
-          "observedAt": "2026-12-20T05:38:25.714888+00:00",
-          "verified": true,
-          "claim": "[ PARENT THREAD ] Toolkit \u2014 Delivery and Operational Assurance"
-        },
-        {
-          "kind": "public_problem_observation",
-          "source": "github-issues",
-          "url": "https://github.com/Swooshz-com/swooshz-quote-auto-generator/issues/143",
-          "observedAt": "2026-12-20T05:38:25.714894+00:00",
-          "verified": true,
-          "claim": "[ PARENT THREAD ] SQAG \u2014 Rolling Work Queue"
         }
       ],
       "guardrails": [
