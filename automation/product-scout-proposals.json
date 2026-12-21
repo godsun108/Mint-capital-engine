@@ -1,6 +1,6 @@
 {
   "schema": "mint.product.scout.proposals.v1",
-  "generatedAt": "2026-12-21T06:17:34.439916+00:00",
+  "generatedAt": "2026-12-21T16:11:34.768677+00:00",
   "semantics": "RESEARCH_PROPOSALS_NOT_PRODUCT_CANDIDATES",
   "proposals": [
     {
@@ -13,136 +13,34 @@
         {
           "kind": "public_problem_observation",
           "source": "github-issues",
-          "url": "https://github.com/RachEma-ux/Fadi/issues/847",
-          "observedAt": "2026-12-21T06:17:26.225948+00:00",
+          "url": "https://github.com/aisecnomad/Nexus-TatarusGate/issues/1",
+          "observedAt": "2026-12-21T16:11:22.537694+00:00",
           "verified": true,
-          "claim": "Coordination agents \u2014 suite de #825 (n\u00b0 3)"
+          "claim": "Coordination Merge Ledger (CML)"
         },
         {
           "kind": "public_problem_observation",
           "source": "github-issues",
           "url": "https://github.com/samantha-claw/fairshare-web/issues/3",
-          "observedAt": "2026-12-21T06:17:26.225957+00:00",
+          "observedAt": "2026-12-21T16:11:22.537727+00:00",
           "verified": true,
           "claim": "Coordination"
         },
         {
           "kind": "public_problem_observation",
           "source": "github-issues",
+          "url": "https://github.com/RachEma-ux/Fadi/issues/847",
+          "observedAt": "2026-12-21T16:11:22.537713+00:00",
+          "verified": true,
+          "claim": "Coordination agents \u2014 suite de #825 (n\u00b0 3)"
+        },
+        {
+          "kind": "public_problem_observation",
+          "source": "github-issues",
           "url": "https://github.com/Thmsnrtn/AcreOS/issues/1043",
-          "observedAt": "2026-12-21T06:17:26.225950+00:00",
+          "observedAt": "2026-12-21T16:11:22.537723+00:00",
           "verified": true,
           "claim": "Cloud \u2194 Desk coordination"
-        },
-        {
-          "kind": "public_problem_observation",
-          "source": "github-issues",
-          "url": "https://github.com/sneat-co/sneat-club/issues/4",
-          "observedAt": "2026-12-21T06:17:26.225952+00:00",
-          "verified": true,
-          "claim": "Dependency Dashboard"
-        },
-        {
-          "kind": "public_problem_observation",
-          "source": "github-issues",
-          "url": "https://github.com/hmcts/appreg-frontend/issues/2",
-          "observedAt": "2026-12-21T06:17:26.225954+00:00",
-          "verified": true,
-          "claim": "Dependency Dashboard"
-        },
-        {
-          "kind": "public_problem_observation",
-          "source": "github-issues",
-          "url": "https://github.com/hmcts/cath-service/issues/3",
-          "observedAt": "2026-12-21T06:17:26.225965+00:00",
-          "verified": true,
-          "claim": "Dependency Dashboard"
-        },
-        {
-          "kind": "public_problem_observation",
-          "source": "github-issues",
-          "url": "https://github.com/dto-btn/ssc-assistant/issues/990",
-          "observedAt": "2026-12-21T06:17:26.225967+00:00",
-          "verified": true,
-          "claim": "Dependency Dashboard"
-        },
-        {
-          "kind": "public_problem_observation",
-          "source": "github-issues",
-          "url": "https://github.com/hmcts/wa-task-batch-service/issues/87",
-          "observedAt": "2026-12-21T06:17:26.225969+00:00",
-          "verified": true,
-          "claim": "Dependency Dashboard"
-        },
-        {
-          "kind": "public_problem_observation",
-          "source": "github-issues",
-          "url": "https://github.com/hmcts/sptribs-frontend/issues/444",
-          "observedAt": "2026-12-21T06:17:26.225971+00:00",
-          "verified": true,
-          "claim": "Dependency Dashboard"
-        },
-        {
-          "kind": "public_problem_observation",
-          "source": "github-issues",
-          "url": "https://github.com/hmcts/fact-frontend/issues/772",
-          "observedAt": "2026-12-21T06:17:26.225973+00:00",
-          "verified": true,
-          "claim": "Dependency Dashboard"
-        },
-        {
-          "kind": "public_problem_observation",
-          "source": "github-issues",
-          "url": "https://github.com/mitodl/mitxpro/issues/2711",
-          "observedAt": "2026-12-21T06:17:26.225974+00:00",
-          "verified": true,
-          "claim": "Dependency Dashboard"
-        },
-        {
-          "kind": "public_problem_observation",
-          "source": "github-issues",
-          "url": "https://github.com/hmcts/nfdiv-frontend/issues/3049",
-          "observedAt": "2026-12-21T06:17:26.225977+00:00",
-          "verified": true,
-          "claim": "Dependency Dashboard"
-        },
-        {
-          "kind": "public_problem_observation",
-          "source": "github-issues",
-          "url": "https://github.com/hmcts/juror-er-portal/issues/1",
-          "observedAt": "2026-12-21T06:17:26.225978+00:00",
-          "verified": true,
-          "claim": "Dependency Dashboard"
-        }
-      ],
-      "guardrails": [
-        "proposal_is_not_verified_demand",
-        "research_must_define_customer_and_problem",
-        "no_build_before_product_gate"
-      ]
-    },
-    {
-      "id": "proposal:software-release-contract:001",
-      "topic": "software-release-contract",
-      "status": "PROPOSED_FOR_RESEARCH",
-      "regulated": false,
-      "upfrontCostUsd": 0,
-      "evidence": [
-        {
-          "kind": "public_problem_observation",
-          "source": "github-issues",
-          "url": "https://github.com/jerryyyu/shengji/issues/1263",
-          "observedAt": "2026-12-21T06:17:28.992241+00:00",
-          "verified": true,
-          "claim": "Investigation board (release 50 \u2192)"
-        },
-        {
-          "kind": "public_problem_observation",
-          "source": "github-issues",
-          "url": "https://github.com/brycejmurrin/f1-game/issues/1780",
-          "observedAt": "2026-12-21T06:17:28.992259+00:00",
-          "verified": true,
-          "claim": "Board"
         }
       ],
       "guardrails": [
@@ -161,112 +59,18 @@
         {
           "kind": "public_problem_observation",
           "source": "github-issues",
-          "url": "https://github.com/d6g8k5htny-coder/main/issues/819",
-          "observedAt": "2026-12-21T06:17:30.720214+00:00",
+          "url": "https://github.com/Swooshz-com/swooshz-quote-auto-generator/issues/143",
+          "observedAt": "2026-12-21T16:11:29.363111+00:00",
           "verified": true,
-          "claim": "Agent Message Board (continued from #738)"
+          "claim": "[ PARENT THREAD ] SQAG \u2014 Rolling Work Queue"
         },
         {
           "kind": "public_problem_observation",
           "source": "github-issues",
-          "url": "https://github.com/brycejmurrin/f1-game/issues/1780",
-          "observedAt": "2026-12-21T06:17:30.720258+00:00",
+          "url": "https://github.com/weijunswj/ai-agent-toolkit/issues/421",
+          "observedAt": "2026-12-21T16:11:29.363121+00:00",
           "verified": true,
-          "claim": "Board"
-        },
-        {
-          "kind": "public_problem_observation",
-          "source": "github-issues",
-          "url": "https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/35",
-          "observedAt": "2026-12-21T06:17:30.720229+00:00",
-          "verified": true,
-          "claim": "Gobbs Returns for Conjoined Regarding and Retreading"
-        },
-        {
-          "kind": "public_problem_observation",
-          "source": "github-issues",
-          "url": "https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/37",
-          "observedAt": "2026-12-21T06:17:30.720234+00:00",
-          "verified": true,
-          "claim": "Earline Returns for Conjoined Regarding and Retreading"
-        },
-        {
-          "kind": "public_problem_observation",
-          "source": "github-issues",
-          "url": "https://github.com/ih8scargo/public_situation_machine_turn_zero/issues/36",
-          "observedAt": "2026-12-21T06:17:30.720240+00:00",
-          "verified": true,
-          "claim": "Bill Returns for Conjoined Regarding and Retreading"
-        },
-        {
-          "kind": "public_problem_observation",
-          "source": "github-issues",
-          "url": "https://github.com/jerryyyu/shengji/issues/1263",
-          "observedAt": "2026-12-21T06:17:30.720256+00:00",
-          "verified": true,
-          "claim": "Investigation board (release 50 \u2192)"
-        }
-      ],
-      "guardrails": [
-        "proposal_is_not_verified_demand",
-        "research_must_define_customer_and_problem",
-        "no_build_before_product_gate"
-      ]
-    },
-    {
-      "id": "proposal:research-workflow:001",
-      "topic": "research-workflow",
-      "status": "PROPOSED_FOR_RESEARCH",
-      "regulated": false,
-      "upfrontCostUsd": 0,
-      "evidence": [
-        {
-          "kind": "public_problem_observation",
-          "source": "github-issues",
-          "url": "https://github.com/d6g8k5htny-coder/main/issues/819",
-          "observedAt": "2026-12-21T06:17:32.204757+00:00",
-          "verified": true,
-          "claim": "Agent Message Board (continued from #738)"
-        },
-        {
-          "kind": "public_problem_observation",
-          "source": "github-issues",
-          "url": "https://github.com/brycejmurrin/f1-game/issues/1780",
-          "observedAt": "2026-12-21T06:17:32.204766+00:00",
-          "verified": true,
-          "claim": "Board"
-        },
-        {
-          "kind": "public_problem_observation",
-          "source": "github-issues",
-          "url": "https://github.com/Thmsnrtn/AcreOS/issues/1043",
-          "observedAt": "2026-12-21T06:17:32.204763+00:00",
-          "verified": true,
-          "claim": "Cloud \u2194 Desk coordination"
-        },
-        {
-          "kind": "public_problem_observation",
-          "source": "github-issues",
-          "url": "https://github.com/samantha-claw/fairshare-web/issues/3",
-          "observedAt": "2026-12-21T06:17:32.204783+00:00",
-          "verified": true,
-          "claim": "Coordination"
-        },
-        {
-          "kind": "public_problem_observation",
-          "source": "github-issues",
-          "url": "https://github.com/AIFreedomTrustFederation/www.aifreedomtrust.com/issues/82",
-          "observedAt": "2026-12-21T06:17:32.204791+00:00",
-          "verified": true,
-          "claim": "Claude \u2194 GPT coordination"
-        },
-        {
-          "kind": "public_problem_observation",
-          "source": "github-issues",
-          "url": "https://github.com/Eternally-Thriving-Grandmasterism/Powrush-MMO/issues/1169",
-          "observedAt": "2026-12-21T06:17:32.204787+00:00",
-          "verified": true,
-          "claim": "COUNCIL BOARD (2)"
+          "claim": "[ PARENT THREAD ] Toolkit \u2014 Delivery and Operational Assurance"
         }
       ],
       "guardrails": [
@@ -286,7 +90,7 @@
           "kind": "public_problem_observation",
           "source": "github-issues",
           "url": "https://github.com/ShashankS1011/Annapurna/issues/141",
-          "observedAt": "2026-12-21T06:17:33.887288+00:00",
+          "observedAt": "2026-12-21T16:11:33.533259+00:00",
           "verified": true,
           "claim": "Add PDF export and printable recipe card layout for physical cookbooks"
         },
@@ -294,7 +98,7 @@
           "kind": "public_problem_observation",
           "source": "github-issues",
           "url": "https://github.com/mealie-recipes/mealie/issues/1306",
-          "observedAt": "2026-12-21T06:17:33.887305+00:00",
+          "observedAt": "2026-12-21T16:11:33.533269+00:00",
           "verified": true,
           "claim": "[v1.0.0b] [Task] - Export Recipes and Cookbooks to PDF"
         },
@@ -302,7 +106,7 @@
           "kind": "public_problem_observation",
           "source": "github-issues",
           "url": "https://github.com/IamTugy/recipes/issues/21",
-          "observedAt": "2026-12-21T06:17:33.887308+00:00",
+          "observedAt": "2026-12-21T16:11:33.533271+00:00",
           "verified": true,
           "claim": "Cookbook/collection PDF export"
         },
@@ -310,7 +114,7 @@
           "kind": "public_problem_observation",
           "source": "github-issues",
           "url": "https://github.com/Antonfsp/Recettes/issues/17",
-          "observedAt": "2026-12-21T06:17:33.887293+00:00",
+          "observedAt": "2026-12-21T16:11:33.533261+00:00",
           "verified": true,
           "claim": "Export Event Recipes as Printable A4 Handout Sheet"
         },
@@ -318,7 +122,7 @@
           "kind": "public_problem_observation",
           "source": "github-issues",
           "url": "https://github.com/8-prime/Tasky/issues/32",
-          "observedAt": "2026-12-21T06:17:33.887295+00:00",
+          "observedAt": "2026-12-21T16:11:33.533262+00:00",
           "verified": true,
           "claim": "Export recipes as PDF in a classic cookbook style"
         },
@@ -326,7 +130,7 @@
           "kind": "public_problem_observation",
           "source": "github-issues",
           "url": "https://github.com/cgidzinski/Xendelta-Hub/issues/397",
-          "observedAt": "2026-12-21T06:17:33.887303+00:00",
+          "observedAt": "2026-12-21T16:11:33.533267+00:00",
           "verified": true,
           "claim": "XenKitchen: book covers, a bookshelf picker, and PDF export"
         },
@@ -334,7 +138,7 @@
           "kind": "public_problem_observation",
           "source": "github-issues",
           "url": "https://github.com/mathnauleau/commeat/issues/3",
-          "observedAt": "2026-12-21T06:17:33.887312+00:00",
+          "observedAt": "2026-12-21T16:11:33.533273+00:00",
           "verified": true,
           "claim": "Later: Print full cookbook PDF"
         },
@@ -342,7 +146,7 @@
           "kind": "public_problem_observation",
           "source": "github-issues",
           "url": "https://github.com/Benkendorfer/recipe-manager/issues/7",
-          "observedAt": "2026-12-21T06:17:33.887314+00:00",
+          "observedAt": "2026-12-21T16:11:33.533275+00:00",
           "verified": true,
           "claim": "Import recipes from PDF files"
         }
