@@ -1,6 +1,6 @@
 {
   "schema": "mint.product.scout.proposals.v1",
-  "generatedAt": "2026-12-21T16:11:34.768677+00:00",
+  "generatedAt": "2026-12-22T00:59:13.893725+00:00",
   "semantics": "RESEARCH_PROPOSALS_NOT_PRODUCT_CANDIDATES",
   "proposals": [
     {
@@ -13,142 +13,50 @@
         {
           "kind": "public_problem_observation",
           "source": "github-issues",
-          "url": "https://github.com/aisecnomad/Nexus-TatarusGate/issues/1",
-          "observedAt": "2026-12-21T16:11:22.537694+00:00",
+          "url": "https://github.com/sneat-co/videostreaming/issues/1",
+          "observedAt": "2026-12-22T00:59:11.319328+00:00",
           "verified": true,
-          "claim": "Coordination Merge Ledger (CML)"
+          "claim": "Dependency Dashboard"
+        },
+        {
+          "kind": "public_problem_observation",
+          "source": "github-issues",
+          "url": "https://github.com/sneat-co/prioritarius/issues/1",
+          "observedAt": "2026-12-22T00:59:11.319332+00:00",
+          "verified": true,
+          "claim": "Dependency Dashboard"
+        },
+        {
+          "kind": "public_problem_observation",
+          "source": "github-issues",
+          "url": "https://github.com/sneat-co/sneat-club/issues/4",
+          "observedAt": "2026-12-22T00:59:11.319336+00:00",
+          "verified": true,
+          "claim": "Dependency Dashboard"
+        },
+        {
+          "kind": "public_problem_observation",
+          "source": "github-issues",
+          "url": "https://github.com/commercetools/merchant-center-application-kit/issues/2351",
+          "observedAt": "2026-12-22T00:59:11.319346+00:00",
+          "verified": true,
+          "claim": "Dependency Dashboard"
         },
         {
           "kind": "public_problem_observation",
           "source": "github-issues",
           "url": "https://github.com/samantha-claw/fairshare-web/issues/3",
-          "observedAt": "2026-12-21T16:11:22.537727+00:00",
+          "observedAt": "2026-12-22T00:59:11.319334+00:00",
           "verified": true,
           "claim": "Coordination"
         },
         {
           "kind": "public_problem_observation",
           "source": "github-issues",
-          "url": "https://github.com/RachEma-ux/Fadi/issues/847",
-          "observedAt": "2026-12-21T16:11:22.537713+00:00",
-          "verified": true,
-          "claim": "Coordination agents \u2014 suite de #825 (n\u00b0 3)"
-        },
-        {
-          "kind": "public_problem_observation",
-          "source": "github-issues",
           "url": "https://github.com/Thmsnrtn/AcreOS/issues/1043",
-          "observedAt": "2026-12-21T16:11:22.537723+00:00",
+          "observedAt": "2026-12-22T00:59:11.319340+00:00",
           "verified": true,
           "claim": "Cloud \u2194 Desk coordination"
-        }
-      ],
-      "guardrails": [
-        "proposal_is_not_verified_demand",
-        "research_must_define_customer_and_problem",
-        "no_build_before_product_gate"
-      ]
-    },
-    {
-      "id": "proposal:evidence-packets:001",
-      "topic": "evidence-packets",
-      "status": "PROPOSED_FOR_RESEARCH",
-      "regulated": false,
-      "upfrontCostUsd": 0,
-      "evidence": [
-        {
-          "kind": "public_problem_observation",
-          "source": "github-issues",
-          "url": "https://github.com/Swooshz-com/swooshz-quote-auto-generator/issues/143",
-          "observedAt": "2026-12-21T16:11:29.363111+00:00",
-          "verified": true,
-          "claim": "[ PARENT THREAD ] SQAG \u2014 Rolling Work Queue"
-        },
-        {
-          "kind": "public_problem_observation",
-          "source": "github-issues",
-          "url": "https://github.com/weijunswj/ai-agent-toolkit/issues/421",
-          "observedAt": "2026-12-21T16:11:29.363121+00:00",
-          "verified": true,
-          "claim": "[ PARENT THREAD ] Toolkit \u2014 Delivery and Operational Assurance"
-        }
-      ],
-      "guardrails": [
-        "proposal_is_not_verified_demand",
-        "research_must_define_customer_and_problem",
-        "no_build_before_product_gate"
-      ]
-    },
-    {
-      "id": "proposal:cookbook-export:001",
-      "topic": "cookbook-export",
-      "status": "PROPOSED_FOR_RESEARCH",
-      "regulated": false,
-      "upfrontCostUsd": 0,
-      "evidence": [
-        {
-          "kind": "public_problem_observation",
-          "source": "github-issues",
-          "url": "https://github.com/ShashankS1011/Annapurna/issues/141",
-          "observedAt": "2026-12-21T16:11:33.533259+00:00",
-          "verified": true,
-          "claim": "Add PDF export and printable recipe card layout for physical cookbooks"
-        },
-        {
-          "kind": "public_problem_observation",
-          "source": "github-issues",
-          "url": "https://github.com/mealie-recipes/mealie/issues/1306",
-          "observedAt": "2026-12-21T16:11:33.533269+00:00",
-          "verified": true,
-          "claim": "[v1.0.0b] [Task] - Export Recipes and Cookbooks to PDF"
-        },
-        {
-          "kind": "public_problem_observation",
-          "source": "github-issues",
-          "url": "https://github.com/IamTugy/recipes/issues/21",
-          "observedAt": "2026-12-21T16:11:33.533271+00:00",
-          "verified": true,
-          "claim": "Cookbook/collection PDF export"
-        },
-        {
-          "kind": "public_problem_observation",
-          "source": "github-issues",
-          "url": "https://github.com/Antonfsp/Recettes/issues/17",
-          "observedAt": "2026-12-21T16:11:33.533261+00:00",
-          "verified": true,
-          "claim": "Export Event Recipes as Printable A4 Handout Sheet"
-        },
-        {
-          "kind": "public_problem_observation",
-          "source": "github-issues",
-          "url": "https://github.com/8-prime/Tasky/issues/32",
-          "observedAt": "2026-12-21T16:11:33.533262+00:00",
-          "verified": true,
-          "claim": "Export recipes as PDF in a classic cookbook style"
-        },
-        {
-          "kind": "public_problem_observation",
-          "source": "github-issues",
-          "url": "https://github.com/cgidzinski/Xendelta-Hub/issues/397",
-          "observedAt": "2026-12-21T16:11:33.533267+00:00",
-          "verified": true,
-          "claim": "XenKitchen: book covers, a bookshelf picker, and PDF export"
-        },
-        {
-          "kind": "public_problem_observation",
-          "source": "github-issues",
-          "url": "https://github.com/mathnauleau/commeat/issues/3",
-          "observedAt": "2026-12-21T16:11:33.533273+00:00",
-          "verified": true,
-          "claim": "Later: Print full cookbook PDF"
-        },
-        {
-          "kind": "public_problem_observation",
-          "source": "github-issues",
-          "url": "https://github.com/Benkendorfer/recipe-manager/issues/7",
-          "observedAt": "2026-12-21T16:11:33.533275+00:00",
-          "verified": true,
-          "claim": "Import recipes from PDF files"
         }
       ],
       "guardrails": [
