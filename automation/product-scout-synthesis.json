@@ -1,13 +1,19 @@
 {
   "schema": "mint.product.scout.synthesis.v1",
-  "generatedAt": "2026-12-26T13:43:39.503969+00:00",
+  "generatedAt": "2026-12-26T22:24:32.703138+00:00",
   "clusters": [
     {
       "topic": "express-typescript",
       "observationCount": 20,
       "distinctSources": 20,
-      "relatedPairs": [],
-      "promotionEligible": false,
+      "relatedPairs": [
+        {
+          "a": "https://github.com/Kai-Hacks-AI/KHAI-PLAYS/issues/241",
+          "b": "https://github.com/Kai-Hacks-AI/KHAI-PLAYS/issues/297",
+          "similarity": 0.25
+        }
+      ],
+      "promotionEligible": true,
       "semantics": "SYNTHESIS_ONLY_RESEARCH_MUST_CHALLENGE"
     },
     {
@@ -16,233 +22,78 @@
       "distinctSources": 20,
       "relatedPairs": [
         {
-          "a": "https://github.com/avuny/platform/issues/6",
-          "b": "https://github.com/samantha-claw/fairshare-web/issues/3",
-          "similarity": 0.2
+          "a": "https://github.com/sneat-co/togethered/issues/3",
+          "b": "https://github.com/commercetools/merchant-center-application-kit/issues/2351",
+          "similarity": 1.0
         },
         {
-          "a": "https://github.com/commercetools/merchant-center-application-kit/issues/2351",
-          "b": "https://github.com/sneat-co/prioritarius/issues/1",
+          "a": "https://github.com/sneat-co/togethered/issues/3",
+          "b": "https://github.com/sneat-co/circleus/issues/1",
+          "similarity": 1.0
+        },
+        {
+          "a": "https://github.com/sneat-co/togethered/issues/3",
+          "b": "https://github.com/PlayGrifball/GrifballWebApp/issues/81",
+          "similarity": 1.0
+        },
+        {
+          "a": "https://github.com/sneat-co/togethered/issues/3",
+          "b": "https://github.com/sneat-co/top7/issues/2",
+          "similarity": 1.0
+        },
+        {
+          "a": "https://github.com/sneat-co/togethered/issues/3",
+          "b": "https://github.com/sneat-co/intouchios/issues/1",
           "similarity": 1.0
         },
         {
           "a": "https://github.com/commercetools/merchant-center-application-kit/issues/2351",
-          "b": "https://github.com/hmcts/fact-frontend/issues/772",
+          "b": "https://github.com/sneat-co/circleus/issues/1",
           "similarity": 1.0
         },
         {
           "a": "https://github.com/commercetools/merchant-center-application-kit/issues/2351",
-          "b": "https://github.com/sneat-co/sneat-club/issues/4",
+          "b": "https://github.com/PlayGrifball/GrifballWebApp/issues/81",
           "similarity": 1.0
         },
         {
           "a": "https://github.com/commercetools/merchant-center-application-kit/issues/2351",
-          "b": "https://github.com/hmcts/pcs-frontend/issues/10",
+          "b": "https://github.com/sneat-co/top7/issues/2",
           "similarity": 1.0
         },
         {
           "a": "https://github.com/commercetools/merchant-center-application-kit/issues/2351",
-          "b": "https://github.com/hmcts/wa-task-batch-service/issues/87",
+          "b": "https://github.com/sneat-co/intouchios/issues/1",
           "similarity": 1.0
         },
         {
-          "a": "https://github.com/commercetools/merchant-center-application-kit/issues/2351",
-          "b": "https://github.com/sneat-co/calendarius/issues/9",
+          "a": "https://github.com/sneat-co/circleus/issues/1",
+          "b": "https://github.com/PlayGrifball/GrifballWebApp/issues/81",
           "similarity": 1.0
         },
         {
-          "a": "https://github.com/commercetools/merchant-center-application-kit/issues/2351",
-          "b": "https://github.com/hmcts/appreg-frontend/issues/2",
+          "a": "https://github.com/sneat-co/circleus/issues/1",
+          "b": "https://github.com/sneat-co/top7/issues/2",
           "similarity": 1.0
         },
         {
-          "a": "https://github.com/commercetools/merchant-center-application-kit/issues/2351",
-          "b": "https://github.com/hmcts/sptribs-dss-update-case-web/issues/1",
+          "a": "https://github.com/sneat-co/circleus/issues/1",
+          "b": "https://github.com/sneat-co/intouchios/issues/1",
           "similarity": 1.0
         },
         {
-          "a": "https://github.com/commercetools/merchant-center-application-kit/issues/2351",
-          "b": "https://github.com/hmcts/sptribs-frontend/issues/444",
+          "a": "https://github.com/PlayGrifball/GrifballWebApp/issues/81",
+          "b": "https://github.com/sneat-co/top7/issues/2",
           "similarity": 1.0
         },
         {
-          "a": "https://github.com/sneat-co/prioritarius/issues/1",
-          "b": "https://github.com/hmcts/fact-frontend/issues/772",
+          "a": "https://github.com/PlayGrifball/GrifballWebApp/issues/81",
+          "b": "https://github.com/sneat-co/intouchios/issues/1",
           "similarity": 1.0
         },
         {
-          "a": "https://github.com/sneat-co/prioritarius/issues/1",
-          "b": "https://github.com/sneat-co/sneat-club/issues/4",
-          "similarity": 1.0
-        },
-        {
-          "a": "https://github.com/sneat-co/prioritarius/issues/1",
-          "b": "https://github.com/hmcts/pcs-frontend/issues/10",
-          "similarity": 1.0
-        },
-        {
-          "a": "https://github.com/sneat-co/prioritarius/issues/1",
-          "b": "https://github.com/hmcts/wa-task-batch-service/issues/87",
-          "similarity": 1.0
-        },
-        {
-          "a": "https://github.com/sneat-co/prioritarius/issues/1",
-          "b": "https://github.com/sneat-co/calendarius/issues/9",
-          "similarity": 1.0
-        },
-        {
-          "a": "https://github.com/sneat-co/prioritarius/issues/1",
-          "b": "https://github.com/hmcts/appreg-frontend/issues/2",
-          "similarity": 1.0
-        },
-        {
-          "a": "https://github.com/sneat-co/prioritarius/issues/1",
-          "b": "https://github.com/hmcts/sptribs-dss-update-case-web/issues/1",
-          "similarity": 1.0
-        },
-        {
-          "a": "https://github.com/sneat-co/prioritarius/issues/1",
-          "b": "https://github.com/hmcts/sptribs-frontend/issues/444",
-          "similarity": 1.0
-        },
-        {
-          "a": "https://github.com/hmcts/fact-frontend/issues/772",
-          "b": "https://github.com/sneat-co/sneat-club/issues/4",
-          "similarity": 1.0
-        },
-        {
-          "a": "https://github.com/hmcts/fact-frontend/issues/772",
-          "b": "https://github.com/hmcts/pcs-frontend/issues/10",
-          "similarity": 1.0
-        },
-        {
-          "a": "https://github.com/hmcts/fact-frontend/issues/772",
-          "b": "https://github.com/hmcts/wa-task-batch-service/issues/87",
-          "similarity": 1.0
-        },
-        {
-          "a": "https://github.com/hmcts/fact-frontend/issues/772",
-          "b": "https://github.com/sneat-co/calendarius/issues/9",
-          "similarity": 1.0
-        },
-        {
-          "a": "https://github.com/hmcts/fact-frontend/issues/772",
-          "b": "https://github.com/hmcts/appreg-frontend/issues/2",
-          "similarity": 1.0
-        },
-        {
-          "a": "https://github.com/hmcts/fact-frontend/issues/772",
-          "b": "https://github.com/hmcts/sptribs-dss-update-case-web/issues/1",
-          "similarity": 1.0
-        },
-        {
-          "a": "https://github.com/hmcts/fact-frontend/issues/772",
-          "b": "https://github.com/hmcts/sptribs-frontend/issues/444",
-          "similarity": 1.0
-        },
-        {
-          "a": "https://github.com/sneat-co/sneat-club/issues/4",
-          "b": "https://github.com/hmcts/pcs-frontend/issues/10",
-          "similarity": 1.0
-        },
-        {
-          "a": "https://github.com/sneat-co/sneat-club/issues/4",
-          "b": "https://github.com/hmcts/wa-task-batch-service/issues/87",
-          "similarity": 1.0
-        },
-        {
-          "a": "https://github.com/sneat-co/sneat-club/issues/4",
-          "b": "https://github.com/sneat-co/calendarius/issues/9",
-          "similarity": 1.0
-        },
-        {
-          "a": "https://github.com/sneat-co/sneat-club/issues/4",
-          "b": "https://github.com/hmcts/appreg-frontend/issues/2",
-          "similarity": 1.0
-        },
-        {
-          "a": "https://github.com/sneat-co/sneat-club/issues/4",
-          "b": "https://github.com/hmcts/sptribs-dss-update-case-web/issues/1",
-          "similarity": 1.0
-        },
-        {
-          "a": "https://github.com/sneat-co/sneat-club/issues/4",
-          "b": "https://github.com/hmcts/sptribs-frontend/issues/444",
-          "similarity": 1.0
-        },
-        {
-          "a": "https://github.com/hmcts/pcs-frontend/issues/10",
-          "b": "https://github.com/hmcts/wa-task-batch-service/issues/87",
-          "similarity": 1.0
-        },
-        {
-          "a": "https://github.com/hmcts/pcs-frontend/issues/10",
-          "b": "https://github.com/sneat-co/calendarius/issues/9",
-          "similarity": 1.0
-        },
-        {
-          "a": "https://github.com/hmcts/pcs-frontend/issues/10",
-          "b": "https://github.com/hmcts/appreg-frontend/issues/2",
-          "similarity": 1.0
-        },
-        {
-          "a": "https://github.com/hmcts/pcs-frontend/issues/10",
-          "b": "https://github.com/hmcts/sptribs-dss-update-case-web/issues/1",
-          "similarity": 1.0
-        },
-        {
-          "a": "https://github.com/hmcts/pcs-frontend/issues/10",
-          "b": "https://github.com/hmcts/sptribs-frontend/issues/444",
-          "similarity": 1.0
-        },
-        {
-          "a": "https://github.com/hmcts/wa-task-batch-service/issues/87",
-          "b": "https://github.com/sneat-co/calendarius/issues/9",
-          "similarity": 1.0
-        },
-        {
-          "a": "https://github.com/hmcts/wa-task-batch-service/issues/87",
-          "b": "https://github.com/hmcts/appreg-frontend/issues/2",
-          "similarity": 1.0
-        },
-        {
-          "a": "https://github.com/hmcts/wa-task-batch-service/issues/87",
-          "b": "https://github.com/hmcts/sptribs-dss-update-case-web/issues/1",
-          "similarity": 1.0
-        },
-        {
-          "a": "https://github.com/hmcts/wa-task-batch-service/issues/87",
-          "b": "https://github.com/hmcts/sptribs-frontend/issues/444",
-          "similarity": 1.0
-        },
-        {
-          "a": "https://github.com/sneat-co/calendarius/issues/9",
-          "b": "https://github.com/hmcts/appreg-frontend/issues/2",
-          "similarity": 1.0
-        },
-        {
-          "a": "https://github.com/sneat-co/calendarius/issues/9",
-          "b": "https://github.com/hmcts/sptribs-dss-update-case-web/issues/1",
-          "similarity": 1.0
-        },
-        {
-          "a": "https://github.com/sneat-co/calendarius/issues/9",
-          "b": "https://github.com/hmcts/sptribs-frontend/issues/444",
-          "similarity": 1.0
-        },
-        {
-          "a": "https://github.com/hmcts/appreg-frontend/issues/2",
-          "b": "https://github.com/hmcts/sptribs-dss-update-case-web/issues/1",
-          "similarity": 1.0
-        },
-        {
-          "a": "https://github.com/hmcts/appreg-frontend/issues/2",
-          "b": "https://github.com/hmcts/sptribs-frontend/issues/444",
-          "similarity": 1.0
-        },
-        {
-          "a": "https://github.com/hmcts/sptribs-dss-update-case-web/issues/1",
-          "b": "https://github.com/hmcts/sptribs-frontend/issues/444",
+          "a": "https://github.com/sneat-co/top7/issues/2",
+          "b": "https://github.com/sneat-co/intouchios/issues/1",
           "similarity": 1.0
         }
       ],
@@ -253,8 +104,14 @@
       "topic": "venture-economics",
       "observationCount": 20,
       "distinctSources": 20,
-      "relatedPairs": [],
-      "promotionEligible": false,
+      "relatedPairs": [
+        {
+          "a": "https://github.com/ShoreList/ShoreList/issues/645",
+          "b": "https://github.com/abovebeyond4north-netizen/prime-agent/issues/82",
+          "similarity": 0.25
+        }
+      ],
+      "promotionEligible": true,
       "semantics": "SYNTHESIS_ONLY_RESEARCH_MUST_CHALLENGE"
     },
     {
@@ -293,14 +150,14 @@
       "distinctSources": 20,
       "relatedPairs": [
         {
-          "a": "https://github.com/taco-jpg/p196-algorithm/issues/505",
-          "b": "https://github.com/taco-jpg/p196-algorithm/issues/481",
-          "similarity": 0.25
+          "a": "https://github.com/telegraphprotocol/bounties/issues/200",
+          "b": "https://github.com/telegraphprotocol/bounties/issues/202",
+          "similarity": 0.286
         },
         {
-          "a": "https://github.com/Kai-Hacks-AI/KHAI-PLAYS/issues/297",
-          "b": "https://github.com/Kai-Hacks-AI/KHAI-PLAYS/issues/241",
-          "similarity": 0.25
+          "a": "https://github.com/zekenaulty/Coppermine/issues/625",
+          "b": "https://github.com/QuanKing20/Republic/issues/65",
+          "similarity": 0.182
         }
       ],
       "promotionEligible": true,
@@ -319,6 +176,11 @@
       "observationCount": 20,
       "distinctSources": 20,
       "relatedPairs": [
+        {
+          "a": "https://github.com/BobIvans/studious-pancake/issues/736",
+          "b": "https://github.com/BobIvans/miniature-infrence/issues/163",
+          "similarity": 0.4
+        },
         {
           "a": "https://github.com/Kai-Hacks-AI/KHAI-PLAYS/issues/297",
           "b": "https://github.com/Kai-Hacks-AI/KHAI-PLAYS/issues/242",
