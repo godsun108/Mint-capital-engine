@@ -1,6 +1,6 @@
 {
   "schema": "mint.product.scout.synthesis.v1",
-  "generatedAt": "2026-12-25T18:59:15.597575+00:00",
+  "generatedAt": "2026-12-26T06:37:42.096798+00:00",
   "clusters": [
     {
       "topic": "express-typescript",
@@ -16,13 +16,143 @@
       "distinctSources": 20,
       "relatedPairs": [
         {
-          "a": "https://github.com/avuny/platform/issues/6",
-          "b": "https://github.com/samantha-claw/fairshare-web/issues/3",
-          "similarity": 0.2
+          "a": "https://github.com/dto-btn/ssc-assistant/issues/990",
+          "b": "https://github.com/sneat-co/sneat-club/issues/4",
+          "similarity": 1.0
         },
         {
           "a": "https://github.com/dto-btn/ssc-assistant/issues/990",
-          "b": "https://github.com/Meeovi/meeovi-learning/issues/3",
+          "b": "https://github.com/sneat-co/sneat-ext-template/issues/17",
+          "similarity": 1.0
+        },
+        {
+          "a": "https://github.com/dto-btn/ssc-assistant/issues/990",
+          "b": "https://github.com/sneat-co/prioritarius/issues/1",
+          "similarity": 1.0
+        },
+        {
+          "a": "https://github.com/dto-btn/ssc-assistant/issues/990",
+          "b": "https://github.com/hmcts/nfdiv-frontend/issues/3049",
+          "similarity": 1.0
+        },
+        {
+          "a": "https://github.com/dto-btn/ssc-assistant/issues/990",
+          "b": "https://github.com/hmcts/juror-er-portal/issues/1",
+          "similarity": 1.0
+        },
+        {
+          "a": "https://github.com/dto-btn/ssc-assistant/issues/990",
+          "b": "https://github.com/hmcts/fact-frontend/issues/772",
+          "similarity": 1.0
+        },
+        {
+          "a": "https://github.com/dto-btn/ssc-assistant/issues/990",
+          "b": "https://github.com/hmcts/fact-admin-frontend/issues/3",
+          "similarity": 1.0
+        },
+        {
+          "a": "https://github.com/sneat-co/sneat-club/issues/4",
+          "b": "https://github.com/sneat-co/sneat-ext-template/issues/17",
+          "similarity": 1.0
+        },
+        {
+          "a": "https://github.com/sneat-co/sneat-club/issues/4",
+          "b": "https://github.com/sneat-co/prioritarius/issues/1",
+          "similarity": 1.0
+        },
+        {
+          "a": "https://github.com/sneat-co/sneat-club/issues/4",
+          "b": "https://github.com/hmcts/nfdiv-frontend/issues/3049",
+          "similarity": 1.0
+        },
+        {
+          "a": "https://github.com/sneat-co/sneat-club/issues/4",
+          "b": "https://github.com/hmcts/juror-er-portal/issues/1",
+          "similarity": 1.0
+        },
+        {
+          "a": "https://github.com/sneat-co/sneat-club/issues/4",
+          "b": "https://github.com/hmcts/fact-frontend/issues/772",
+          "similarity": 1.0
+        },
+        {
+          "a": "https://github.com/sneat-co/sneat-club/issues/4",
+          "b": "https://github.com/hmcts/fact-admin-frontend/issues/3",
+          "similarity": 1.0
+        },
+        {
+          "a": "https://github.com/sneat-co/sneat-ext-template/issues/17",
+          "b": "https://github.com/sneat-co/prioritarius/issues/1",
+          "similarity": 1.0
+        },
+        {
+          "a": "https://github.com/sneat-co/sneat-ext-template/issues/17",
+          "b": "https://github.com/hmcts/nfdiv-frontend/issues/3049",
+          "similarity": 1.0
+        },
+        {
+          "a": "https://github.com/sneat-co/sneat-ext-template/issues/17",
+          "b": "https://github.com/hmcts/juror-er-portal/issues/1",
+          "similarity": 1.0
+        },
+        {
+          "a": "https://github.com/sneat-co/sneat-ext-template/issues/17",
+          "b": "https://github.com/hmcts/fact-frontend/issues/772",
+          "similarity": 1.0
+        },
+        {
+          "a": "https://github.com/sneat-co/sneat-ext-template/issues/17",
+          "b": "https://github.com/hmcts/fact-admin-frontend/issues/3",
+          "similarity": 1.0
+        },
+        {
+          "a": "https://github.com/sneat-co/prioritarius/issues/1",
+          "b": "https://github.com/hmcts/nfdiv-frontend/issues/3049",
+          "similarity": 1.0
+        },
+        {
+          "a": "https://github.com/sneat-co/prioritarius/issues/1",
+          "b": "https://github.com/hmcts/juror-er-portal/issues/1",
+          "similarity": 1.0
+        },
+        {
+          "a": "https://github.com/sneat-co/prioritarius/issues/1",
+          "b": "https://github.com/hmcts/fact-frontend/issues/772",
+          "similarity": 1.0
+        },
+        {
+          "a": "https://github.com/sneat-co/prioritarius/issues/1",
+          "b": "https://github.com/hmcts/fact-admin-frontend/issues/3",
+          "similarity": 1.0
+        },
+        {
+          "a": "https://github.com/hmcts/nfdiv-frontend/issues/3049",
+          "b": "https://github.com/hmcts/juror-er-portal/issues/1",
+          "similarity": 1.0
+        },
+        {
+          "a": "https://github.com/hmcts/nfdiv-frontend/issues/3049",
+          "b": "https://github.com/hmcts/fact-frontend/issues/772",
+          "similarity": 1.0
+        },
+        {
+          "a": "https://github.com/hmcts/nfdiv-frontend/issues/3049",
+          "b": "https://github.com/hmcts/fact-admin-frontend/issues/3",
+          "similarity": 1.0
+        },
+        {
+          "a": "https://github.com/hmcts/juror-er-portal/issues/1",
+          "b": "https://github.com/hmcts/fact-frontend/issues/772",
+          "similarity": 1.0
+        },
+        {
+          "a": "https://github.com/hmcts/juror-er-portal/issues/1",
+          "b": "https://github.com/hmcts/fact-admin-frontend/issues/3",
+          "similarity": 1.0
+        },
+        {
+          "a": "https://github.com/hmcts/fact-frontend/issues/772",
+          "b": "https://github.com/hmcts/fact-admin-frontend/issues/3",
           "similarity": 1.0
         }
       ],
@@ -33,14 +163,8 @@
       "topic": "venture-economics",
       "observationCount": 20,
       "distinctSources": 20,
-      "relatedPairs": [
-        {
-          "a": "https://github.com/leenadav/Self-Evolving/issues/392",
-          "b": "https://github.com/dkaps6/imtiredofthis/issues/535",
-          "similarity": 0.222
-        }
-      ],
-      "promotionEligible": true,
+      "relatedPairs": [],
+      "promotionEligible": false,
       "semantics": "SYNTHESIS_ONLY_RESEARCH_MUST_CHALLENGE"
     },
     {
@@ -49,8 +173,8 @@
       "distinctSources": 20,
       "relatedPairs": [
         {
-          "a": "https://github.com/ZaynVXI/may11leven-media/issues/50",
-          "b": "https://github.com/AIFreedomTrustFederation/www.aifreedomtrust.com/issues/82",
+          "a": "https://github.com/AIFreedomTrustFederation/www.aifreedomtrust.com/issues/82",
+          "b": "https://github.com/ZaynVXI/may11leven-media/issues/50",
           "similarity": 0.2
         }
       ],
@@ -79,14 +203,9 @@
       "distinctSources": 20,
       "relatedPairs": [
         {
-          "a": "https://github.com/brycejmurrin/f1-game/issues/1780",
-          "b": "https://github.com/avuny/platform/issues/6",
-          "similarity": 0.2
-        },
-        {
-          "a": "https://github.com/Swooshz-com/swooshz-quote-auto-generator/issues/143",
-          "b": "https://github.com/weijunswj/ai-agent-toolkit/issues/421",
-          "similarity": 0.2
+          "a": "https://github.com/taco-jpg/p196-algorithm/issues/505",
+          "b": "https://github.com/taco-jpg/p196-algorithm/issues/481",
+          "similarity": 0.25
         }
       ],
       "promotionEligible": true,
@@ -104,8 +223,19 @@
       "topic": "research-workflow",
       "observationCount": 20,
       "distinctSources": 20,
-      "relatedPairs": [],
-      "promotionEligible": false,
+      "relatedPairs": [
+        {
+          "a": "https://github.com/Eternally-Thriving-Grandmasterism/Powrush-MMO/issues/1169",
+          "b": "https://github.com/brycejmurrin/f1-game/issues/1780",
+          "similarity": 0.5
+        },
+        {
+          "a": "https://github.com/banodoco/otto/issues/174",
+          "b": "https://github.com/brycejmurrin/f1-game/issues/1780",
+          "similarity": 0.2
+        }
+      ],
+      "promotionEligible": true,
       "semantics": "SYNTHESIS_ONLY_RESEARCH_MUST_CHALLENGE"
     },
     {

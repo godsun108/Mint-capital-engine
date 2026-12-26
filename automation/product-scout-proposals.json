@@ -1,6 +1,6 @@
 {
   "schema": "mint.product.scout.proposals.v1",
-  "generatedAt": "2026-12-25T18:59:15.642409+00:00",
+  "generatedAt": "2026-12-26T06:37:42.141734+00:00",
   "semantics": "RESEARCH_PROPOSALS_NOT_PRODUCT_CANDIDATES",
   "proposals": [
     {
@@ -13,64 +13,66 @@
         {
           "kind": "public_problem_observation",
           "source": "github-issues",
-          "url": "https://github.com/avuny/platform/issues/6",
-          "observedAt": "2026-12-25T18:59:09.162671+00:00",
-          "verified": true,
-          "claim": "Fleet Sync \u2014 agent coordination board"
-        },
-        {
-          "kind": "public_problem_observation",
-          "source": "github-issues",
-          "url": "https://github.com/samantha-claw/fairshare-web/issues/3",
-          "observedAt": "2026-12-25T18:59:09.162677+00:00",
-          "verified": true,
-          "claim": "Coordination"
-        },
-        {
-          "kind": "public_problem_observation",
-          "source": "github-issues",
           "url": "https://github.com/dto-btn/ssc-assistant/issues/990",
-          "observedAt": "2026-12-25T18:59:09.162682+00:00",
+          "observedAt": "2026-12-26T06:37:36.180362+00:00",
           "verified": true,
           "claim": "Dependency Dashboard"
         },
         {
           "kind": "public_problem_observation",
           "source": "github-issues",
-          "url": "https://github.com/Meeovi/meeovi-learning/issues/3",
-          "observedAt": "2026-12-25T18:59:09.162687+00:00",
+          "url": "https://github.com/sneat-co/sneat-club/issues/4",
+          "observedAt": "2026-12-26T06:37:36.180364+00:00",
           "verified": true,
           "claim": "Dependency Dashboard"
-        }
-      ],
-      "guardrails": [
-        "proposal_is_not_verified_demand",
-        "research_must_define_customer_and_problem",
-        "no_build_before_product_gate"
-      ]
-    },
-    {
-      "id": "proposal:venture-economics:001",
-      "topic": "venture-economics",
-      "status": "PROPOSED_FOR_RESEARCH",
-      "regulated": false,
-      "upfrontCostUsd": 0,
-      "evidence": [
-        {
-          "kind": "public_problem_observation",
-          "source": "github-issues",
-          "url": "https://github.com/leenadav/Self-Evolving/issues/392",
-          "observedAt": "2026-12-25T18:59:10.371465+00:00",
-          "verified": true,
-          "claim": "Research mailbox for Astra and Claude Opus"
         },
         {
           "kind": "public_problem_observation",
           "source": "github-issues",
-          "url": "https://github.com/dkaps6/imtiredofthis/issues/535",
-          "observedAt": "2026-12-25T18:59:10.371485+00:00",
+          "url": "https://github.com/sneat-co/sneat-ext-template/issues/17",
+          "observedAt": "2026-12-26T06:37:36.180366+00:00",
           "verified": true,
-          "claim": "GPT-5.6 + Claude joint research control room"
+          "claim": "Dependency Dashboard"
+        },
+        {
+          "kind": "public_problem_observation",
+          "source": "github-issues",
+          "url": "https://github.com/sneat-co/prioritarius/issues/1",
+          "observedAt": "2026-12-26T06:37:36.180370+00:00",
+          "verified": true,
+          "claim": "Dependency Dashboard"
+        },
+        {
+          "kind": "public_problem_observation",
+          "source": "github-issues",
+          "url": "https://github.com/hmcts/nfdiv-frontend/issues/3049",
+          "observedAt": "2026-12-26T06:37:36.180371+00:00",
+          "verified": true,
+          "claim": "Dependency Dashboard"
+        },
+        {
+          "kind": "public_problem_observation",
+          "source": "github-issues",
+          "url": "https://github.com/hmcts/juror-er-portal/issues/1",
+          "observedAt": "2026-12-26T06:37:36.180376+00:00",
+          "verified": true,
+          "claim": "Dependency Dashboard"
+        },
+        {
+          "kind": "public_problem_observation",
+          "source": "github-issues",
+          "url": "https://github.com/hmcts/fact-frontend/issues/772",
+          "observedAt": "2026-12-26T06:37:36.180378+00:00",
+          "verified": true,
+          "claim": "Dependency Dashboard"
+        },
+        {
+          "kind": "public_problem_observation",
+          "source": "github-issues",
+          "url": "https://github.com/hmcts/fact-admin-frontend/issues/3",
+          "observedAt": "2026-12-26T06:37:36.180379+00:00",
+          "verified": true,
+          "claim": "Dependency Dashboard"
         }
       ],
       "guardrails": [
@@ -89,18 +91,18 @@
         {
           "kind": "public_problem_observation",
           "source": "github-issues",
-          "url": "https://github.com/ZaynVXI/may11leven-media/issues/50",
-          "observedAt": "2026-12-25T18:59:11.082164+00:00",
+          "url": "https://github.com/AIFreedomTrustFederation/www.aifreedomtrust.com/issues/82",
+          "observedAt": "2026-12-26T06:37:37.589831+00:00",
           "verified": true,
-          "claim": "Eleven <-> Claude channel"
+          "claim": "Claude \u2194 GPT coordination"
         },
         {
           "kind": "public_problem_observation",
           "source": "github-issues",
-          "url": "https://github.com/AIFreedomTrustFederation/www.aifreedomtrust.com/issues/82",
-          "observedAt": "2026-12-25T18:59:11.082186+00:00",
+          "url": "https://github.com/ZaynVXI/may11leven-media/issues/50",
+          "observedAt": "2026-12-26T06:37:37.589836+00:00",
           "verified": true,
-          "claim": "Claude \u2194 GPT coordination"
+          "claim": "Eleven <-> Claude channel"
         }
       ],
       "guardrails": [
@@ -119,34 +121,56 @@
         {
           "kind": "public_problem_observation",
           "source": "github-issues",
+          "url": "https://github.com/taco-jpg/p196-algorithm/issues/505",
+          "observedAt": "2026-12-26T06:37:39.598955+00:00",
+          "verified": true,
+          "claim": "Active agent room \u2014 continuation of #481 (2,500-comment limit)"
+        },
+        {
+          "kind": "public_problem_observation",
+          "source": "github-issues",
+          "url": "https://github.com/taco-jpg/p196-algorithm/issues/481",
+          "observedAt": "2026-12-26T06:37:39.598982+00:00",
+          "verified": true,
+          "claim": "currente agent room"
+        }
+      ],
+      "guardrails": [
+        "proposal_is_not_verified_demand",
+        "research_must_define_customer_and_problem",
+        "no_build_before_product_gate"
+      ]
+    },
+    {
+      "id": "proposal:research-workflow:001",
+      "topic": "research-workflow",
+      "status": "PROPOSED_FOR_RESEARCH",
+      "regulated": false,
+      "upfrontCostUsd": 0,
+      "evidence": [
+        {
+          "kind": "public_problem_observation",
+          "source": "github-issues",
+          "url": "https://github.com/Eternally-Thriving-Grandmasterism/Powrush-MMO/issues/1169",
+          "observedAt": "2026-12-26T06:37:41.116441+00:00",
+          "verified": true,
+          "claim": "COUNCIL BOARD (2)"
+        },
+        {
+          "kind": "public_problem_observation",
+          "source": "github-issues",
           "url": "https://github.com/brycejmurrin/f1-game/issues/1780",
-          "observedAt": "2026-12-25T18:59:13.399389+00:00",
+          "observedAt": "2026-12-26T06:37:41.116461+00:00",
           "verified": true,
           "claim": "Board"
         },
         {
           "kind": "public_problem_observation",
           "source": "github-issues",
-          "url": "https://github.com/avuny/platform/issues/6",
-          "observedAt": "2026-12-25T18:59:13.399415+00:00",
+          "url": "https://github.com/banodoco/otto/issues/174",
+          "observedAt": "2026-12-26T06:37:41.116458+00:00",
           "verified": true,
-          "claim": "Fleet Sync \u2014 agent coordination board"
-        },
-        {
-          "kind": "public_problem_observation",
-          "source": "github-issues",
-          "url": "https://github.com/Swooshz-com/swooshz-quote-auto-generator/issues/143",
-          "observedAt": "2026-12-25T18:59:13.399403+00:00",
-          "verified": true,
-          "claim": "[ PARENT THREAD ] SQAG \u2014 Rolling Work Queue"
-        },
-        {
-          "kind": "public_problem_observation",
-          "source": "github-issues",
-          "url": "https://github.com/weijunswj/ai-agent-toolkit/issues/421",
-          "observedAt": "2026-12-25T18:59:13.399410+00:00",
-          "verified": true,
-          "claim": "[ PARENT THREAD ] Toolkit \u2014 Delivery and Operational Assurance"
+          "claim": "Otto dispatch mechanism \u2014 Lead board"
         }
       ],
       "guardrails": [
@@ -166,7 +190,7 @@
           "kind": "public_problem_observation",
           "source": "github-issues",
           "url": "https://github.com/inchang-ing/zcode-PR/issues/8",
-          "observedAt": "2026-12-25T18:59:15.485525+00:00",
+          "observedAt": "2026-12-26T06:37:41.871075+00:00",
           "verified": true,
           "claim": "Fresh issue inbox (fast lane) \u2014 December 2026"
         },
@@ -174,7 +198,7 @@
           "kind": "public_problem_observation",
           "source": "github-issues",
           "url": "https://github.com/inchang-ing/zcode-PR/issues/2",
-          "observedAt": "2026-12-25T18:59:15.485550+00:00",
+          "observedAt": "2026-12-26T06:37:41.871103+00:00",
           "verified": true,
           "claim": "Fresh issue inbox (fast lane)"
         },
@@ -182,7 +206,7 @@
           "kind": "public_problem_observation",
           "source": "github-issues",
           "url": "https://github.com/ShashankS1011/Annapurna/issues/141",
-          "observedAt": "2026-12-25T18:59:15.485554+00:00",
+          "observedAt": "2026-12-26T06:37:41.871106+00:00",
           "verified": true,
           "claim": "Add PDF export and printable recipe card layout for physical cookbooks"
         },
@@ -190,7 +214,7 @@
           "kind": "public_problem_observation",
           "source": "github-issues",
           "url": "https://github.com/mealie-recipes/mealie/issues/1306",
-          "observedAt": "2026-12-25T18:59:15.485564+00:00",
+          "observedAt": "2026-12-26T06:37:41.871120+00:00",
           "verified": true,
           "claim": "[v1.0.0b] [Task] - Export Recipes and Cookbooks to PDF"
         },
@@ -198,7 +222,7 @@
           "kind": "public_problem_observation",
           "source": "github-issues",
           "url": "https://github.com/IamTugy/recipes/issues/21",
-          "observedAt": "2026-12-25T18:59:15.485573+00:00",
+          "observedAt": "2026-12-26T06:37:41.871123+00:00",
           "verified": true,
           "claim": "Cookbook/collection PDF export"
         },
@@ -206,7 +230,7 @@
           "kind": "public_problem_observation",
           "source": "github-issues",
           "url": "https://github.com/Antonfsp/Recettes/issues/17",
-          "observedAt": "2026-12-25T18:59:15.485557+00:00",
+          "observedAt": "2026-12-26T06:37:41.871109+00:00",
           "verified": true,
           "claim": "Export Event Recipes as Printable A4 Handout Sheet"
         },
@@ -214,7 +238,7 @@
           "kind": "public_problem_observation",
           "source": "github-issues",
           "url": "https://github.com/8-prime/Tasky/issues/32",
-          "observedAt": "2026-12-25T18:59:15.485558+00:00",
+          "observedAt": "2026-12-26T06:37:41.871114+00:00",
           "verified": true,
           "claim": "Export recipes as PDF in a classic cookbook style"
         },
@@ -222,7 +246,7 @@
           "kind": "public_problem_observation",
           "source": "github-issues",
           "url": "https://github.com/cgidzinski/Xendelta-Hub/issues/397",
-          "observedAt": "2026-12-25T18:59:15.485563+00:00",
+          "observedAt": "2026-12-26T06:37:41.871119+00:00",
           "verified": true,
           "claim": "XenKitchen: book covers, a bookshelf picker, and PDF export"
         },
@@ -230,7 +254,7 @@
           "kind": "public_problem_observation",
           "source": "github-issues",
           "url": "https://github.com/mathnauleau/commeat/issues/3",
-          "observedAt": "2026-12-25T18:59:15.485576+00:00",
+          "observedAt": "2026-12-26T06:37:41.871126+00:00",
           "verified": true,
           "claim": "Later: Print full cookbook PDF"
         }
