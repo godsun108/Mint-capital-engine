@@ -28,80 +28,24 @@
         {
           "kind": "public_problem_observation",
           "source": "github-issues",
-          "url": "https://github.com/sneat-co/eventius/issues/41",
-          "observedAt": "2026-12-27T06:31:45.401684+00:00",
+          "url": "https://github.com/Lesterhau/humanity-loop/issues/14",
+          "observedAt": "2026-12-27T13:57:14.370852+00:00",
           "verified": true,
-          "claim": "Dependency Dashboard"
+          "claim": "P1: Make Foundry Verifier and Safety Governor fail closed; report model failures truthfully"
         },
         {
           "kind": "public_problem_observation",
           "source": "github-issues",
-          "url": "https://github.com/sneat-co/prioritarius/issues/1",
-          "observedAt": "2026-12-27T06:31:45.401690+00:00",
+          "url": "https://github.com/AMMBureau/ammbureau/issues/32",
+          "observedAt": "2026-12-27T13:57:14.370861+00:00",
           "verified": true,
-          "claim": "Dependency Dashboard"
-        },
-        {
-          "kind": "public_problem_observation",
-          "source": "github-issues",
-          "url": "https://github.com/sneat-co/videostreaming/issues/1",
-          "observedAt": "2026-12-27T06:31:45.401692+00:00",
-          "verified": true,
-          "claim": "Dependency Dashboard"
-        },
-        {
-          "kind": "public_problem_observation",
-          "source": "github-issues",
-          "url": "https://github.com/sneat-co/calendarius/issues/9",
-          "observedAt": "2026-12-27T06:31:45.401698+00:00",
-          "verified": true,
-          "claim": "Dependency Dashboard"
-        },
-        {
-          "kind": "public_problem_observation",
-          "source": "github-issues",
-          "url": "https://github.com/sneat-co/sneat-ext-template/issues/17",
-          "observedAt": "2026-12-27T06:31:45.401702+00:00",
-          "verified": true,
-          "claim": "Dependency Dashboard"
-        },
-        {
-          "kind": "public_problem_observation",
-          "source": "github-issues",
-          "url": "https://github.com/sneat-co/communitycentrum/issues/1",
-          "observedAt": "2026-12-27T06:31:45.401707+00:00",
-          "verified": true,
-          "claim": "Dependency Dashboard"
-        },
-        {
-          "kind": "public_problem_observation",
-          "source": "github-issues",
-          "url": "https://github.com/sneat-co/top7/issues/2",
-          "observedAt": "2026-12-27T06:31:45.401718+00:00",
-          "verified": true,
-          "claim": "Dependency Dashboard"
-        },
-        {
-          "kind": "public_problem_observation",
-          "source": "github-issues",
-          "url": "https://github.com/sneat-co/circleus/issues/1",
-          "observedAt": "2026-12-27T06:31:45.401720+00:00",
-          "verified": true,
-          "claim": "Dependency Dashboard"
-        },
-        {
-          "kind": "public_problem_observation",
-          "source": "github-issues",
-          "url": "https://github.com/sneat-co/togethered/issues/3",
-          "observedAt": "2026-12-27T06:31:45.401722+00:00",
-          "verified": true,
-          "claim": "Dependency Dashboard"
+          "claim": "P1: Make security-sensitive audit logging fail closed or use transactional outbox"
         }
       ],
       "status": "DISCOVERED_SOURCE_BACKED",
       "provenance": {
         "proposalId": "proposal:express-auth:001",
-        "promotedAt": "2026-12-27T06:31:56.549983+00:00",
+        "promotedAt": "2026-12-27T13:57:20.750691+00:00",
         "semantics": "SOURCE_BACKED_CANDIDATE_RESEARCH_STILL_REQUIRED"
       }
     }
