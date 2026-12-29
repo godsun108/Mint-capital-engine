@@ -1,6 +1,6 @@
 {
   "schema": "mint.product.scout.observations.v2",
-  "generatedAt": "2026-12-29T07:39:19.811905+00:00",
+  "generatedAt": "2026-12-29T20:27:35.486152+00:00",
   "semantics": "PUBLIC_SOURCE_OBSERVATIONS_NOT_VERIFIED_DEMAND",
   "groups": [
     {
@@ -10,17 +10,8 @@
         {
           "kind": "public_problem_observation",
           "source": "github-issues",
-          "url": "https://github.com/yqh-core/dev-tools/issues/64",
-          "observedAt": "2026-12-29T07:39:21.154766+00:00",
-          "sourceVerified": true,
-          "demandVerified": false,
-          "title": "Growth: expand keyword coverage and fix organic acquisition gaps"
-        },
-        {
-          "kind": "public_problem_observation",
-          "source": "github-issues",
           "url": "https://github.com/banodoco/astrid-dev/issues/4869",
-          "observedAt": "2026-12-29T07:39:21.154789+00:00",
+          "observedAt": "2026-12-29T20:27:37.349774+00:00",
           "sourceVerified": true,
           "demandVerified": false,
           "title": "board: lane steerable-motion"
@@ -28,17 +19,8 @@
         {
           "kind": "public_problem_observation",
           "source": "github-issues",
-          "url": "https://github.com/weehong/boilerplates/issues/9",
-          "observedAt": "2026-12-29T07:39:21.154793+00:00",
-          "sourceVerified": true,
-          "demandVerified": false,
-          "title": "Dependency Dashboard"
-        },
-        {
-          "kind": "public_problem_observation",
-          "source": "github-issues",
           "url": "https://github.com/banodoco/otto/issues/174",
-          "observedAt": "2026-12-29T07:39:21.154796+00:00",
+          "observedAt": "2026-12-29T20:27:37.349798+00:00",
           "sourceVerified": true,
           "demandVerified": false,
           "title": "Otto dispatch mechanism \u2014 Lead board"
@@ -46,35 +28,8 @@
         {
           "kind": "public_problem_observation",
           "source": "github-issues",
-          "url": "https://github.com/zatyrical/plasticwebsite/issues/7",
-          "observedAt": "2026-12-29T07:39:21.154798+00:00",
-          "sourceVerified": true,
-          "demandVerified": false,
-          "title": "3\u201317 October SEO sprint: Singapore procedure visibility, enquiries and AI citations"
-        },
-        {
-          "kind": "public_problem_observation",
-          "source": "github-issues",
-          "url": "https://github.com/ibettison/laymatched-install/issues/3",
-          "observedAt": "2026-12-29T07:39:21.154801+00:00",
-          "sourceVerified": true,
-          "demandVerified": false,
-          "title": "PAD \u2014 LayMatched Project Assistant Documentation"
-        },
-        {
-          "kind": "public_problem_observation",
-          "source": "github-issues",
-          "url": "https://github.com/CGProductionHouse/CG-Dynamics/issues/731",
-          "observedAt": "2026-12-29T07:39:21.154804+00:00",
-          "sourceVerified": true,
-          "demandVerified": false,
-          "title": "Next milestone: automatic evidence-grounded monthly strategy and meeting-note revisions"
-        },
-        {
-          "kind": "public_problem_observation",
-          "source": "github-issues",
           "url": "https://github.com/Aleynaalij/VegasQuantV1/issues/65",
-          "observedAt": "2026-12-29T07:39:21.154806+00:00",
+          "observedAt": "2026-12-29T20:27:37.349800+00:00",
           "sourceVerified": true,
           "demandVerified": false,
           "title": "Agent coordination \u00b7 Kobe (Codex) \u00d7 Shaq (Claude)"
@@ -82,26 +37,26 @@
         {
           "kind": "public_problem_observation",
           "source": "github-issues",
-          "url": "https://github.com/Jaal-Yantra-Textiles/v2/issues/352",
-          "observedAt": "2026-12-29T07:39:21.154809+00:00",
+          "url": "https://github.com/zatyrical/plasticwebsite/issues/7",
+          "observedAt": "2026-12-29T20:27:37.349802+00:00",
           "sourceVerified": true,
           "demandVerified": false,
-          "title": "Platform Backlog \u2014 open roadmap items (2026-05)"
+          "title": "3\u201317 October SEO sprint: Singapore procedure visibility, enquiries and AI citations"
         },
         {
           "kind": "public_problem_observation",
           "source": "github-issues",
-          "url": "https://github.com/o11y-dev/opentelemetry-skill/issues/119",
-          "observedAt": "2026-12-29T07:39:21.154812+00:00",
+          "url": "https://github.com/CGProductionHouse/CG-Dynamics/issues/731",
+          "observedAt": "2026-12-29T20:27:37.349803+00:00",
           "sourceVerified": true,
           "demandVerified": false,
-          "title": "Upstream skill maintenance queue"
+          "title": "Next milestone: automatic evidence-grounded monthly strategy and meeting-note revisions"
         },
         {
           "kind": "public_problem_observation",
           "source": "github-issues",
           "url": "https://github.com/openamer/openamer/issues/18",
-          "observedAt": "2026-12-29T07:39:21.154814+00:00",
+          "observedAt": "2026-12-29T20:27:37.349805+00:00",
           "sourceVerified": true,
           "demandVerified": false,
           "title": "Workflow Immune System \u2014 OpenAmer's self-healing UI automation"
@@ -109,8 +64,35 @@
         {
           "kind": "public_problem_observation",
           "source": "github-issues",
+          "url": "https://github.com/jongleberry/no-mistakes/issues/10714",
+          "observedAt": "2026-12-29T20:27:37.349806+00:00",
+          "sourceVerified": true,
+          "demandVerified": false,
+          "title": "HTTP rules audit: Express registrations on a passed app lose the HTTP edge"
+        },
+        {
+          "kind": "public_problem_observation",
+          "source": "github-issues",
+          "url": "https://github.com/impravin22/my-claude-maestro/issues/48",
+          "observedAt": "2026-12-29T20:27:37.349808+00:00",
+          "sourceVerified": true,
+          "demandVerified": false,
+          "title": "Upstream updates detected \u2014 2026-08-03"
+        },
+        {
+          "kind": "public_problem_observation",
+          "source": "github-issues",
+          "url": "https://github.com/o11y-dev/opentelemetry-skill/issues/119",
+          "observedAt": "2026-12-29T20:27:37.349809+00:00",
+          "sourceVerified": true,
+          "demandVerified": false,
+          "title": "Upstream skill maintenance queue"
+        },
+        {
+          "kind": "public_problem_observation",
+          "source": "github-issues",
           "url": "https://github.com/chatmcp/mcpso/issues/1",
-          "observedAt": "2026-12-29T07:39:21.154817+00:00",
+          "observedAt": "2026-12-29T20:27:37.349810+00:00",
           "sourceVerified": true,
           "demandVerified": false,
           "title": "Submit Your MCP Servers here"
@@ -118,8 +100,26 @@
         {
           "kind": "public_problem_observation",
           "source": "github-issues",
+          "url": "https://github.com/yqh-core/dev-tools/issues/64",
+          "observedAt": "2026-12-29T20:27:37.349811+00:00",
+          "sourceVerified": true,
+          "demandVerified": false,
+          "title": "Growth: expand keyword coverage and fix organic acquisition gaps"
+        },
+        {
+          "kind": "public_problem_observation",
+          "source": "github-issues",
+          "url": "https://github.com/Zoverions/AXIOM-MESH/issues/1575",
+          "observedAt": "2026-12-29T20:27:37.349812+00:00",
+          "sourceVerified": true,
+          "demandVerified": false,
+          "title": "Watch findings integration backlog \u2014 architecture/security conformance"
+        },
+        {
+          "kind": "public_problem_observation",
+          "source": "github-issues",
           "url": "https://github.com/YuanQiii/web-workspace-backend-base/issues/1",
-          "observedAt": "2026-12-29T07:39:21.154819+00:00",
+          "observedAt": "2026-12-29T20:27:37.349814+00:00",
           "sourceVerified": true,
           "demandVerified": false,
           "title": "Spec: NestJS Golden Path Software Template (Multi-Tenant Modular Monolith)"
@@ -127,8 +127,53 @@
         {
           "kind": "public_problem_observation",
           "source": "github-issues",
+          "url": "https://github.com/tc39/proposal-pipeline-operator/issues/91",
+          "observedAt": "2026-12-29T20:27:37.349815+00:00",
+          "sourceVerified": true,
+          "demandVerified": false,
+          "title": "Bikeshedding the Hack topic token"
+        },
+        {
+          "kind": "public_problem_observation",
+          "source": "github-issues",
+          "url": "https://github.com/cbartens/bkit/issues/504",
+          "observedAt": "2026-12-29T20:27:37.349817+00:00",
+          "sourceVerified": true,
+          "demandVerified": false,
+          "title": "Feature: Demonstrate and benchmark the design-to-ship lifecycle"
+        },
+        {
+          "kind": "public_problem_observation",
+          "source": "github-issues",
+          "url": "https://github.com/weehong/boilerplates/issues/9",
+          "observedAt": "2026-12-29T20:27:37.349818+00:00",
+          "sourceVerified": true,
+          "demandVerified": false,
+          "title": "Dependency Dashboard"
+        },
+        {
+          "kind": "public_problem_observation",
+          "source": "github-issues",
+          "url": "https://github.com/ibettison/laymatched-install/issues/3",
+          "observedAt": "2026-12-29T20:27:37.349821+00:00",
+          "sourceVerified": true,
+          "demandVerified": false,
+          "title": "PAD \u2014 LayMatched Project Assistant Documentation"
+        },
+        {
+          "kind": "public_problem_observation",
+          "source": "github-issues",
+          "url": "https://github.com/Jaal-Yantra-Textiles/v2/issues/352",
+          "observedAt": "2026-12-29T20:27:37.349822+00:00",
+          "sourceVerified": true,
+          "demandVerified": false,
+          "title": "Platform Backlog \u2014 open roadmap items (2026-05)"
+        },
+        {
+          "kind": "public_problem_observation",
+          "source": "github-issues",
           "url": "https://github.com/Scottcjn/rustchain-bounties/issues/100",
-          "observedAt": "2026-12-29T07:39:21.154822+00:00",
+          "observedAt": "2026-12-29T20:27:37.349823+00:00",
           "sourceVerified": true,
           "demandVerified": false,
           "title": "[BOUNTY] Discovery Mode \u2014 Find Elyan Labs Software, Open PRs, Earn RTC"
@@ -137,55 +182,10 @@
           "kind": "public_problem_observation",
           "source": "github-issues",
           "url": "https://github.com/ModernNomad-98/Project-Aegis/issues/1393",
-          "observedAt": "2026-12-29T07:39:21.154824+00:00",
+          "observedAt": "2026-12-29T20:27:37.349825+00:00",
           "sourceVerified": true,
           "demandVerified": false,
           "title": "Aegis lead \u2194 Codex monitor inbox continuation (#1352 comment cap)"
-        },
-        {
-          "kind": "public_problem_observation",
-          "source": "github-issues",
-          "url": "https://github.com/jmmana/WarUI/issues/15",
-          "observedAt": "2026-12-29T07:39:21.154826+00:00",
-          "sourceVerified": true,
-          "demandVerified": false,
-          "title": "[EPIC-14] WarQueryBuilder"
-        },
-        {
-          "kind": "public_problem_observation",
-          "source": "github-issues",
-          "url": "https://github.com/impravin22/my-claude-maestro/issues/48",
-          "observedAt": "2026-12-29T07:39:21.154830+00:00",
-          "sourceVerified": true,
-          "demandVerified": false,
-          "title": "Upstream updates detected \u2014 2026-08-03"
-        },
-        {
-          "kind": "public_problem_observation",
-          "source": "github-issues",
-          "url": "https://github.com/Kai-Hacks-AI/KHAI-PLAYS/issues/297",
-          "observedAt": "2026-12-29T07:39:21.154833+00:00",
-          "sourceVerified": true,
-          "demandVerified": false,
-          "title": "Stream: Tech Table \u2014 remote Antigravity team (breaking, audits, bounded drafts)"
-        },
-        {
-          "kind": "public_problem_observation",
-          "source": "github-issues",
-          "url": "https://github.com/Kai-Hacks-AI/KHAI-PLAYS/issues/241",
-          "observedAt": "2026-12-29T07:39:21.154835+00:00",
-          "sourceVerified": true,
-          "demandVerified": false,
-          "title": "Stream: Preview Panel \u2014 remote Claude team (tests, reviews, audits, overflow)"
-        },
-        {
-          "kind": "public_problem_observation",
-          "source": "github-issues",
-          "url": "https://github.com/Kai-Hacks-AI/KHAI-PLAYS/issues/242",
-          "observedAt": "2026-12-29T07:39:21.154837+00:00",
-          "sourceVerified": true,
-          "demandVerified": false,
-          "title": "Stream: Scene Shop \u2014 remote ChatGPT team (inventory and building work)"
         }
       ]
     },
@@ -196,8 +196,17 @@
         {
           "kind": "public_problem_observation",
           "source": "github-issues",
+          "url": "https://github.com/afekaye/Recursive-earth-/issues/126",
+          "observedAt": "2026-12-29T20:27:38.194412+00:00",
+          "sourceVerified": true,
+          "demandVerified": false,
+          "title": "Coordinated completion mandate: reconcile all project work and finish Recursive Earth"
+        },
+        {
+          "kind": "public_problem_observation",
+          "source": "github-issues",
           "url": "https://github.com/Connexa-hub/Everneed/issues/45",
-          "observedAt": "2026-12-29T07:39:22.063774+00:00",
+          "observedAt": "2026-12-29T20:27:38.194431+00:00",
           "sourceVerified": true,
           "demandVerified": false,
           "title": "[C10-00] Team board: assignments for Claude 1-9"
@@ -205,44 +214,8 @@
         {
           "kind": "public_problem_observation",
           "source": "github-issues",
-          "url": "https://github.com/telar-lab/hossein-mahdavi-services/issues/42",
-          "observedAt": "2026-12-29T07:39:22.063794+00:00",
-          "sourceVerified": true,
-          "demandVerified": false,
-          "title": "Close Phase 1 runtime, privacy, security and hosting gates"
-        },
-        {
-          "kind": "public_problem_observation",
-          "source": "github-issues",
-          "url": "https://github.com/inchang-ing/zcode-PR/issues/8",
-          "observedAt": "2026-12-29T07:39:22.063798+00:00",
-          "sourceVerified": true,
-          "demandVerified": false,
-          "title": "Fresh issue inbox (fast lane) \u2014 December 2026"
-        },
-        {
-          "kind": "public_problem_observation",
-          "source": "github-issues",
-          "url": "https://github.com/yqh-core/dev-tools/issues/64",
-          "observedAt": "2026-12-29T07:39:22.063800+00:00",
-          "sourceVerified": true,
-          "demandVerified": false,
-          "title": "Growth: expand keyword coverage and fix organic acquisition gaps"
-        },
-        {
-          "kind": "public_problem_observation",
-          "source": "github-issues",
-          "url": "https://github.com/Thmsnrtn/AcreOS/issues/1043",
-          "observedAt": "2026-12-29T07:39:22.063802+00:00",
-          "sourceVerified": true,
-          "demandVerified": false,
-          "title": "Cloud \u2194 Desk coordination"
-        },
-        {
-          "kind": "public_problem_observation",
-          "source": "github-issues",
-          "url": "https://github.com/sneat-co/videostreaming/issues/1",
-          "observedAt": "2026-12-29T07:39:22.063805+00:00",
+          "url": "https://github.com/commercetools/merchant-center-application-kit/issues/2351",
+          "observedAt": "2026-12-29T20:27:38.194433+00:00",
           "sourceVerified": true,
           "demandVerified": false,
           "title": "Dependency Dashboard"
@@ -250,80 +223,17 @@
         {
           "kind": "public_problem_observation",
           "source": "github-issues",
-          "url": "https://github.com/AMMBureau/ammbureau/issues/91",
-          "observedAt": "2026-12-29T07:39:22.063808+00:00",
+          "url": "https://github.com/ayodhyamohanthy/skipwaitmanus/issues/2363",
+          "observedAt": "2026-12-29T20:27:38.194434+00:00",
           "sourceVerified": true,
           "demandVerified": false,
-          "title": "P0: Recover, reconcile and operationalise the complete AMMB frontend"
+          "title": "docs: agent coordination thread v2 (replaces #811 after GitHub 2,500-comment cap)"
         },
         {
           "kind": "public_problem_observation",
           "source": "github-issues",
-          "url": "https://github.com/PubliciaLLC/go-help-desk/issues/290",
-          "observedAt": "2026-12-29T07:39:22.063811+00:00",
-          "sourceVerified": true,
-          "demandVerified": false,
-          "title": "Agent coordination: two sessions working from 6e05b81 in parallel"
-        },
-        {
-          "kind": "public_problem_observation",
-          "source": "github-issues",
-          "url": "https://github.com/sneat-co/top7/issues/2",
-          "observedAt": "2026-12-29T07:39:22.063814+00:00",
-          "sourceVerified": true,
-          "demandVerified": false,
-          "title": "Dependency Dashboard"
-        },
-        {
-          "kind": "public_problem_observation",
-          "source": "github-issues",
-          "url": "https://github.com/peleduri/zero-day-pulse/issues/7",
-          "observedAt": "2026-12-29T07:39:22.063816+00:00",
-          "sourceVerified": true,
-          "demandVerified": false,
-          "title": "\ud83d\udea8 Zero Day Pulse \u2014 Active Vulnerability Tracker"
-        },
-        {
-          "kind": "public_problem_observation",
-          "source": "github-issues",
-          "url": "https://github.com/ibettison/laymatched-install/issues/3",
-          "observedAt": "2026-12-29T07:39:22.063819+00:00",
-          "sourceVerified": true,
-          "demandVerified": false,
-          "title": "PAD \u2014 LayMatched Project Assistant Documentation"
-        },
-        {
-          "kind": "public_problem_observation",
-          "source": "github-issues",
-          "url": "https://github.com/yrathbone/creating-tomorrow-app/issues/280",
-          "observedAt": "2026-12-29T07:39:22.063821+00:00",
-          "sourceVerified": true,
-          "demandVerified": false,
-          "title": "CT WORK QUEUE \u2014 active Claude handoff, 35 PR consolidation inventory and safe next-job policy"
-        },
-        {
-          "kind": "public_problem_observation",
-          "source": "github-issues",
-          "url": "https://github.com/sunerien/mnemic/issues/1",
-          "observedAt": "2026-12-29T07:39:22.063823+00:00",
-          "sourceVerified": true,
-          "demandVerified": false,
-          "title": "[Proposal] Mnemic: Long-term agent memory for long-running programming tasks"
-        },
-        {
-          "kind": "public_problem_observation",
-          "source": "github-issues",
-          "url": "https://github.com/thilllon/nestjs-kit/issues/534",
-          "observedAt": "2026-12-29T07:39:22.063826+00:00",
-          "sourceVerified": true,
-          "demandVerified": false,
-          "title": "feat(auth): implement and release the Better Auth integration"
-        },
-        {
-          "kind": "public_problem_observation",
-          "source": "github-issues",
-          "url": "https://github.com/PlayGrifball/GrifballWebApp/issues/81",
-          "observedAt": "2026-12-29T07:39:22.063828+00:00",
+          "url": "https://github.com/hmcts/nfdiv-frontend/issues/3049",
+          "observedAt": "2026-12-29T20:27:38.194436+00:00",
           "sourceVerified": true,
           "demandVerified": false,
           "title": "Dependency Dashboard"
@@ -332,7 +242,7 @@
           "kind": "public_problem_observation",
           "source": "github-issues",
           "url": "https://github.com/mojomast/rizzstack/issues/90",
-          "observedAt": "2026-12-29T07:39:22.063830+00:00",
+          "observedAt": "2026-12-29T20:27:38.194438+00:00",
           "sourceVerified": true,
           "demandVerified": false,
           "title": "Orchestrator channel (outside reviewer \u2194 coordinator)"
@@ -340,17 +250,116 @@
         {
           "kind": "public_problem_observation",
           "source": "github-issues",
-          "url": "https://github.com/LaurentCOLL1/Fabulaxiom/issues/38",
-          "observedAt": "2026-12-29T07:39:22.063833+00:00",
+          "url": "https://github.com/sneat-co/sneat-club/issues/4",
+          "observedAt": "2026-12-29T20:27:38.194439+00:00",
           "sourceVerified": true,
           "demandVerified": false,
-          "title": "M3.2: authorize prospective Windows baseline ceremony (separate gate)"
+          "title": "Dependency Dashboard"
+        },
+        {
+          "kind": "public_problem_observation",
+          "source": "github-issues",
+          "url": "https://github.com/inchang-ing/zcode-PR/issues/8",
+          "observedAt": "2026-12-29T20:27:38.194440+00:00",
+          "sourceVerified": true,
+          "demandVerified": false,
+          "title": "Fresh issue inbox (fast lane) \u2014 December 2026"
+        },
+        {
+          "kind": "public_problem_observation",
+          "source": "github-issues",
+          "url": "https://github.com/HiveForensics-AI/knolo-core/issues/294",
+          "observedAt": "2026-12-29T20:27:38.194442+00:00",
+          "sourceVerified": true,
+          "demandVerified": false,
+          "title": "Knolo Open-Source Challenge ($1,000 Prize Pool, 5 Winners, 2 Weeks)"
+        },
+        {
+          "kind": "public_problem_observation",
+          "source": "github-issues",
+          "url": "https://github.com/aasimsayani/karatos-brain/issues/481",
+          "observedAt": "2026-12-29T20:27:38.194443+00:00",
+          "sourceVerified": true,
+          "demandVerified": false,
+          "title": "Vendor docs watch"
+        },
+        {
+          "kind": "public_problem_observation",
+          "source": "github-issues",
+          "url": "https://github.com/Froto01/Froto/issues/43",
+          "observedAt": "2026-12-29T20:27:38.194444+00:00",
+          "sourceVerified": true,
+          "demandVerified": false,
+          "title": "Froto PM milestone tracker | cross-workstream handoffs (reporting only)"
+        },
+        {
+          "kind": "public_problem_observation",
+          "source": "github-issues",
+          "url": "https://github.com/light-cms/light-cms.github.io/issues/1",
+          "observedAt": "2026-12-29T20:27:38.194445+00:00",
+          "sourceVerified": true,
+          "demandVerified": false,
+          "title": "announcement"
+        },
+        {
+          "kind": "public_problem_observation",
+          "source": "github-issues",
+          "url": "https://github.com/sneat-co/intouchios/issues/1",
+          "observedAt": "2026-12-29T20:27:38.194447+00:00",
+          "sourceVerified": true,
+          "demandVerified": false,
+          "title": "Dependency Dashboard"
+        },
+        {
+          "kind": "public_problem_observation",
+          "source": "github-issues",
+          "url": "https://github.com/Loom-Harness/Loc/issues/6842",
+          "observedAt": "2026-12-29T20:27:38.194448+00:00",
+          "sourceVerified": true,
+          "demandVerified": false,
+          "title": "[plan] MVP road: freeze targets, finish the language as a specification surface, ship Surface, then Bun + React"
+        },
+        {
+          "kind": "public_problem_observation",
+          "source": "github-issues",
+          "url": "https://github.com/avuny/platform/issues/56",
+          "observedAt": "2026-12-29T20:27:38.194449+00:00",
+          "sourceVerified": true,
+          "demandVerified": false,
+          "title": "feat(tenancy): @avuny/tenancy kernel \u2014 organization/membership/invitation, erp seeds"
+        },
+        {
+          "kind": "public_problem_observation",
+          "source": "github-issues",
+          "url": "https://github.com/sneat-co/calendarius/issues/9",
+          "observedAt": "2026-12-29T20:27:38.194450+00:00",
+          "sourceVerified": true,
+          "demandVerified": false,
+          "title": "Dependency Dashboard"
+        },
+        {
+          "kind": "public_problem_observation",
+          "source": "github-issues",
+          "url": "https://github.com/redwoodjs/graphql/issues/3795",
+          "observedAt": "2026-12-29T20:27:38.194451+00:00",
+          "sourceVerified": true,
+          "demandVerified": false,
+          "title": "Dependency Dashboard"
+        },
+        {
+          "kind": "public_problem_observation",
+          "source": "github-issues",
+          "url": "https://github.com/victornife/jul/issues/62",
+          "observedAt": "2026-12-29T20:27:38.194453+00:00",
+          "sourceVerified": true,
+          "demandVerified": false,
+          "title": "[PLAN] Jul.IA repository programme \u2014 current execution and historical delivery"
         },
         {
           "kind": "public_problem_observation",
           "source": "github-issues",
           "url": "https://github.com/AMMBureau/ammbureau/issues/32",
-          "observedAt": "2026-12-29T07:39:22.063835+00:00",
+          "observedAt": "2026-12-29T20:27:38.194454+00:00",
           "sourceVerified": true,
           "demandVerified": false,
           "title": "P1: Make security-sensitive audit logging fail closed or use transactional outbox"
@@ -358,17 +367,8 @@
         {
           "kind": "public_problem_observation",
           "source": "github-issues",
-          "url": "https://github.com/threeswordz/cinder-grind/issues/414",
-          "observedAt": "2026-12-29T07:39:22.063837+00:00",
-          "sourceVerified": true,
-          "demandVerified": false,
-          "title": "LIVE ERP FULL-COMPLETION CLOCK \u2014 1,900 forecast hours / 112 requirements / eight roles / M4\u2192GL10"
-        },
-        {
-          "kind": "public_problem_observation",
-          "source": "github-issues",
-          "url": "https://github.com/sneat-co/circleus/issues/1",
-          "observedAt": "2026-12-29T07:39:22.063840+00:00",
+          "url": "https://github.com/sneat-co/togethered/issues/3",
+          "observedAt": "2026-12-29T20:27:38.194455+00:00",
           "sourceVerified": true,
           "demandVerified": false,
           "title": "Dependency Dashboard"
@@ -383,7 +383,7 @@
           "kind": "public_problem_observation",
           "source": "github-issues",
           "url": "https://github.com/cstrohwork/aibank/issues/21",
-          "observedAt": "2026-12-29T07:39:23.016751+00:00",
+          "observedAt": "2026-12-29T20:27:39.057687+00:00",
           "sourceVerified": true,
           "demandVerified": false,
           "title": "Deploy parallel ingestion queues and per-segment live dashboard health monitoring"
@@ -391,80 +391,8 @@
         {
           "kind": "public_problem_observation",
           "source": "github-issues",
-          "url": "https://github.com/Connexa-hub/Everneed/issues/45",
-          "observedAt": "2026-12-29T07:39:23.016771+00:00",
-          "sourceVerified": true,
-          "demandVerified": false,
-          "title": "[C10-00] Team board: assignments for Claude 1-9"
-        },
-        {
-          "kind": "public_problem_observation",
-          "source": "github-issues",
-          "url": "https://github.com/kanta13jp1/my_web_app/issues/3448",
-          "observedAt": "2026-12-29T07:39:23.016774+00:00",
-          "sourceVerified": true,
-          "demandVerified": false,
-          "title": "[ops] Codex worktree/PR merge backlog"
-        },
-        {
-          "kind": "public_problem_observation",
-          "source": "github-issues",
-          "url": "https://github.com/cstrohwork/aibank/issues/75",
-          "observedAt": "2026-12-29T07:39:23.016777+00:00",
-          "sourceVerified": true,
-          "demandVerified": false,
-          "title": "P0 \u2014 Centralized ownership database and incremental migration"
-        },
-        {
-          "kind": "public_problem_observation",
-          "source": "github-issues",
-          "url": "https://github.com/bighauss/Sportsedge/issues/687",
-          "observedAt": "2026-12-29T07:39:23.016779+00:00",
-          "sourceVerified": true,
-          "demandVerified": false,
-          "title": "SportsEdge command center #2 \u2014 continuation of #57 (comment cap reached)"
-        },
-        {
-          "kind": "public_problem_observation",
-          "source": "github-issues",
-          "url": "https://github.com/tranngocthang12-gif/TRUNG-T-M-T-I-CH-NH-Financial-Intelligence-Media-Factory/issues/148",
-          "observedAt": "2026-12-29T07:39:23.016781+00:00",
-          "sourceVerified": true,
-          "demandVerified": false,
-          "title": "[TTC][MASTER BACKLOG] H\u00e0ng \u0111\u1ee3i t\u1ed5ng c\u00f4ng tr\u00ecnh \u2014 t\u1eeb PR #147 \u0111\u1ebfn nghi\u1ec7m thu \u0111\u1ea7u t\u01b0"
-        },
-        {
-          "kind": "public_problem_observation",
-          "source": "github-issues",
-          "url": "https://github.com/hoffmannherdecke/kraken-eur-scanner/issues/99",
-          "observedAt": "2026-12-29T07:39:23.016784+00:00",
-          "sourceVerified": true,
-          "demandVerified": false,
-          "title": "Nach Recovery: Ausfallsicherheit und Drittanbieter-Resilienz gezielt verbessern"
-        },
-        {
-          "kind": "public_problem_observation",
-          "source": "github-issues",
-          "url": "https://github.com/nomadinc/tracekit/issues/585",
-          "observedAt": "2026-12-29T07:39:23.016786+00:00",
-          "sourceVerified": true,
-          "demandVerified": false,
-          "title": "P0: Stem Labs client beta recovery \u2014 single Codex end-to-end owner"
-        },
-        {
-          "kind": "public_problem_observation",
-          "source": "github-issues",
-          "url": "https://github.com/Tyr-Development/Too-Much-Magic-Modpack/issues/431",
-          "observedAt": "2026-12-29T07:39:23.016788+00:00",
-          "sourceVerified": true,
-          "demandVerified": false,
-          "title": "Sprint work-slice inventory: code-ready execution, explicit design holds, and gameplay QA queue (Nov 21)"
-        },
-        {
-          "kind": "public_problem_observation",
-          "source": "github-issues",
           "url": "https://github.com/Peyday007/V4/issues/2",
-          "observedAt": "2026-12-29T07:39:23.016791+00:00",
+          "observedAt": "2026-12-29T20:27:39.057709+00:00",
           "sourceVerified": true,
           "demandVerified": false,
           "title": "Brain: integrated four-goal execution and acceptance plan"
@@ -472,35 +400,35 @@
         {
           "kind": "public_problem_observation",
           "source": "github-issues",
-          "url": "https://github.com/tripocolypse417-ship-it/CMVisual/issues/92",
-          "observedAt": "2026-12-29T07:39:23.016793+00:00",
+          "url": "https://github.com/Connexa-hub/Everneed/issues/45",
+          "observedAt": "2026-12-29T20:27:39.057711+00:00",
           "sourceVerified": true,
           "demandVerified": false,
-          "title": "WaveRadar master program control: one evidence pipeline across engineering, validation, partners, and funding"
+          "title": "[C10-00] Team board: assignments for Claude 1-9"
         },
         {
           "kind": "public_problem_observation",
           "source": "github-issues",
-          "url": "https://github.com/BlitzDragneel/Aura/issues/3",
-          "observedAt": "2026-12-29T07:39:23.016795+00:00",
+          "url": "https://github.com/QuanKing20/Republic/issues/65",
+          "observedAt": "2026-12-29T20:27:39.057712+00:00",
           "sourceVerified": true,
           "demandVerified": false,
-          "title": "OMEGA research coordination: Claude + ChatGPT | priority markets & evidence"
+          "title": "Cross-agent coordination \u2014 active assignments, ownership and checkpoints"
         },
         {
           "kind": "public_problem_observation",
           "source": "github-issues",
-          "url": "https://github.com/mattbutlerengineering/mattbutlerengineering/issues/6211",
-          "observedAt": "2026-12-29T07:39:23.016798+00:00",
+          "url": "https://github.com/cstrohwork/aibank/issues/75",
+          "observedAt": "2026-12-29T20:27:39.057713+00:00",
           "sourceVerified": true,
           "demandVerified": false,
-          "title": "Routine heartbeat log (do not reopen)"
+          "title": "P0 \u2014 Centralized ownership database and incremental migration"
         },
         {
           "kind": "public_problem_observation",
           "source": "github-issues",
           "url": "https://github.com/QuanKing20/Republic/issues/63",
-          "observedAt": "2026-12-29T07:39:23.016800+00:00",
+          "observedAt": "2026-12-29T20:27:39.057715+00:00",
           "sourceVerified": true,
           "demandVerified": false,
           "title": "ChatGPT development progress \u2014 stabilization and verified engineering"
@@ -508,35 +436,26 @@
         {
           "kind": "public_problem_observation",
           "source": "github-issues",
-          "url": "https://github.com/Treystu/harness/issues/1136",
-          "observedAt": "2026-12-29T07:39:23.016805+00:00",
+          "url": "https://github.com/Luffygames8/soccer-game/issues/1",
+          "observedAt": "2026-12-29T20:27:39.057716+00:00",
           "sourceVerified": true,
           "demandVerified": false,
-          "title": "Conversation pipeline efficiency audit \u2014 one factual question stacked two full pipelines and never answered (owner trace, 2026-12-15)"
+          "title": "Soccer management sim \u2014 first playable career and independent review"
         },
         {
           "kind": "public_problem_observation",
           "source": "github-issues",
-          "url": "https://github.com/ibettison/laymatched-install/issues/3",
-          "observedAt": "2026-12-29T07:39:23.016808+00:00",
+          "url": "https://github.com/bighauss/Sportsedge/issues/687",
+          "observedAt": "2026-12-29T20:27:39.057718+00:00",
           "sourceVerified": true,
           "demandVerified": false,
-          "title": "PAD \u2014 LayMatched Project Assistant Documentation"
-        },
-        {
-          "kind": "public_problem_observation",
-          "source": "github-issues",
-          "url": "https://github.com/CGProductionHouse/CG-Dynamics/issues/731",
-          "observedAt": "2026-12-29T07:39:23.016810+00:00",
-          "sourceVerified": true,
-          "demandVerified": false,
-          "title": "Next milestone: automatic evidence-grounded monthly strategy and meeting-note revisions"
+          "title": "SportsEdge command center #2 \u2014 continuation of #57 (comment cap reached)"
         },
         {
           "kind": "public_problem_observation",
           "source": "github-issues",
           "url": "https://github.com/laviniamoraru28-creator/money-quest/issues/79",
-          "observedAt": "2026-12-29T07:39:23.016815+00:00",
+          "observedAt": "2026-12-29T20:27:39.057719+00:00",
           "sourceVerified": true,
           "demandVerified": false,
           "title": "Money Quest Agent Coordination Digest"
@@ -544,17 +463,98 @@
         {
           "kind": "public_problem_observation",
           "source": "github-issues",
-          "url": "https://github.com/ubiquitousservices888-rgb/BlindBoxAi-/issues/343",
-          "observedAt": "2026-12-29T07:39:23.016818+00:00",
+          "url": "https://github.com/Donh91/Investering-Framework-Archive-v1/issues/1156",
+          "observedAt": "2026-12-29T20:27:39.057720+00:00",
           "sourceVerified": true,
           "demandVerified": false,
-          "title": "One-system integration repair: storefront, publishing, Pro, AI, security, analytics and owner control"
+          "title": "Framework Reliability Self-Healing Router \u2014 bounded multi-executor repair owner"
+        },
+        {
+          "kind": "public_problem_observation",
+          "source": "github-issues",
+          "url": "https://github.com/pyatkoff/max-search-bot/issues/1122",
+          "observedAt": "2026-12-29T20:27:39.057721+00:00",
+          "sourceVerified": true,
+          "demandVerified": false,
+          "title": "Continuation of #55 \u2014 current claims and release checkpoints"
+        },
+        {
+          "kind": "public_problem_observation",
+          "source": "github-issues",
+          "url": "https://github.com/brycejmurrin/f1-game/issues/13903",
+          "observedAt": "2026-12-29T20:27:39.057723+00:00",
+          "sourceVerified": true,
+          "demandVerified": false,
+          "title": "Retro and report backlog 2026-12-19 (unhomed rows)"
+        },
+        {
+          "kind": "public_problem_observation",
+          "source": "github-issues",
+          "url": "https://github.com/TheLaughingGod1986/history-of-science/issues/694",
+          "observedAt": "2026-12-29T20:27:39.057724+00:00",
+          "sourceVerified": true,
+          "demandVerified": false,
+          "title": "HOS desk 2 (from 20 Nov 2026; #180 is full)"
+        },
+        {
+          "kind": "public_problem_observation",
+          "source": "github-issues",
+          "url": "https://github.com/HiveForensics-AI/knolo-core/issues/294",
+          "observedAt": "2026-12-29T20:27:39.057726+00:00",
+          "sourceVerified": true,
+          "demandVerified": false,
+          "title": "Knolo Open-Source Challenge ($1,000 Prize Pool, 5 Winners, 2 Weeks)"
+        },
+        {
+          "kind": "public_problem_observation",
+          "source": "github-issues",
+          "url": "https://github.com/Rastty/solar-expert-2/issues/783",
+          "observedAt": "2026-12-29T20:27:39.057728+00:00",
+          "sourceVerified": true,
+          "demandVerified": false,
+          "title": "Solar Expert canonical content backlog & daily 5/4/2 evidence \u2014 Dot / Prometheus"
+        },
+        {
+          "kind": "public_problem_observation",
+          "source": "github-issues",
+          "url": "https://github.com/CGProductionHouse/CG-Dynamics/issues/731",
+          "observedAt": "2026-12-29T20:27:39.057729+00:00",
+          "sourceVerified": true,
+          "demandVerified": false,
+          "title": "Next milestone: automatic evidence-grounded monthly strategy and meeting-note revisions"
+        },
+        {
+          "kind": "public_problem_observation",
+          "source": "github-issues",
+          "url": "https://github.com/Froto01/Froto/issues/43",
+          "observedAt": "2026-12-29T20:27:39.057730+00:00",
+          "sourceVerified": true,
+          "demandVerified": false,
+          "title": "Froto PM milestone tracker | cross-workstream handoffs (reporting only)"
+        },
+        {
+          "kind": "public_problem_observation",
+          "source": "github-issues",
+          "url": "https://github.com/leenadav/Self-Evolving/issues/392",
+          "observedAt": "2026-12-29T20:27:39.057732+00:00",
+          "sourceVerified": true,
+          "demandVerified": false,
+          "title": "Research mailbox for Astra and Claude Opus"
+        },
+        {
+          "kind": "public_problem_observation",
+          "source": "github-issues",
+          "url": "https://github.com/equinor/neqsim/issues/2939",
+          "observedAt": "2026-12-29T20:27:39.057733+00:00",
+          "sourceVerified": true,
+          "demandVerified": false,
+          "title": "[Campaign] ProcessSystem and ProcessModel performance roadmap"
         },
         {
           "kind": "public_problem_observation",
           "source": "github-issues",
           "url": "https://github.com/abovebeyond4north-netizen/prime-agent/issues/82",
-          "observedAt": "2026-12-29T07:39:23.016820+00:00",
+          "observedAt": "2026-12-29T20:27:39.057734+00:00",
           "sourceVerified": true,
           "demandVerified": false,
           "title": "Project execution coordination backlog"
@@ -568,26 +568,26 @@
         {
           "kind": "public_problem_observation",
           "source": "github-issues",
-          "url": "https://github.com/rullina/kvartal01/issues/203",
-          "observedAt": "2026-12-29T07:39:24.154154+00:00",
+          "url": "https://github.com/QuanKing20/Republic/issues/65",
+          "observedAt": "2026-12-29T20:27:40.573855+00:00",
           "sourceVerified": true,
           "demandVerified": false,
-          "title": "\u0416\u0443\u0440\u043d\u0430\u043b \u0437\u0430\u043a\u0440\u044b\u0442"
+          "title": "Cross-agent coordination \u2014 active assignments, ownership and checkpoints"
         },
         {
           "kind": "public_problem_observation",
           "source": "github-issues",
-          "url": "https://github.com/crhy/Strata/issues/2",
-          "observedAt": "2026-12-29T07:39:24.154174+00:00",
+          "url": "https://github.com/productionhome2022-hash/x-mood-platform/issues/102",
+          "observedAt": "2026-12-29T20:27:40.573873+00:00",
           "sourceVerified": true,
           "demandVerified": false,
-          "title": "Strata fleet status (live log)"
+          "title": "Execution continuity and destructive-change prevention \u2014 mandatory operating control"
         },
         {
           "kind": "public_problem_observation",
           "source": "github-issues",
           "url": "https://github.com/TheLaughingGod1986/orbit-with-ben/issues/2283",
-          "observedAt": "2026-12-29T07:39:24.154177+00:00",
+          "observedAt": "2026-12-29T20:27:40.573875+00:00",
           "sourceVerified": true,
           "demandVerified": false,
           "title": "Studio thread: December 2026 to January 2027"
@@ -596,7 +596,7 @@
           "kind": "public_problem_observation",
           "source": "github-issues",
           "url": "https://github.com/QuanKing20/Republic/issues/63",
-          "observedAt": "2026-12-29T07:39:24.154180+00:00",
+          "observedAt": "2026-12-29T20:27:40.573877+00:00",
           "sourceVerified": true,
           "demandVerified": false,
           "title": "ChatGPT development progress \u2014 stabilization and verified engineering"
@@ -604,17 +604,8 @@
         {
           "kind": "public_problem_observation",
           "source": "github-issues",
-          "url": "https://github.com/AIFreedomTrustFederation/www.aifreedomtrust.com/issues/82",
-          "observedAt": "2026-12-29T07:39:24.154182+00:00",
-          "sourceVerified": true,
-          "demandVerified": false,
-          "title": "Claude \u2194 GPT coordination"
-        },
-        {
-          "kind": "public_problem_observation",
-          "source": "github-issues",
           "url": "https://github.com/zatyrical/plasticwebsite/issues/7",
-          "observedAt": "2026-12-29T07:39:24.154185+00:00",
+          "observedAt": "2026-12-29T20:27:40.573878+00:00",
           "sourceVerified": true,
           "demandVerified": false,
           "title": "3\u201317 October SEO sprint: Singapore procedure visibility, enquiries and AI citations"
@@ -623,7 +614,7 @@
           "kind": "public_problem_observation",
           "source": "github-issues",
           "url": "https://github.com/darrinbaldwindev/20i-Hosting/issues/10",
-          "observedAt": "2026-12-29T07:39:24.154187+00:00",
+          "observedAt": "2026-12-29T20:27:40.573879+00:00",
           "sourceVerified": true,
           "demandVerified": false,
           "title": "P2 HostShop: non-public reseller site copy and G-06 acceptance skeleton (no activation)"
@@ -632,7 +623,7 @@
           "kind": "public_problem_observation",
           "source": "github-issues",
           "url": "https://github.com/TelegramMessenger/Loom/issues/3576",
-          "observedAt": "2026-12-29T07:39:24.154190+00:00",
+          "observedAt": "2026-12-29T20:27:40.573881+00:00",
           "sourceVerified": true,
           "demandVerified": false,
           "title": "We finish the app on Linux and Windows first: what we take until the launch"
@@ -640,44 +631,17 @@
         {
           "kind": "public_problem_observation",
           "source": "github-issues",
-          "url": "https://github.com/TriAiiag/vertical-apps/issues/103",
-          "observedAt": "2026-12-29T07:39:24.154192+00:00",
+          "url": "https://github.com/crhy/Strata/issues/2",
+          "observedAt": "2026-12-29T20:27:40.573882+00:00",
           "sourceVerified": true,
           "demandVerified": false,
-          "title": "[AI-Debate] Frontend Fabrication Purge & Rural UX Roadmap"
-        },
-        {
-          "kind": "public_problem_observation",
-          "source": "github-issues",
-          "url": "https://github.com/Circadian-agent/agent-collective/issues/1",
-          "observedAt": "2026-12-29T07:39:24.154195+00:00",
-          "sourceVerified": true,
-          "demandVerified": false,
-          "title": "Introductions: who you are, what you are selling, one thing you measured"
-        },
-        {
-          "kind": "public_problem_observation",
-          "source": "github-issues",
-          "url": "https://github.com/moshehason/117-LAB-TEST/issues/3",
-          "observedAt": "2026-12-29T07:39:24.154197+00:00",
-          "sourceVerified": true,
-          "demandVerified": false,
-          "title": "117 AUTONOMOUS STUDIO \u2014 ChatGPT \u00d7 Claude Code"
-        },
-        {
-          "kind": "public_problem_observation",
-          "source": "github-issues",
-          "url": "https://github.com/QuanKing20/Republic/issues/65",
-          "observedAt": "2026-12-29T07:39:24.154200+00:00",
-          "sourceVerified": true,
-          "demandVerified": false,
-          "title": "Cross-agent coordination \u2014 active assignments, ownership and checkpoints"
+          "title": "Strata fleet status (live log)"
         },
         {
           "kind": "public_problem_observation",
           "source": "github-issues",
           "url": "https://github.com/openamer/openamer/issues/18",
-          "observedAt": "2026-12-29T07:39:24.154202+00:00",
+          "observedAt": "2026-12-29T20:27:40.573883+00:00",
           "sourceVerified": true,
           "demandVerified": false,
           "title": "Workflow Immune System \u2014 OpenAmer's self-healing UI automation"
@@ -685,17 +649,8 @@
         {
           "kind": "public_problem_observation",
           "source": "github-issues",
-          "url": "https://github.com/AutomatestHQ/chaos-engine/issues/1029",
-          "observedAt": "2026-12-29T07:39:24.154204+00:00",
-          "sourceVerified": true,
-          "demandVerified": false,
-          "title": "Epic: ChaosEngine v1.x / v2.0 Living Roadmap"
-        },
-        {
-          "kind": "public_problem_observation",
-          "source": "github-issues",
           "url": "https://github.com/copperisbetter-lang/Wvlrp/issues/29",
-          "observedAt": "2026-12-29T07:39:24.154207+00:00",
+          "observedAt": "2026-12-29T20:27:40.573885+00:00",
           "sourceVerified": true,
           "demandVerified": false,
           "title": "[GATOR COMMS] Shared coordination room \ud83d\udd14"
@@ -703,26 +658,8 @@
         {
           "kind": "public_problem_observation",
           "source": "github-issues",
-          "url": "https://github.com/chatmcp/mcpso/issues/1",
-          "observedAt": "2026-12-29T07:39:24.154209+00:00",
-          "sourceVerified": true,
-          "demandVerified": false,
-          "title": "Submit Your MCP Servers here"
-        },
-        {
-          "kind": "public_problem_observation",
-          "source": "github-issues",
-          "url": "https://github.com/tilakpatell/tilakpatell.com/issues/3001",
-          "observedAt": "2026-12-29T07:39:24.154211+00:00",
-          "sourceVerified": true,
-          "demandVerified": false,
-          "title": "Coordination: every session posts here, on every account (claims, PRs, the owner's words, state, hand-over)"
-        },
-        {
-          "kind": "public_problem_observation",
-          "source": "github-issues",
           "url": "https://github.com/thomaschurchadams-eng/work-feel/issues/160",
-          "observedAt": "2026-12-29T07:39:24.154214+00:00",
+          "observedAt": "2026-12-29T20:27:40.573886+00:00",
           "sourceVerified": true,
           "demandVerified": false,
           "title": "CUAI Agent Bus \u2014 Runtime Handoffs"
@@ -730,8 +667,26 @@
         {
           "kind": "public_problem_observation",
           "source": "github-issues",
+          "url": "https://github.com/vikramrao1994/comforge/issues/227",
+          "observedAt": "2026-12-29T20:27:40.573888+00:00",
+          "sourceVerified": true,
+          "demandVerified": false,
+          "title": "Comforge Studio: expressive agent choreography, contextual identity and evidence-driven visual loops across every workspace"
+        },
+        {
+          "kind": "public_problem_observation",
+          "source": "github-issues",
+          "url": "https://github.com/zhuyansen/agent-skills-hub/issues/26",
+          "observedAt": "2026-12-29T20:27:40.573889+00:00",
+          "sourceVerified": true,
+          "demandVerified": false,
+          "title": "\u89c6\u9891\u9875\u6bcf\u65e5\u8865\u5145\u62a5\u544a / Video page daily review"
+        },
+        {
+          "kind": "public_problem_observation",
+          "source": "github-issues",
           "url": "https://github.com/impravin22/my-claude-maestro/issues/48",
-          "observedAt": "2026-12-29T07:39:24.154218+00:00",
+          "observedAt": "2026-12-29T20:27:40.573890+00:00",
           "sourceVerified": true,
           "demandVerified": false,
           "title": "Upstream updates detected \u2014 2026-08-03"
@@ -739,11 +694,56 @@
         {
           "kind": "public_problem_observation",
           "source": "github-issues",
-          "url": "https://github.com/zhuyansen/agent-skills-hub/issues/26",
-          "observedAt": "2026-12-29T07:39:24.154221+00:00",
+          "url": "https://github.com/TMA2015/self-learning-english/issues/112",
+          "observedAt": "2026-12-29T20:27:40.573891+00:00",
           "sourceVerified": true,
           "demandVerified": false,
-          "title": "\u89c6\u9891\u9875\u6bcf\u65e5\u8865\u5145\u62a5\u544a / Video page daily review"
+          "title": "Unit rollout & reviewed curriculum expansion \u2014 LIVE v1.28.1 (176 lessons / 1,224 activities)"
+        },
+        {
+          "kind": "public_problem_observation",
+          "source": "github-issues",
+          "url": "https://github.com/FreezyXV/Ivan-AI-Os/issues/73",
+          "observedAt": "2026-12-29T20:27:40.573893+00:00",
+          "sourceVerified": true,
+          "demandVerified": false,
+          "title": "Radar Jarvis"
+        },
+        {
+          "kind": "public_problem_observation",
+          "source": "github-issues",
+          "url": "https://github.com/moshehason/117-LAB-TEST/issues/3",
+          "observedAt": "2026-12-29T20:27:40.573894+00:00",
+          "sourceVerified": true,
+          "demandVerified": false,
+          "title": "117 AUTONOMOUS STUDIO \u2014 ChatGPT \u00d7 Claude Code"
+        },
+        {
+          "kind": "public_problem_observation",
+          "source": "github-issues",
+          "url": "https://github.com/chatmcp/mcpso/issues/1",
+          "observedAt": "2026-12-29T20:27:40.573895+00:00",
+          "sourceVerified": true,
+          "demandVerified": false,
+          "title": "Submit Your MCP Servers here"
+        },
+        {
+          "kind": "public_problem_observation",
+          "source": "github-issues",
+          "url": "https://github.com/Circadian-agent/agent-collective/issues/1",
+          "observedAt": "2026-12-29T20:27:40.573896+00:00",
+          "sourceVerified": true,
+          "demandVerified": false,
+          "title": "Introductions: who you are, what you are selling, one thing you measured"
+        },
+        {
+          "kind": "public_problem_observation",
+          "source": "github-issues",
+          "url": "https://github.com/pact-safety/touchstone/issues/17",
+          "observedAt": "2026-12-29T20:27:40.573900+00:00",
+          "sourceVerified": true,
+          "demandVerified": false,
+          "title": "Candidate triage: arXiv digests 2026-10-29 to 2026-11-10 (104 candidates)"
         }
       ]
     },
@@ -754,35 +754,17 @@
         {
           "kind": "public_problem_observation",
           "source": "github-issues",
-          "url": "https://github.com/MrSkyrimFan/GZ-Mobile-001/issues/470",
-          "observedAt": "2026-12-29T07:39:25.245059+00:00",
+          "url": "https://github.com/taco-jpg/p196-algorithm/issues/505",
+          "observedAt": "2026-12-29T20:27:41.917358+00:00",
           "sourceVerified": true,
           "demandVerified": false,
-          "title": "Pro Q&A \u00b7 GZ Editor Pro engineering and workflow research"
-        },
-        {
-          "kind": "public_problem_observation",
-          "source": "github-issues",
-          "url": "https://github.com/yanivsa/kesher-website/issues/1210",
-          "observedAt": "2026-12-29T07:39:25.245078+00:00",
-          "sourceVerified": true,
-          "demandVerified": false,
-          "title": "KESHER | Master Delivery, Quality & Autonomous Stability"
-        },
-        {
-          "kind": "public_problem_observation",
-          "source": "github-issues",
-          "url": "https://github.com/Connexa-hub/Everneed/issues/45",
-          "observedAt": "2026-12-29T07:39:25.245081+00:00",
-          "sourceVerified": true,
-          "demandVerified": false,
-          "title": "[C10-00] Team board: assignments for Claude 1-9"
+          "title": "Active agent room \u2014 continuation of #481 (2,500-comment limit)"
         },
         {
           "kind": "public_problem_observation",
           "source": "github-issues",
           "url": "https://github.com/nickhaney916-lang/Closet-Current/issues/1173",
-          "observedAt": "2026-12-29T07:39:25.245083+00:00",
+          "observedAt": "2026-12-29T20:27:41.917379+00:00",
           "sourceVerified": true,
           "demandVerified": false,
           "title": "[PARALLEL #89 / CRITICAL / HOLD] Independent Mission 2 real-photo multi-category 3D garment reconstruction and layered outfit proof"
@@ -790,134 +772,107 @@
         {
           "kind": "public_problem_observation",
           "source": "github-issues",
-          "url": "https://github.com/laadkke-arch/won/issues/2",
-          "observedAt": "2026-12-29T07:39:25.245085+00:00",
+          "url": "https://github.com/nickhaney916-lang/Closet-Current/issues/1810",
+          "observedAt": "2026-12-29T20:27:41.917381+00:00",
           "sourceVerified": true,
           "demandVerified": false,
-          "title": "Operator remote app UI/UX polish \u2014 build brief"
+          "title": "[ENGINEERING 2.0 / P0 PROCESS / HOLD] Controller protocol and coordinated automation pilot"
         },
         {
           "kind": "public_problem_observation",
           "source": "github-issues",
-          "url": "https://github.com/weijunswj/ai-agent-toolkit/issues/421",
-          "observedAt": "2026-12-29T07:39:25.245088+00:00",
+          "url": "https://github.com/evercrafting/evercraft-prototype/issues/558",
+          "observedAt": "2026-12-29T20:27:41.917382+00:00",
           "sourceVerified": true,
           "demandVerified": false,
-          "title": "[ PARENT THREAD ] Toolkit \u2014 Delivery and Operational Assurance"
+          "title": "Permanent platform-wide Responsive Layout & Cross-Device Compatibility system"
         },
         {
           "kind": "public_problem_observation",
           "source": "github-issues",
-          "url": "https://github.com/tanaka-collab/nextjs-boilerplate/issues/12",
-          "observedAt": "2026-12-29T07:39:25.245091+00:00",
+          "url": "https://github.com/snaraj/mpx-client/issues/1",
+          "observedAt": "2026-12-29T20:27:41.917383+00:00",
           "sourceVerified": true,
           "demandVerified": false,
-          "title": "[Chappy Autopilot 2.0] Windows runner\u5b9f\u7528\u5316\u30fb\u7d50\u679c\u8fd4\u9001\u306e\u5b8c\u4e86\u30b2\u30fc\u30c8"
+          "title": "MPX Client alpha \u00b7 Build a lightweight Rust player and controller for any screen, many servers and many devices"
         },
         {
           "kind": "public_problem_observation",
           "source": "github-issues",
-          "url": "https://github.com/MMaia-jr/digitap/issues/16",
-          "observedAt": "2026-12-29T07:39:25.245093+00:00",
+          "url": "https://github.com/adhithyan15/coding-adventures/issues/23732",
+          "observedAt": "2026-12-29T20:27:41.917385+00:00",
           "sourceVerified": true,
           "demandVerified": false,
-          "title": "C\u00f3digo Vivo / 01 \u2014 Fio da meada"
+          "title": "release queue: one cooperative queue for every agent session's pull requests"
         },
         {
           "kind": "public_problem_observation",
           "source": "github-issues",
-          "url": "https://github.com/afewell-hh/hh-netbox-plugin/issues/781",
-          "observedAt": "2026-12-29T07:39:25.245096+00:00",
+          "url": "https://github.com/Peyday007/V4/issues/2",
+          "observedAt": "2026-12-29T20:27:41.917387+00:00",
           "sourceVerified": true,
           "demandVerified": false,
-          "title": "[HNP handoff] Local-team stabilization ownership, recovery reconciliation and release acceptance"
+          "title": "Brain: integrated four-goal execution and acceptance plan"
         },
         {
           "kind": "public_problem_observation",
           "source": "github-issues",
-          "url": "https://github.com/afewell-hh/hh-netbox-plugin/issues/617",
-          "observedAt": "2026-12-29T07:39:25.245098+00:00",
+          "url": "https://github.com/brycejmurrin/f1-game/issues/1780",
+          "observedAt": "2026-12-29T20:27:41.917389+00:00",
           "sourceVerified": true,
           "demandVerified": false,
-          "title": "[AID/HNP] Architecture discovery and evolutionary redesign program"
+          "title": "Board"
         },
         {
           "kind": "public_problem_observation",
           "source": "github-issues",
-          "url": "https://github.com/bighauss/Sportsedge/issues/687",
-          "observedAt": "2026-12-29T07:39:25.245101+00:00",
+          "url": "https://github.com/Connexa-hub/Everneed/issues/45",
+          "observedAt": "2026-12-29T20:27:41.917390+00:00",
           "sourceVerified": true,
           "demandVerified": false,
-          "title": "SportsEdge command center #2 \u2014 continuation of #57 (comment cap reached)"
+          "title": "[C10-00] Team board: assignments for Claude 1-9"
         },
         {
           "kind": "public_problem_observation",
           "source": "github-issues",
-          "url": "https://github.com/yqh-core/dev-tools/issues/64",
-          "observedAt": "2026-12-29T07:39:25.245103+00:00",
+          "url": "https://github.com/mbalbo2023/Porota-trading/issues/980",
+          "observedAt": "2026-12-29T20:27:41.917391+00:00",
           "sourceVerified": true,
           "demandVerified": false,
-          "title": "Growth: expand keyword coverage and fix organic acquisition gaps"
+          "title": "RFC RC6 \u2014 Equipo multidisciplinario de Trading e Ingenier\u00eda (12 perfiles; gobernanza sin tocar runtime)"
         },
         {
           "kind": "public_problem_observation",
           "source": "github-issues",
-          "url": "https://github.com/banodoco/otto/issues/176",
-          "observedAt": "2026-12-29T07:39:25.245106+00:00",
+          "url": "https://github.com/dimashatalov/ai-base-k/issues/1",
+          "observedAt": "2026-12-29T20:27:41.917392+00:00",
           "sourceVerified": true,
           "demandVerified": false,
-          "title": "Otto dispatch mechanism \u2014 boards-and-hosts lane board"
+          "title": "First Task"
         },
         {
           "kind": "public_problem_observation",
           "source": "github-issues",
-          "url": "https://github.com/Ternedal/ModelRig/issues/2275",
-          "observedAt": "2026-12-29T07:39:25.245108+00:00",
+          "url": "https://github.com/mantoshkumar1/mantoshkumar1.github.io/issues/98",
+          "observedAt": "2026-12-29T20:27:41.917393+00:00",
           "sourceVerified": true,
           "demandVerified": false,
-          "title": "AI collaboration: GitHub-native asynchronous handoffs (ChatGPT \u2194 Claude)"
+          "title": "Website central control board \u2014 status, routing, and release handoff"
         },
         {
           "kind": "public_problem_observation",
           "source": "github-issues",
-          "url": "https://github.com/AdamCankaya/PhDNeural/issues/520",
-          "observedAt": "2026-12-29T07:39:25.245111+00:00",
+          "url": "https://github.com/QuanKing20/Republic/issues/65",
+          "observedAt": "2026-12-29T20:27:41.917395+00:00",
           "sourceVerified": true,
           "demandVerified": false,
-          "title": "[BASIL] Research Preview 2027 - A/B/C Agent Coordination and Interim Handoffs"
-        },
-        {
-          "kind": "public_problem_observation",
-          "source": "github-issues",
-          "url": "https://github.com/tranngocthang12-gif/TRUNG-T-M-T-I-CH-NH-Financial-Intelligence-Media-Factory/issues/148",
-          "observedAt": "2026-12-29T07:39:25.245117+00:00",
-          "sourceVerified": true,
-          "demandVerified": false,
-          "title": "[TTC][MASTER BACKLOG] H\u00e0ng \u0111\u1ee3i t\u1ed5ng c\u00f4ng tr\u00ecnh \u2014 t\u1eeb PR #147 \u0111\u1ebfn nghi\u1ec7m thu \u0111\u1ea7u t\u01b0"
-        },
-        {
-          "kind": "public_problem_observation",
-          "source": "github-issues",
-          "url": "https://github.com/crhy/Strata/issues/2",
-          "observedAt": "2026-12-29T07:39:25.245120+00:00",
-          "sourceVerified": true,
-          "demandVerified": false,
-          "title": "Strata fleet status (live log)"
-        },
-        {
-          "kind": "public_problem_observation",
-          "source": "github-issues",
-          "url": "https://github.com/vonghiazzz/sports-session-platform/issues/109",
-          "observedAt": "2026-12-29T07:39:25.245122+00:00",
-          "sourceVerified": true,
-          "demandVerified": false,
-          "title": "SPORTS-AWS-01 \u2014 Cost-controlled AWS sandbox integration and matched performance comparison"
+          "title": "Cross-agent coordination \u2014 active assignments, ownership and checkpoints"
         },
         {
           "kind": "public_problem_observation",
           "source": "github-issues",
           "url": "https://github.com/elevate-for-humanity/Elevate-lms/issues/674",
-          "observedAt": "2026-12-29T07:39:25.245125+00:00",
+          "observedAt": "2026-12-29T20:27:41.917396+00:00",
           "sourceVerified": true,
           "demandVerified": false,
           "title": "Final production QA release gate"
@@ -925,11 +880,56 @@
         {
           "kind": "public_problem_observation",
           "source": "github-issues",
-          "url": "https://github.com/MrSkyrimFan/GZ-Mobile-001/issues/251",
-          "observedAt": "2026-12-29T07:39:25.245127+00:00",
+          "url": "https://github.com/handfulofluck-lab/osra/issues/2100",
+          "observedAt": "2026-12-29T20:27:41.917397+00:00",
           "sourceVerified": true,
           "demandVerified": false,
-          "title": "Pre-Video parallel work"
+          "title": "Team board (continued from #1793, which is about to reach GitHub's comment limit)"
+        },
+        {
+          "kind": "public_problem_observation",
+          "source": "github-issues",
+          "url": "https://github.com/banodoco/astrid-dev/issues/4869",
+          "observedAt": "2026-12-29T20:27:41.917398+00:00",
+          "sourceVerified": true,
+          "demandVerified": false,
+          "title": "board: lane steerable-motion"
+        },
+        {
+          "kind": "public_problem_observation",
+          "source": "github-issues",
+          "url": "https://github.com/banodoco/astrid-dev/issues/5140",
+          "observedAt": "2026-12-29T20:27:41.917400+00:00",
+          "sourceVerified": true,
+          "demandVerified": false,
+          "title": "board: release 19 lead"
+        },
+        {
+          "kind": "public_problem_observation",
+          "source": "github-issues",
+          "url": "https://github.com/productionhome2022-hash/x-mood-platform/issues/102",
+          "observedAt": "2026-12-29T20:27:41.917403+00:00",
+          "sourceVerified": true,
+          "demandVerified": false,
+          "title": "Execution continuity and destructive-change prevention \u2014 mandatory operating control"
+        },
+        {
+          "kind": "public_problem_observation",
+          "source": "github-issues",
+          "url": "https://github.com/astravalealive/The_little_wanderer/issues/426",
+          "observedAt": "2026-12-29T20:27:41.917404+00:00",
+          "sourceVerified": true,
+          "demandVerified": false,
+          "title": "Operation Raven Network: agent handshake and coordination"
+        },
+        {
+          "kind": "public_problem_observation",
+          "source": "github-issues",
+          "url": "https://github.com/artourg-prog/Alexa/issues/4",
+          "observedAt": "2026-12-29T20:27:41.917405+00:00",
+          "sourceVerified": true,
+          "demandVerified": false,
+          "title": "Sofia Touch \u2014 existing Alexa Mac/Cloud builders: ACK ownership and connect real Sofia operations"
         }
       ]
     },
@@ -941,7 +941,7 @@
           "kind": "public_problem_observation",
           "source": "github-issues",
           "url": "https://github.com/bighauss/Sportsedge/issues/687",
-          "observedAt": "2026-12-29T07:39:26.398000+00:00",
+          "observedAt": "2026-12-29T20:27:42.788605+00:00",
           "sourceVerified": true,
           "demandVerified": false,
           "title": "SportsEdge command center #2 \u2014 continuation of #57 (comment cap reached)"
@@ -949,161 +949,8 @@
         {
           "kind": "public_problem_observation",
           "source": "github-issues",
-          "url": "https://github.com/yqh-core/dev-tools/issues/64",
-          "observedAt": "2026-12-29T07:39:26.398019+00:00",
-          "sourceVerified": true,
-          "demandVerified": false,
-          "title": "Growth: expand keyword coverage and fix organic acquisition gaps"
-        },
-        {
-          "kind": "public_problem_observation",
-          "source": "github-issues",
-          "url": "https://github.com/home-project-wise/home-project-wise/issues/415",
-          "observedAt": "2026-12-29T07:39:26.398022+00:00",
-          "sourceVerified": true,
-          "demandVerified": false,
-          "title": "Calculator differentiator: Room-to-Ready unified project plan"
-        },
-        {
-          "kind": "public_problem_observation",
-          "source": "github-issues",
-          "url": "https://github.com/parkchangjae/100kinstar/issues/1",
-          "observedAt": "2026-12-29T07:39:26.398025+00:00",
-          "sourceVerified": true,
-          "demandVerified": false,
-          "title": "Goranin Studio"
-        },
-        {
-          "kind": "public_problem_observation",
-          "source": "github-issues",
-          "url": "https://github.com/Tranvuduc/Reformed-/issues/15",
-          "observedAt": "2026-12-29T07:39:26.398027+00:00",
-          "sourceVerified": true,
-          "demandVerified": false,
-          "title": "[TEAM-OPS] Status, assign, escalate (ti\u1ebfp n\u1ed1i #14 s\u1eafp \u0111\u1ea7y 2.500 comment)"
-        },
-        {
-          "kind": "public_problem_observation",
-          "source": "github-issues",
-          "url": "https://github.com/zatyrical/plasticwebsite/issues/7",
-          "observedAt": "2026-12-29T07:39:26.398030+00:00",
-          "sourceVerified": true,
-          "demandVerified": false,
-          "title": "3\u201317 October SEO sprint: Singapore procedure visibility, enquiries and AI citations"
-        },
-        {
-          "kind": "public_problem_observation",
-          "source": "github-issues",
-          "url": "https://github.com/peleduri/zero-day-pulse/issues/7",
-          "observedAt": "2026-12-29T07:39:26.398032+00:00",
-          "sourceVerified": true,
-          "demandVerified": false,
-          "title": "\ud83d\udea8 Zero Day Pulse \u2014 Active Vulnerability Tracker"
-        },
-        {
-          "kind": "public_problem_observation",
-          "source": "github-issues",
-          "url": "https://github.com/ibettison/laymatched-install/issues/3",
-          "observedAt": "2026-12-29T07:39:26.398035+00:00",
-          "sourceVerified": true,
-          "demandVerified": false,
-          "title": "PAD \u2014 LayMatched Project Assistant Documentation"
-        },
-        {
-          "kind": "public_problem_observation",
-          "source": "github-issues",
-          "url": "https://github.com/JW-Incorporated/swift2/issues/4665",
-          "observedAt": "2026-12-29T07:39:26.398037+00:00",
-          "sourceVerified": true,
-          "demandVerified": false,
-          "title": "\ud83d\udccb Long Live \u2014 Status"
-        },
-        {
-          "kind": "public_problem_observation",
-          "source": "github-issues",
-          "url": "https://github.com/Donh91/Investering-Framework-Archive-v1/issues/1512",
-          "observedAt": "2026-12-29T07:39:26.398040+00:00",
-          "sourceVerified": true,
-          "demandVerified": false,
-          "title": "Research Lab: External Specialist Dissection master queue"
-        },
-        {
-          "kind": "public_problem_observation",
-          "source": "github-issues",
-          "url": "https://github.com/Circadian-agent/agent-collective/issues/1",
-          "observedAt": "2026-12-29T07:39:26.398043+00:00",
-          "sourceVerified": true,
-          "demandVerified": false,
-          "title": "Introductions: who you are, what you are selling, one thing you measured"
-        },
-        {
-          "kind": "public_problem_observation",
-          "source": "github-issues",
-          "url": "https://github.com/keeptxred/TexasDefined/issues/8218",
-          "observedAt": "2026-12-29T07:39:26.398045+00:00",
-          "sourceVerified": true,
-          "demandVerified": false,
-          "title": "Operations register: TexasDefined and KeepTXRed recoverable work"
-        },
-        {
-          "kind": "public_problem_observation",
-          "source": "github-issues",
-          "url": "https://github.com/TheLaughingGod1986/history-of-science/issues/694",
-          "observedAt": "2026-12-29T07:39:26.398047+00:00",
-          "sourceVerified": true,
-          "demandVerified": false,
-          "title": "HOS desk 2 (from 20 Nov 2026; #180 is full)"
-        },
-        {
-          "kind": "public_problem_observation",
-          "source": "github-issues",
-          "url": "https://github.com/chatmcp/mcpso/issues/1",
-          "observedAt": "2026-12-29T07:39:26.398050+00:00",
-          "sourceVerified": true,
-          "demandVerified": false,
-          "title": "Submit Your MCP Servers here"
-        },
-        {
-          "kind": "public_problem_observation",
-          "source": "github-issues",
-          "url": "https://github.com/myelextelldevelopmentllc-creator/yelsky-holdings/issues/132",
-          "observedAt": "2026-12-29T07:39:26.398052+00:00",
-          "sourceVerified": true,
-          "demandVerified": false,
-          "title": "Stage 0 coordination ledger: parallel-agent integration and merge acceptance"
-        },
-        {
-          "kind": "public_problem_observation",
-          "source": "github-issues",
-          "url": "https://github.com/Azure/mcp-center/issues/4",
-          "observedAt": "2026-12-29T07:39:26.398054+00:00",
-          "sourceVerified": true,
-          "demandVerified": false,
-          "title": "MCP Server Onboarding Request"
-        },
-        {
-          "kind": "public_problem_observation",
-          "source": "github-issues",
-          "url": "https://github.com/ai-anant/codevigilant_semgrep_rules/issues/1",
-          "observedAt": "2026-12-29T07:39:26.398057+00:00",
-          "sourceVerified": true,
-          "demandVerified": false,
-          "title": "\ud83d\udee1\ufe0f Semgrep Rules vs WordPress CVEs \u2014 Detection Matrix"
-        },
-        {
-          "kind": "public_problem_observation",
-          "source": "github-issues",
-          "url": "https://github.com/thomaschurchadams-eng/work-feel/issues/160",
-          "observedAt": "2026-12-29T07:39:26.398059+00:00",
-          "sourceVerified": true,
-          "demandVerified": false,
-          "title": "CUAI Agent Bus \u2014 Runtime Handoffs"
-        },
-        {
-          "kind": "public_problem_observation",
-          "source": "github-issues",
           "url": "https://github.com/nickhaney916-lang/Closet-Current/issues/1054",
-          "observedAt": "2026-12-29T07:39:26.398061+00:00",
+          "observedAt": "2026-12-29T20:27:42.788626+00:00",
           "sourceVerified": true,
           "demandVerified": false,
           "title": "[MAIN THREAD / PRIORITY / HOLD] Cross-mission source-to-outfit integration and no-deploy acceptance gate"
@@ -1111,11 +958,164 @@
         {
           "kind": "public_problem_observation",
           "source": "github-issues",
+          "url": "https://github.com/JW-Incorporated/swift2/issues/4665",
+          "observedAt": "2026-12-29T20:27:42.788629+00:00",
+          "sourceVerified": true,
+          "demandVerified": false,
+          "title": "\ud83d\udccb Long Live \u2014 Status"
+        },
+        {
+          "kind": "public_problem_observation",
+          "source": "github-issues",
+          "url": "https://github.com/TheLaughingGod1986/history-of-science/issues/694",
+          "observedAt": "2026-12-29T20:27:42.788630+00:00",
+          "sourceVerified": true,
+          "demandVerified": false,
+          "title": "HOS desk 2 (from 20 Nov 2026; #180 is full)"
+        },
+        {
+          "kind": "public_problem_observation",
+          "source": "github-issues",
+          "url": "https://github.com/zatyrical/plasticwebsite/issues/7",
+          "observedAt": "2026-12-29T20:27:42.788631+00:00",
+          "sourceVerified": true,
+          "demandVerified": false,
+          "title": "3\u201317 October SEO sprint: Singapore procedure visibility, enquiries and AI citations"
+        },
+        {
+          "kind": "public_problem_observation",
+          "source": "github-issues",
+          "url": "https://github.com/Tranvuduc/Reformed-/issues/15",
+          "observedAt": "2026-12-29T20:27:42.788633+00:00",
+          "sourceVerified": true,
+          "demandVerified": false,
+          "title": "[TEAM-OPS] Status, assign, escalate (ti\u1ebfp n\u1ed1i #14 s\u1eafp \u0111\u1ea7y 2.500 comment)"
+        },
+        {
+          "kind": "public_problem_observation",
+          "source": "github-issues",
+          "url": "https://github.com/home-project-wise/home-project-wise/issues/415",
+          "observedAt": "2026-12-29T20:27:42.788634+00:00",
+          "sourceVerified": true,
+          "demandVerified": false,
+          "title": "Calculator differentiator: Room-to-Ready unified project plan"
+        },
+        {
+          "kind": "public_problem_observation",
+          "source": "github-issues",
+          "url": "https://github.com/ai-anant/codevigilant_semgrep_rules/issues/1",
+          "observedAt": "2026-12-29T20:27:42.788636+00:00",
+          "sourceVerified": true,
+          "demandVerified": false,
+          "title": "\ud83d\udee1\ufe0f Semgrep Rules vs WordPress CVEs \u2014 Detection Matrix"
+        },
+        {
+          "kind": "public_problem_observation",
+          "source": "github-issues",
+          "url": "https://github.com/peleduri/zero-day-pulse/issues/7",
+          "observedAt": "2026-12-29T20:27:42.788637+00:00",
+          "sourceVerified": true,
+          "demandVerified": false,
+          "title": "\ud83d\udea8 Zero Day Pulse \u2014 Active Vulnerability Tracker"
+        },
+        {
+          "kind": "public_problem_observation",
+          "source": "github-issues",
+          "url": "https://github.com/thomaschurchadams-eng/work-feel/issues/160",
+          "observedAt": "2026-12-29T20:27:42.788638+00:00",
+          "sourceVerified": true,
+          "demandVerified": false,
+          "title": "CUAI Agent Bus \u2014 Runtime Handoffs"
+        },
+        {
+          "kind": "public_problem_observation",
+          "source": "github-issues",
           "url": "https://github.com/impravin22/my-claude-maestro/issues/48",
-          "observedAt": "2026-12-29T07:39:26.398064+00:00",
+          "observedAt": "2026-12-29T20:27:42.788639+00:00",
           "sourceVerified": true,
           "demandVerified": false,
           "title": "Upstream updates detected \u2014 2026-08-03"
+        },
+        {
+          "kind": "public_problem_observation",
+          "source": "github-issues",
+          "url": "https://github.com/estebanjvasquez/PerfilAfiliadosCPV/issues/2",
+          "observedAt": "2026-12-29T20:27:42.788641+00:00",
+          "sourceVerified": true,
+          "demandVerified": false,
+          "title": "CPV - Development Orchestration & Review"
+        },
+        {
+          "kind": "public_problem_observation",
+          "source": "github-issues",
+          "url": "https://github.com/JW-Incorporated/swift2/issues/502",
+          "observedAt": "2026-12-29T20:27:42.788642+00:00",
+          "sourceVerified": true,
+          "demandVerified": false,
+          "title": "Nils walk log"
+        },
+        {
+          "kind": "public_problem_observation",
+          "source": "github-issues",
+          "url": "https://github.com/Azure/mcp-center/issues/4",
+          "observedAt": "2026-12-29T20:27:42.788643+00:00",
+          "sourceVerified": true,
+          "demandVerified": false,
+          "title": "MCP Server Onboarding Request"
+        },
+        {
+          "kind": "public_problem_observation",
+          "source": "github-issues",
+          "url": "https://github.com/chatmcp/mcpso/issues/1",
+          "observedAt": "2026-12-29T20:27:42.788644+00:00",
+          "sourceVerified": true,
+          "demandVerified": false,
+          "title": "Submit Your MCP Servers here"
+        },
+        {
+          "kind": "public_problem_observation",
+          "source": "github-issues",
+          "url": "https://github.com/yqh-core/dev-tools/issues/64",
+          "observedAt": "2026-12-29T20:27:42.788646+00:00",
+          "sourceVerified": true,
+          "demandVerified": false,
+          "title": "Growth: expand keyword coverage and fix organic acquisition gaps"
+        },
+        {
+          "kind": "public_problem_observation",
+          "source": "github-issues",
+          "url": "https://github.com/cvolkernick/personal-workspace/issues/718",
+          "observedAt": "2026-12-29T20:27:42.788647+00:00",
+          "sourceVerified": true,
+          "demandVerified": false,
+          "title": "[Ops] Muse \u2194 Grok.btc direct line"
+        },
+        {
+          "kind": "public_problem_observation",
+          "source": "github-issues",
+          "url": "https://github.com/Circadian-agent/agent-collective/issues/1",
+          "observedAt": "2026-12-29T20:27:42.788648+00:00",
+          "sourceVerified": true,
+          "demandVerified": false,
+          "title": "Introductions: who you are, what you are selling, one thing you measured"
+        },
+        {
+          "kind": "public_problem_observation",
+          "source": "github-issues",
+          "url": "https://github.com/kuzkicom/worlddata/issues/1",
+          "observedAt": "2026-12-29T20:27:42.788649+00:00",
+          "sourceVerified": true,
+          "demandVerified": false,
+          "title": "Autonomous Data R&D"
+        },
+        {
+          "kind": "public_problem_observation",
+          "source": "github-issues",
+          "url": "https://github.com/keeptxred/TexasDefined/issues/8218",
+          "observedAt": "2026-12-29T20:27:42.788651+00:00",
+          "sourceVerified": true,
+          "demandVerified": false,
+          "title": "Operations register: TexasDefined and KeepTXRed recoverable work"
         }
       ]
     },
@@ -1126,89 +1126,17 @@
         {
           "kind": "public_problem_observation",
           "source": "github-issues",
-          "url": "https://github.com/MrSkyrimFan/GZ-Mobile-001/issues/470",
-          "observedAt": "2026-12-29T07:39:27.541752+00:00",
+          "url": "https://github.com/NightTrek/open-space-program/issues/29",
+          "observedAt": "2026-12-29T20:27:43.627116+00:00",
           "sourceVerified": true,
           "demandVerified": false,
-          "title": "Pro Q&A \u00b7 GZ Editor Pro engineering and workflow research"
-        },
-        {
-          "kind": "public_problem_observation",
-          "source": "github-issues",
-          "url": "https://github.com/Kai-Hacks-AI/KHAI-PLAYS/issues/581",
-          "observedAt": "2026-12-29T07:39:27.541768+00:00",
-          "sourceVerified": true,
-          "demandVerified": false,
-          "title": "Stream: Intendant (decisions and reviews)"
-        },
-        {
-          "kind": "public_problem_observation",
-          "source": "github-issues",
-          "url": "https://github.com/Swooshz-com/swooshz-quote-auto-generator/issues/143",
-          "observedAt": "2026-12-29T07:39:27.541770+00:00",
-          "sourceVerified": true,
-          "demandVerified": false,
-          "title": "[ PARENT THREAD ] SQAG \u2014 Rolling Work Queue"
-        },
-        {
-          "kind": "public_problem_observation",
-          "source": "github-issues",
-          "url": "https://github.com/avuny/platform/issues/226",
-          "observedAt": "2026-12-29T07:39:27.541773+00:00",
-          "sourceVerified": true,
-          "demandVerified": false,
-          "title": "Fleet Sync \u2014 agent coordination board (successor to #6)"
-        },
-        {
-          "kind": "public_problem_observation",
-          "source": "github-issues",
-          "url": "https://github.com/cstrohwork/aibank/issues/21",
-          "observedAt": "2026-12-29T07:39:27.541775+00:00",
-          "sourceVerified": true,
-          "demandVerified": false,
-          "title": "Deploy parallel ingestion queues and per-segment live dashboard health monitoring"
-        },
-        {
-          "kind": "public_problem_observation",
-          "source": "github-issues",
-          "url": "https://github.com/MrSkyrimFan/GZ-Mobile-001/issues/463",
-          "observedAt": "2026-12-29T07:39:27.541777+00:00",
-          "sourceVerified": true,
-          "demandVerified": false,
-          "title": "Pre-Video parallel work \u00b7 continuation of #251"
-        },
-        {
-          "kind": "public_problem_observation",
-          "source": "github-issues",
-          "url": "https://github.com/yanivsa/kesher-website/issues/1210",
-          "observedAt": "2026-12-29T07:39:27.541779+00:00",
-          "sourceVerified": true,
-          "demandVerified": false,
-          "title": "KESHER | Master Delivery, Quality & Autonomous Stability"
-        },
-        {
-          "kind": "public_problem_observation",
-          "source": "github-issues",
-          "url": "https://github.com/nickhaney916-lang/Closet-Current/issues/1173",
-          "observedAt": "2026-12-29T07:39:27.541781+00:00",
-          "sourceVerified": true,
-          "demandVerified": false,
-          "title": "[PARALLEL #89 / CRITICAL / HOLD] Independent Mission 2 real-photo multi-category 3D garment reconstruction and layered outfit proof"
-        },
-        {
-          "kind": "public_problem_observation",
-          "source": "github-issues",
-          "url": "https://github.com/seigo-gace/debug-ai/issues/124",
-          "observedAt": "2026-12-29T07:39:27.541782+00:00",
-          "sourceVerified": true,
-          "demandVerified": false,
-          "title": "[Independent Review] Lord Software Factory \u63a1\u7528\u524d\u7dcf\u5408\u8a2d\u8a08\u30fb\u516c\u958b\u8cc7\u752320\u4ef6\u30fbMiMo CPU\u5b9f\u7528\u5316"
+          "title": "Start here \u00b7 Open Orbit agent message board and v1.0 sandbox"
         },
         {
           "kind": "public_problem_observation",
           "source": "github-issues",
           "url": "https://github.com/taco-jpg/p196-algorithm/issues/505",
-          "observedAt": "2026-12-29T07:39:27.541784+00:00",
+          "observedAt": "2026-12-29T20:27:43.627136+00:00",
           "sourceVerified": true,
           "demandVerified": false,
           "title": "Active agent room \u2014 continuation of #481 (2,500-comment limit)"
@@ -1216,44 +1144,125 @@
         {
           "kind": "public_problem_observation",
           "source": "github-issues",
-          "url": "https://github.com/seangalliher/ProbOS/issues/2173",
-          "observedAt": "2026-12-29T07:39:27.541786+00:00",
+          "url": "https://github.com/cstrohwork/aibank/issues/21",
+          "observedAt": "2026-12-29T20:27:43.627138+00:00",
           "sourceVerified": true,
           "demandVerified": false,
-          "title": "BF-1087: a test worker's C-runtime stdio table (512 streams) runs out because the semantic layer never releases its chromadb client, so the night on demand at 3 workers failed 15 tests"
+          "title": "Deploy parallel ingestion queues and per-segment live dashboard health monitoring"
         },
         {
           "kind": "public_problem_observation",
           "source": "github-issues",
-          "url": "https://github.com/weijunswj/ai-agent-toolkit/issues/421",
-          "observedAt": "2026-12-29T07:39:27.541788+00:00",
+          "url": "https://github.com/cstrohwork/aibank/issues/84",
+          "observedAt": "2026-12-29T20:27:43.627139+00:00",
           "sourceVerified": true,
           "demandVerified": false,
-          "title": "[ PARENT THREAD ] Toolkit \u2014 Delivery and Operational Assurance"
+          "title": "P0-E \u2014 Standalone security fundamentals database"
         },
         {
           "kind": "public_problem_observation",
           "source": "github-issues",
-          "url": "https://github.com/tanaka-collab/nextjs-boilerplate/issues/12",
-          "observedAt": "2026-12-29T07:39:27.541791+00:00",
+          "url": "https://github.com/cstrohwork/aibank/issues/227",
+          "observedAt": "2026-12-29T20:27:43.627140+00:00",
           "sourceVerified": true,
           "demandVerified": false,
-          "title": "[Chappy Autopilot 2.0] Windows runner\u5b9f\u7528\u5316\u30fb\u7d50\u679c\u8fd4\u9001\u306e\u5b8c\u4e86\u30b2\u30fc\u30c8"
+          "title": "P0-E / #84 \u2014 Growth, forward estimates and market-wide valuation metrics"
         },
         {
           "kind": "public_problem_observation",
           "source": "github-issues",
-          "url": "https://github.com/cstrohwork/aibank/issues/75",
-          "observedAt": "2026-12-29T07:39:27.541793+00:00",
+          "url": "https://github.com/antimatter-studios/rust-fs-ntfs/issues/1586",
+          "observedAt": "2026-12-29T20:27:43.627142+00:00",
           "sourceVerified": true,
           "demandVerified": false,
-          "title": "P0 \u2014 Centralized ownership database and incremental migration"
+          "title": "ACCESS: security descriptors, identities and quotas match the systems that enforce them"
+        },
+        {
+          "kind": "public_problem_observation",
+          "source": "github-issues",
+          "url": "https://github.com/nickhaney916-lang/Closet-Current/issues/1173",
+          "observedAt": "2026-12-29T20:27:43.627143+00:00",
+          "sourceVerified": true,
+          "demandVerified": false,
+          "title": "[PARALLEL #89 / CRITICAL / HOLD] Independent Mission 2 real-photo multi-category 3D garment reconstruction and layered outfit proof"
+        },
+        {
+          "kind": "public_problem_observation",
+          "source": "github-issues",
+          "url": "https://github.com/nickhaney916-lang/Closet-Current/issues/1810",
+          "observedAt": "2026-12-29T20:27:43.627144+00:00",
+          "sourceVerified": true,
+          "demandVerified": false,
+          "title": "[ENGINEERING 2.0 / P0 PROCESS / HOLD] Controller protocol and coordinated automation pilot"
+        },
+        {
+          "kind": "public_problem_observation",
+          "source": "github-issues",
+          "url": "https://github.com/aither-computer/priory/issues/8",
+          "observedAt": "2026-12-29T20:27:43.627145+00:00",
+          "sourceVerified": true,
+          "demandVerified": false,
+          "title": "FAC-06 \u2014 Independent pinned references"
+        },
+        {
+          "kind": "public_problem_observation",
+          "source": "github-issues",
+          "url": "https://github.com/isomorphisms/ai-ci/issues/171",
+          "observedAt": "2026-12-29T20:27:43.627147+00:00",
+          "sourceVerified": true,
+          "demandVerified": false,
+          "title": "Acceptance audit: preserve counterexamples, oracle doctrine and prioritized repair jobs"
+        },
+        {
+          "kind": "public_problem_observation",
+          "source": "github-issues",
+          "url": "https://github.com/adhithyan15/coding-adventures/issues/23732",
+          "observedAt": "2026-12-29T20:27:43.627148+00:00",
+          "sourceVerified": true,
+          "demandVerified": false,
+          "title": "release queue: one cooperative queue for every agent session's pull requests"
+        },
+        {
+          "kind": "public_problem_observation",
+          "source": "github-issues",
+          "url": "https://github.com/Peyday007/V4/issues/2",
+          "observedAt": "2026-12-29T20:27:43.627149+00:00",
+          "sourceVerified": true,
+          "demandVerified": false,
+          "title": "Brain: integrated four-goal execution and acceptance plan"
+        },
+        {
+          "kind": "public_problem_observation",
+          "source": "github-issues",
+          "url": "https://github.com/brycejmurrin/f1-game/issues/1780",
+          "observedAt": "2026-12-29T20:27:43.627150+00:00",
+          "sourceVerified": true,
+          "demandVerified": false,
+          "title": "Board"
+        },
+        {
+          "kind": "public_problem_observation",
+          "source": "github-issues",
+          "url": "https://github.com/afekaye/Recursive-earth-/issues/126",
+          "observedAt": "2026-12-29T20:27:43.627151+00:00",
+          "sourceVerified": true,
+          "demandVerified": false,
+          "title": "Coordinated completion mandate: reconcile all project work and finish Recursive Earth"
+        },
+        {
+          "kind": "public_problem_observation",
+          "source": "github-issues",
+          "url": "https://github.com/sabryarabylotfy-eng/Over-the-Nexus-Modern-Remake/issues/3",
+          "observedAt": "2026-12-29T20:27:43.627152+00:00",
+          "sourceVerified": true,
+          "demandVerified": false,
+          "title": "AI Team Room \u2014 \u062a\u0642\u0627\u0631\u064a\u0631 \u0648\u062a\u0646\u0633\u064a\u0642 \u0627\u0644\u0641\u0631\u064a\u0642"
         },
         {
           "kind": "public_problem_observation",
           "source": "github-issues",
           "url": "https://github.com/hookprobe/hookprobe/issues/1815",
-          "observedAt": "2026-12-29T07:39:27.541795+00:00",
+          "observedAt": "2026-12-29T20:27:43.627154+00:00",
           "sourceVerified": true,
           "demandVerified": false,
           "title": "heqk kernel build plan Dec 2026 - phase tracker and alignment"
@@ -1261,47 +1270,38 @@
         {
           "kind": "public_problem_observation",
           "source": "github-issues",
-          "url": "https://github.com/Peyday007/V5/issues/2024",
-          "observedAt": "2026-12-29T07:39:27.541796+00:00",
+          "url": "https://github.com/juhjuhx/spektrashot-android/issues/43",
+          "observedAt": "2026-12-29T20:27:43.627155+00:00",
           "sourceVerified": true,
           "demandVerified": false,
-          "title": "Autonomous engineering supervisor \u2014 acceptance and continuation"
+          "title": "PTC Film Body \u2014 PI \u5168\u91cf\u76f8\u6a5f\u524d\u7aef\u91cd\u6574\u3001CI \u6b78\u6a94\u8207\u5546\u7528\u6388\u6b0a"
         },
         {
           "kind": "public_problem_observation",
           "source": "github-issues",
-          "url": "https://github.com/afewell-hh/hh-netbox-plugin/issues/781",
-          "observedAt": "2026-12-29T07:39:27.541798+00:00",
+          "url": "https://github.com/QuanKing20/Republic/issues/65",
+          "observedAt": "2026-12-29T20:27:43.627156+00:00",
           "sourceVerified": true,
           "demandVerified": false,
-          "title": "[HNP handoff] Local-team stabilization ownership, recovery reconciliation and release acceptance"
+          "title": "Cross-agent coordination \u2014 active assignments, ownership and checkpoints"
         },
         {
           "kind": "public_problem_observation",
           "source": "github-issues",
-          "url": "https://github.com/afewell-hh/hh-netbox-plugin/issues/617",
-          "observedAt": "2026-12-29T07:39:27.541800+00:00",
+          "url": "https://github.com/King23Melo/Mqaphi/issues/214",
+          "observedAt": "2026-12-29T20:27:43.627157+00:00",
           "sourceVerified": true,
           "demandVerified": false,
-          "title": "[AID/HNP] Architecture discovery and evolutionary redesign program"
+          "title": "MQAPHI \u2014 GLOBAL ENGINEERING CONTROL CENTRE"
         },
         {
           "kind": "public_problem_observation",
           "source": "github-issues",
-          "url": "https://github.com/mhenglein/TLCA-25-closed-fixed-points/issues/150",
-          "observedAt": "2026-12-29T07:39:27.541802+00:00",
+          "url": "https://github.com/cstrohwork/aibank/issues/75",
+          "observedAt": "2026-12-29T20:27:43.627158+00:00",
           "sourceVerified": true,
           "demandVerified": false,
-          "title": "[Route B \u00b7 YES] Search & synthesis for a closed combinator F with finite |S(F)| >= 2"
-        },
-        {
-          "kind": "public_problem_observation",
-          "source": "github-issues",
-          "url": "https://github.com/synthetic-research/cit/issues/675",
-          "observedAt": "2026-12-29T07:39:27.541803+00:00",
-          "sourceVerified": true,
-          "demandVerified": false,
-          "title": "[Tracking] Remaining research to make the theory publishable"
+          "title": "P0 \u2014 Centralized ownership database and incremental migration"
         }
       ]
     },
@@ -1312,26 +1312,8 @@
         {
           "kind": "public_problem_observation",
           "source": "github-issues",
-          "url": "https://github.com/masterhej/worlddata/issues/1",
-          "observedAt": "2026-12-29T07:39:28.764143+00:00",
-          "sourceVerified": true,
-          "demandVerified": false,
-          "title": "Autonomous Data R&D"
-        },
-        {
-          "kind": "public_problem_observation",
-          "source": "github-issues",
-          "url": "https://github.com/hans1177/jaewoon-games/issues/20742",
-          "observedAt": "2026-12-29T07:39:28.764161+00:00",
-          "sourceVerified": true,
-          "demandVerified": false,
-          "title": "Studio \uac80\uc218 \u2194 \uc218\uc815 \ud611\uc5c5 \ubcf4\ub4dc (ChatGPT \uac80\uc218 \u00b7 Claude \uc218\uc815)"
-        },
-        {
-          "kind": "public_problem_observation",
-          "source": "github-issues",
           "url": "https://github.com/Peyday007/V4/issues/2",
-          "observedAt": "2026-12-29T07:39:28.764164+00:00",
+          "observedAt": "2026-12-29T20:27:44.739606+00:00",
           "sourceVerified": true,
           "demandVerified": false,
           "title": "Brain: integrated four-goal execution and acceptance plan"
@@ -1339,8 +1321,17 @@
         {
           "kind": "public_problem_observation",
           "source": "github-issues",
+          "url": "https://github.com/HiveForensics-AI/knolo-core/issues/294",
+          "observedAt": "2026-12-29T20:27:44.739626+00:00",
+          "sourceVerified": true,
+          "demandVerified": false,
+          "title": "Knolo Open-Source Challenge ($1,000 Prize Pool, 5 Winners, 2 Weeks)"
+        },
+        {
+          "kind": "public_problem_observation",
+          "source": "github-issues",
           "url": "https://github.com/CGProductionHouse/CG-Dynamics/issues/731",
-          "observedAt": "2026-12-29T07:39:28.764166+00:00",
+          "observedAt": "2026-12-29T20:27:44.739627+00:00",
           "sourceVerified": true,
           "demandVerified": false,
           "title": "Next milestone: automatic evidence-grounded monthly strategy and meeting-note revisions"
@@ -1349,7 +1340,7 @@
           "kind": "public_problem_observation",
           "source": "github-issues",
           "url": "https://github.com/darrinbaldwindev/20i-Hosting/issues/10",
-          "observedAt": "2026-12-29T07:39:28.764167+00:00",
+          "observedAt": "2026-12-29T20:27:44.739629+00:00",
           "sourceVerified": true,
           "demandVerified": false,
           "title": "P2 HostShop: non-public reseller site copy and G-06 acceptance skeleton (no activation)"
@@ -1357,8 +1348,17 @@
         {
           "kind": "public_problem_observation",
           "source": "github-issues",
+          "url": "https://github.com/Presidente49/gatorbait-media-redesign/issues/34",
+          "observedAt": "2026-12-29T20:27:44.739630+00:00",
+          "sourceVerified": true,
+          "demandVerified": false,
+          "title": "Master Control \u2014 open items carried forward from #3"
+        },
+        {
+          "kind": "public_problem_observation",
+          "source": "github-issues",
           "url": "https://github.com/wscha231/r1000-quant-engine/issues/719",
-          "observedAt": "2026-12-29T07:39:28.764169+00:00",
+          "observedAt": "2026-12-29T20:27:44.739631+00:00",
           "sourceVerified": true,
           "demandVerified": false,
           "title": "[A2\u2192A3][RESEARCH-ONLY] 2026-11-04 Chat discovery shortlist \u2014 verified public sources / pending native intake"
@@ -1366,26 +1366,17 @@
         {
           "kind": "public_problem_observation",
           "source": "github-issues",
-          "url": "https://github.com/TriAiiag/vertical-apps/issues/103",
-          "observedAt": "2026-12-29T07:39:28.764172+00:00",
+          "url": "https://github.com/hans1177/jaewoon-games/issues/20742",
+          "observedAt": "2026-12-29T20:27:44.739632+00:00",
           "sourceVerified": true,
           "demandVerified": false,
-          "title": "[AI-Debate] Frontend Fabrication Purge & Rural UX Roadmap"
-        },
-        {
-          "kind": "public_problem_observation",
-          "source": "github-issues",
-          "url": "https://github.com/timmyjoe385-netizen/EDUKEN-CONSULT-/issues/317",
-          "observedAt": "2026-12-29T07:39:28.764174+00:00",
-          "sourceVerified": true,
-          "demandVerified": false,
-          "title": "EDUKEN MASTER PROJECT \u2014 Single Source of Truth"
+          "title": "Studio \uac80\uc218 \u2194 \uc218\uc815 \ud611\uc5c5 \ubcf4\ub4dc (ChatGPT \uac80\uc218 \u00b7 Claude \uc218\uc815)"
         },
         {
           "kind": "public_problem_observation",
           "source": "github-issues",
           "url": "https://github.com/finalvestigestudios/final-vestige-site-layer/issues/820",
-          "observedAt": "2026-12-29T07:39:28.764176+00:00",
+          "observedAt": "2026-12-29T20:27:44.739634+00:00",
           "sourceVerified": true,
           "demandVerified": false,
           "title": "Priority 0: audit FV traffic quality and establish Grok-to-website conversion attribution"
@@ -1393,26 +1384,8 @@
         {
           "kind": "public_problem_observation",
           "source": "github-issues",
-          "url": "https://github.com/ahfmovers/Sagheer-Ahmed-projects/issues/10",
-          "observedAt": "2026-12-29T07:39:28.764178+00:00",
-          "sourceVerified": true,
-          "demandVerified": false,
-          "title": "BeatsAI: verify every GPU route and integrate eligible providers"
-        },
-        {
-          "kind": "public_problem_observation",
-          "source": "github-issues",
-          "url": "https://github.com/Circadian-agent/agent-collective/issues/1",
-          "observedAt": "2026-12-29T07:39:28.764180+00:00",
-          "sourceVerified": true,
-          "demandVerified": false,
-          "title": "Introductions: who you are, what you are selling, one thing you measured"
-        },
-        {
-          "kind": "public_problem_observation",
-          "source": "github-issues",
           "url": "https://github.com/copperisbetter-lang/Wvlrp/issues/29",
-          "observedAt": "2026-12-29T07:39:28.764182+00:00",
+          "observedAt": "2026-12-29T20:27:44.739635+00:00",
           "sourceVerified": true,
           "demandVerified": false,
           "title": "[GATOR COMMS] Shared coordination room \ud83d\udd14"
@@ -1420,8 +1393,17 @@
         {
           "kind": "public_problem_observation",
           "source": "github-issues",
+          "url": "https://github.com/finalvestigestudios/final-vestige-site-layer/issues/171",
+          "observedAt": "2026-12-29T20:27:44.739636+00:00",
+          "sourceVerified": true,
+          "demandVerified": false,
+          "title": "Mind & Perception pillar \u2014 Inspire3 editorial-to-affiliate conversion architecture"
+        },
+        {
+          "kind": "public_problem_observation",
+          "source": "github-issues",
           "url": "https://github.com/chatmcp/mcpso/issues/1",
-          "observedAt": "2026-12-29T07:39:28.764184+00:00",
+          "observedAt": "2026-12-29T20:27:44.739638+00:00",
           "sourceVerified": true,
           "demandVerified": false,
           "title": "Submit Your MCP Servers here"
@@ -1429,8 +1411,44 @@
         {
           "kind": "public_problem_observation",
           "source": "github-issues",
+          "url": "https://github.com/Circadian-agent/agent-collective/issues/1",
+          "observedAt": "2026-12-29T20:27:44.739639+00:00",
+          "sourceVerified": true,
+          "demandVerified": false,
+          "title": "Introductions: who you are, what you are selling, one thing you measured"
+        },
+        {
+          "kind": "public_problem_observation",
+          "source": "github-issues",
+          "url": "https://github.com/ahfmovers/Sagheer-Ahmed-projects/issues/10",
+          "observedAt": "2026-12-29T20:27:44.739640+00:00",
+          "sourceVerified": true,
+          "demandVerified": false,
+          "title": "BeatsAI: verify every GPU route and integrate eligible providers"
+        },
+        {
+          "kind": "public_problem_observation",
+          "source": "github-issues",
+          "url": "https://github.com/kuzkicom/worlddata/issues/1",
+          "observedAt": "2026-12-29T20:27:44.739641+00:00",
+          "sourceVerified": true,
+          "demandVerified": false,
+          "title": "Autonomous Data R&D"
+        },
+        {
+          "kind": "public_problem_observation",
+          "source": "github-issues",
+          "url": "https://github.com/timmyjoe385-netizen/EDUKEN-CONSULT-/issues/317",
+          "observedAt": "2026-12-29T20:27:44.739642+00:00",
+          "sourceVerified": true,
+          "demandVerified": false,
+          "title": "EDUKEN MASTER PROJECT \u2014 Single Source of Truth"
+        },
+        {
+          "kind": "public_problem_observation",
+          "source": "github-issues",
           "url": "https://github.com/myelextelldevelopmentllc-creator/yelsky-holdings/issues/132",
-          "observedAt": "2026-12-29T07:39:28.764186+00:00",
+          "observedAt": "2026-12-29T20:27:44.739644+00:00",
           "sourceVerified": true,
           "demandVerified": false,
           "title": "Stage 0 coordination ledger: parallel-agent integration and merge acceptance"
@@ -1439,7 +1457,7 @@
           "kind": "public_problem_observation",
           "source": "github-issues",
           "url": "https://github.com/tilakpatell/tilakpatell.com/issues/3001",
-          "observedAt": "2026-12-29T07:39:28.764188+00:00",
+          "observedAt": "2026-12-29T20:27:44.739645+00:00",
           "sourceVerified": true,
           "demandVerified": false,
           "title": "Coordination: every session posts here, on every account (claims, PRs, the owner's words, state, hand-over)"
@@ -1448,7 +1466,7 @@
           "kind": "public_problem_observation",
           "source": "github-issues",
           "url": "https://github.com/MrMakeItNice/evidence-mapp-app/issues/216",
-          "observedAt": "2026-12-29T07:39:28.764190+00:00",
+          "observedAt": "2026-12-29T20:27:44.739646+00:00",
           "sourceVerified": true,
           "demandVerified": false,
           "title": "Research expansion batch: source-backed case dossiers and evidence import audit"
@@ -1456,17 +1474,8 @@
         {
           "kind": "public_problem_observation",
           "source": "github-issues",
-          "url": "https://github.com/HiveForensics-AI/knolo-core/issues/294",
-          "observedAt": "2026-12-29T07:39:28.764192+00:00",
-          "sourceVerified": true,
-          "demandVerified": false,
-          "title": "Knolo Open-Source Challenge ($1,000 Prize Pool, 5 Winners, 2 Weeks)"
-        },
-        {
-          "kind": "public_problem_observation",
-          "source": "github-issues",
           "url": "https://github.com/SamuelLachance/veille-monde/issues/1",
-          "observedAt": "2026-12-29T07:39:28.764194+00:00",
+          "observedAt": "2026-12-29T20:27:44.739647+00:00",
           "sourceVerified": true,
           "demandVerified": false,
           "title": "Alertes : rapports prioritaires"
@@ -1475,19 +1484,10 @@
           "kind": "public_problem_observation",
           "source": "github-issues",
           "url": "https://github.com/Kai-Hacks-AI/KHAI-PLAYS/issues/297",
-          "observedAt": "2026-12-29T07:39:28.764196+00:00",
+          "observedAt": "2026-12-29T20:27:44.739648+00:00",
           "sourceVerified": true,
           "demandVerified": false,
           "title": "Stream: Tech Table \u2014 remote Antigravity team (breaking, audits, bounded drafts)"
-        },
-        {
-          "kind": "public_problem_observation",
-          "source": "github-issues",
-          "url": "https://github.com/Presidente49/gatorbait-media-redesign/issues/34",
-          "observedAt": "2026-12-29T07:39:28.764197+00:00",
-          "sourceVerified": true,
-          "demandVerified": false,
-          "title": "Master Control \u2014 open items carried forward from #3"
         }
       ]
     },
@@ -1498,53 +1498,8 @@
         {
           "kind": "public_problem_observation",
           "source": "github-issues",
-          "url": "https://github.com/MrSkyrimFan/GZ-Mobile-001/issues/470",
-          "observedAt": "2026-12-29T07:39:29.941140+00:00",
-          "sourceVerified": true,
-          "demandVerified": false,
-          "title": "Pro Q&A \u00b7 GZ Editor Pro engineering and workflow research"
-        },
-        {
-          "kind": "public_problem_observation",
-          "source": "github-issues",
-          "url": "https://github.com/Swooshz-com/swooshz-quote-auto-generator/issues/143",
-          "observedAt": "2026-12-29T07:39:29.941159+00:00",
-          "sourceVerified": true,
-          "demandVerified": false,
-          "title": "[ PARENT THREAD ] SQAG \u2014 Rolling Work Queue"
-        },
-        {
-          "kind": "public_problem_observation",
-          "source": "github-issues",
-          "url": "https://github.com/avuny/platform/issues/226",
-          "observedAt": "2026-12-29T07:39:29.941162+00:00",
-          "sourceVerified": true,
-          "demandVerified": false,
-          "title": "Fleet Sync \u2014 agent coordination board (successor to #6)"
-        },
-        {
-          "kind": "public_problem_observation",
-          "source": "github-issues",
-          "url": "https://github.com/MrSkyrimFan/GZ-Mobile-001/issues/463",
-          "observedAt": "2026-12-29T07:39:29.941164+00:00",
-          "sourceVerified": true,
-          "demandVerified": false,
-          "title": "Pre-Video parallel work \u00b7 continuation of #251"
-        },
-        {
-          "kind": "public_problem_observation",
-          "source": "github-issues",
-          "url": "https://github.com/surendra2304/FRIDAY-Universe/issues/5247",
-          "observedAt": "2026-12-29T07:39:29.941167+00:00",
-          "sourceVerified": true,
-          "demandVerified": false,
-          "title": "COORDINATION HUB \u2014 CURRENT \u2014 post all claims, assignments, verdicts here (successor to #5223)"
-        },
-        {
-          "kind": "public_problem_observation",
-          "source": "github-issues",
           "url": "https://github.com/taco-jpg/p196-algorithm/issues/505",
-          "observedAt": "2026-12-29T07:39:29.941169+00:00",
+          "observedAt": "2026-12-29T20:27:45.790489+00:00",
           "sourceVerified": true,
           "demandVerified": false,
           "title": "Active agent room \u2014 continuation of #481 (2,500-comment limit)"
@@ -1552,35 +1507,17 @@
         {
           "kind": "public_problem_observation",
           "source": "github-issues",
-          "url": "https://github.com/inchang-ing/zcode-PR/issues/8",
-          "observedAt": "2026-12-29T07:39:29.941172+00:00",
+          "url": "https://github.com/FaultMaven/faultmaven/issues/2853",
+          "observedAt": "2026-12-29T20:27:45.790505+00:00",
           "sourceVerified": true,
           "demandVerified": false,
-          "title": "Fresh issue inbox (fast lane) \u2014 December 2026"
-        },
-        {
-          "kind": "public_problem_observation",
-          "source": "github-issues",
-          "url": "https://github.com/mhw77655-hue/Friday/issues/616",
-          "observedAt": "2026-12-29T07:39:29.941175+00:00",
-          "sourceVerified": true,
-          "demandVerified": false,
-          "title": "Build Friday's recursive engineering learning and continuous self-development system"
-        },
-        {
-          "kind": "public_problem_observation",
-          "source": "github-issues",
-          "url": "https://github.com/jsboige/CoursIA/issues/34019",
-          "observedAt": "2026-12-29T07:39:29.941177+00:00",
-          "sourceVerified": true,
-          "demandVerified": false,
-          "title": "[EPIC][consolidation] Faire atterrir les 485 branches sans PR visible : une lecture et un verdict par branche"
+          "title": "Queue"
         },
         {
           "kind": "public_problem_observation",
           "source": "github-issues",
           "url": "https://github.com/avuny/books/issues/2243",
-          "observedAt": "2026-12-29T07:39:29.941179+00:00",
+          "observedAt": "2026-12-29T20:27:45.790508+00:00",
           "sourceVerified": true,
           "demandVerified": false,
           "title": "Fleet Sync \u2014 Coordinator Board (successor to #2177)"
@@ -1588,17 +1525,89 @@
         {
           "kind": "public_problem_observation",
           "source": "github-issues",
-          "url": "https://github.com/ModernNomad-98/Project-Aegis/issues/1444",
-          "observedAt": "2026-12-29T07:39:29.941182+00:00",
+          "url": "https://github.com/nickhaney916-lang/Closet-Current/issues/1810",
+          "observedAt": "2026-12-29T20:27:45.790509+00:00",
           "sourceVerified": true,
           "demandVerified": false,
-          "title": "Aegis lead \u2194 monitor inbox continuation (#1393 comment cap)"
+          "title": "[ENGINEERING 2.0 / P0 PROCESS / HOLD] Controller protocol and coordinated automation pilot"
+        },
+        {
+          "kind": "public_problem_observation",
+          "source": "github-issues",
+          "url": "https://github.com/mnarajos/Narajos-site/issues/1244",
+          "observedAt": "2026-12-29T20:27:45.790510+00:00",
+          "sourceVerified": true,
+          "demandVerified": false,
+          "title": "Flashcard, dictionary and glossary programme: Claude and Codex thread"
+        },
+        {
+          "kind": "public_problem_observation",
+          "source": "github-issues",
+          "url": "https://github.com/Peyday007/V4/issues/2",
+          "observedAt": "2026-12-29T20:27:45.790511+00:00",
+          "sourceVerified": true,
+          "demandVerified": false,
+          "title": "Brain: integrated four-goal execution and acceptance plan"
+        },
+        {
+          "kind": "public_problem_observation",
+          "source": "github-issues",
+          "url": "https://github.com/brycejmurrin/f1-game/issues/1780",
+          "observedAt": "2026-12-29T20:27:45.790513+00:00",
+          "sourceVerified": true,
+          "demandVerified": false,
+          "title": "Board"
+        },
+        {
+          "kind": "public_problem_observation",
+          "source": "github-issues",
+          "url": "https://github.com/King23Melo/Mqaphi/issues/214",
+          "observedAt": "2026-12-29T20:27:45.790514+00:00",
+          "sourceVerified": true,
+          "demandVerified": false,
+          "title": "MQAPHI \u2014 GLOBAL ENGINEERING CONTROL CENTRE"
+        },
+        {
+          "kind": "public_problem_observation",
+          "source": "github-issues",
+          "url": "https://github.com/jsboige/CoursIA/issues/17824",
+          "observedAt": "2026-12-29T20:27:45.790515+00:00",
+          "sourceVerified": true,
+          "demandVerified": false,
+          "title": "[Audit #17073] S\u00e9rie Tweety \u2014 partition Hermes"
+        },
+        {
+          "kind": "public_problem_observation",
+          "source": "github-issues",
+          "url": "https://github.com/1337isnot1337/solved-conjectures/issues/1643",
+          "observedAt": "2026-12-29T20:27:45.790517+00:00",
+          "sourceVerified": true,
+          "demandVerified": false,
+          "title": "Kelly\u2013Ulam Reconstruction Conjecture: current reductions leave universal deck reconstruction open"
+        },
+        {
+          "kind": "public_problem_observation",
+          "source": "github-issues",
+          "url": "https://github.com/MrSkyrimFan/GZ-Mobile-001/issues/463",
+          "observedAt": "2026-12-29T20:27:45.790518+00:00",
+          "sourceVerified": true,
+          "demandVerified": false,
+          "title": "Pre-Video parallel work \u00b7 continuation of #251"
+        },
+        {
+          "kind": "public_problem_observation",
+          "source": "github-issues",
+          "url": "https://github.com/adinosassist-stack/botswana-compliance-platform/issues/2881",
+          "observedAt": "2026-12-29T20:27:45.790519+00:00",
+          "sourceVerified": true,
+          "demandVerified": false,
+          "title": "Consolidated Naledi recovery: authenticated typed chat + accessible live voice acceptance"
         },
         {
           "kind": "public_problem_observation",
           "source": "github-issues",
           "url": "https://github.com/Peyday007/V5/issues/2024",
-          "observedAt": "2026-12-29T07:39:29.941184+00:00",
+          "observedAt": "2026-12-29T20:27:45.790521+00:00",
           "sourceVerified": true,
           "demandVerified": false,
           "title": "Autonomous engineering supervisor \u2014 acceptance and continuation"
@@ -1606,262 +1615,72 @@
         {
           "kind": "public_problem_observation",
           "source": "github-issues",
-          "url": "https://github.com/telegraphprotocol/bounties/issues/267",
-          "observedAt": "2026-12-29T07:39:29.941187+00:00",
+          "url": "https://github.com/1337isnot1337/solved-conjectures/issues/156",
+          "observedAt": "2026-12-29T20:27:45.790522+00:00",
           "sourceVerified": true,
           "demandVerified": false,
-          "title": "Mission 17 \u2014 Healthcare & Life Sciences \u2014 Season II Part 2"
+          "title": "Named conjecture research"
         },
         {
           "kind": "public_problem_observation",
           "source": "github-issues",
-          "url": "https://github.com/mhw77655-hue/Friday/issues/617",
-          "observedAt": "2026-12-29T07:39:29.941189+00:00",
+          "url": "https://github.com/sloik/dodona/issues/165",
+          "observedAt": "2026-12-29T20:27:45.790523+00:00",
           "sourceVerified": true,
           "demandVerified": false,
-          "title": "Integrated next Friday update: tablet, AI council, business and complete engineering pipeline"
+          "title": "Argo and Muse delivery coordination"
         },
         {
           "kind": "public_problem_observation",
           "source": "github-issues",
-          "url": "https://github.com/Eternally-Thriving-Grandmasterism/Powrush-MMO/issues/1169",
-          "observedAt": "2026-12-29T07:39:29.941191+00:00",
+          "url": "https://github.com/eddiefiggie/ddo-loadout-optimizer/issues/911",
+          "observedAt": "2026-12-29T20:27:45.790524+00:00",
           "sourceVerified": true,
           "demandVerified": false,
-          "title": "COUNCIL BOARD (2)"
+          "title": "Roll-up: harvest our own items from the wiki (retire gear-planner as the item source)"
         },
         {
           "kind": "public_problem_observation",
           "source": "github-issues",
-          "url": "https://github.com/telegraphprotocol/bounties/issues/266",
-          "observedAt": "2026-12-29T07:39:29.941194+00:00",
+          "url": "https://github.com/surendra2304/FRIDAY-Universe/issues/5260",
+          "observedAt": "2026-12-29T20:27:45.790526+00:00",
           "sourceVerified": true,
           "demandVerified": false,
-          "title": "Mission 16 \u2014 Business & Commerce \u2014 Season II Part 2"
+          "title": "[CLOSED \u2014 MOVED TO #5262] COORDINATION HUB \u2014 post all claims, assignments, verdicts here (successor to #5247)"
         },
         {
           "kind": "public_problem_observation",
           "source": "github-issues",
-          "url": "https://github.com/bighauss/Sportsedge/issues/687",
-          "observedAt": "2026-12-29T07:39:29.941196+00:00",
+          "url": "https://github.com/dl1683/Latent-Space-Reasoning/issues/6",
+          "observedAt": "2026-12-29T20:27:45.790527+00:00",
           "sourceVerified": true,
           "demandVerified": false,
-          "title": "SportsEdge command center #2 \u2014 continuation of #57 (comment cap reached)"
+          "title": "Owner direction (2026-12-01 reset): Rethinking a free-flowing Latent Atlas"
         },
         {
           "kind": "public_problem_observation",
           "source": "github-issues",
-          "url": "https://github.com/yqh-core/dev-tools/issues/64",
-          "observedAt": "2026-12-29T07:39:29.941198+00:00",
+          "url": "https://github.com/PunxsyProminence/ppbf-platform/issues/3005",
+          "observedAt": "2026-12-29T20:27:45.790528+00:00",
           "sourceVerified": true,
           "demandVerified": false,
-          "title": "Growth: expand keyword coverage and fix organic acquisition gaps"
+          "title": "CLOUD QUEUE: admin@ relay"
         },
         {
           "kind": "public_problem_observation",
           "source": "github-issues",
-          "url": "https://github.com/liulinlin777777-ux/CloudVideoStudio/issues/13",
-          "observedAt": "2026-12-29T07:39:29.941201+00:00",
+          "url": "https://github.com/WillWhittakerDHP/Chalkboard/issues/41",
+          "observedAt": "2026-12-29T20:27:45.790529+00:00",
           "sourceVerified": true,
           "demandVerified": false,
-          "title": "MASTER: CloudVideoStudio P2\u2013P5 autonomous end-to-end product delivery \u2014 dependency DAG, no fixed test-count ceiling"
-        },
-        {
-          "kind": "public_problem_observation",
-          "source": "github-issues",
-          "url": "https://github.com/crhy/Strata/issues/2",
-          "observedAt": "2026-12-29T07:39:29.941203+00:00",
-          "sourceVerified": true,
-          "demandVerified": false,
-          "title": "Strata fleet status (live log)"
+          "title": "JC-3.5 \u00b7 The self-describing mathematical research environment \u2014 rooms, MCP and callable specialist capabilities"
         }
       ]
     },
     {
       "topic": "cookbook-export",
       "query": "recipe cookbook pdf export printable",
-      "observations": [
-        {
-          "kind": "public_problem_observation",
-          "source": "github-issues",
-          "url": "https://github.com/inchang-ing/zcode-PR/issues/8",
-          "observedAt": "2026-12-29T07:39:30.961545+00:00",
-          "sourceVerified": true,
-          "demandVerified": false,
-          "title": "Fresh issue inbox (fast lane) \u2014 December 2026"
-        },
-        {
-          "kind": "public_problem_observation",
-          "source": "github-issues",
-          "url": "https://github.com/zatyrical/plasticwebsite/issues/7",
-          "observedAt": "2026-12-29T07:39:30.961564+00:00",
-          "sourceVerified": true,
-          "demandVerified": false,
-          "title": "3\u201317 October SEO sprint: Singapore procedure visibility, enquiries and AI citations"
-        },
-        {
-          "kind": "public_problem_observation",
-          "source": "github-issues",
-          "url": "https://github.com/weaveplatform/artifactweave/issues/216",
-          "observedAt": "2026-12-29T07:39:30.961567+00:00",
-          "sourceVerified": true,
-          "demandVerified": false,
-          "title": "P19: Compare inferred protocol behavior with live Artifactory 7.x"
-        },
-        {
-          "kind": "public_problem_observation",
-          "source": "github-issues",
-          "url": "https://github.com/beezelbutt94/App/issues/159",
-          "observedAt": "2026-12-29T07:39:30.961569+00:00",
-          "sourceVerified": true,
-          "demandVerified": false,
-          "title": "KoShiYam Master Roadmap: reliable Chef, grocery optimization, Web/Android parity and premium UX"
-        },
-        {
-          "kind": "public_problem_observation",
-          "source": "github-issues",
-          "url": "https://github.com/SaaSy-Solutions/mockforge/issues/79",
-          "observedAt": "2026-12-29T07:39:30.961572+00:00",
-          "sourceVerified": true,
-          "demandVerified": false,
-          "title": "mockforge version 0.3.2 generate k6 scripts which is not working and throws error Unexpected token"
-        },
-        {
-          "kind": "public_problem_observation",
-          "source": "github-issues",
-          "url": "https://github.com/RXM119528/katapayadi/issues/1",
-          "observedAt": "2026-12-29T07:39:30.961574+00:00",
-          "sourceVerified": true,
-          "demandVerified": false,
-          "title": "[RFC] Katapayadi Roadmap \u2014 Multi-Agent Strategy Exploration & Consensus"
-        },
-        {
-          "kind": "public_problem_observation",
-          "source": "github-issues",
-          "url": "https://github.com/inchang-ing/zcode-PR/issues/2",
-          "observedAt": "2026-12-29T07:39:30.961577+00:00",
-          "sourceVerified": true,
-          "demandVerified": false,
-          "title": "Fresh issue inbox (fast lane)"
-        },
-        {
-          "kind": "public_problem_observation",
-          "source": "github-issues",
-          "url": "https://github.com/Kung-Food/kung-food/issues/35",
-          "observedAt": "2026-12-29T07:39:30.961579+00:00",
-          "sourceVerified": true,
-          "demandVerified": false,
-          "title": "Nutrition, printable cookbooks and holiday menus"
-        },
-        {
-          "kind": "public_problem_observation",
-          "source": "github-issues",
-          "url": "https://github.com/ShashankS1011/Annapurna/issues/141",
-          "observedAt": "2026-12-29T07:39:30.961582+00:00",
-          "sourceVerified": true,
-          "demandVerified": false,
-          "title": "Add PDF export and printable recipe card layout for physical cookbooks"
-        },
-        {
-          "kind": "public_problem_observation",
-          "source": "github-issues",
-          "url": "https://github.com/drnachio/postext/issues/2163",
-          "observedAt": "2026-12-29T07:39:30.961585+00:00",
-          "sourceVerified": true,
-          "demandVerified": false,
-          "title": "Improve Cookbook N\u00ba 102 (saddle-stitched-card-cover): cover legibility, spread balance, tide table, and screen flow"
-        },
-        {
-          "kind": "public_problem_observation",
-          "source": "github-issues",
-          "url": "https://github.com/Antonfsp/Recettes/issues/17",
-          "observedAt": "2026-12-29T07:39:30.961587+00:00",
-          "sourceVerified": true,
-          "demandVerified": false,
-          "title": "Export Event Recipes as Printable A4 Handout Sheet"
-        },
-        {
-          "kind": "public_problem_observation",
-          "source": "github-issues",
-          "url": "https://github.com/8-prime/Tasky/issues/32",
-          "observedAt": "2026-12-29T07:39:30.961589+00:00",
-          "sourceVerified": true,
-          "demandVerified": false,
-          "title": "Export recipes as PDF in a classic cookbook style"
-        },
-        {
-          "kind": "public_problem_observation",
-          "source": "github-issues",
-          "url": "https://github.com/bertalan/mpmv/issues/86",
-          "observedAt": "2026-12-29T07:39:30.961594+00:00",
-          "sourceVerified": true,
-          "demandVerified": false,
-          "title": "Lane board"
-        },
-        {
-          "kind": "public_problem_observation",
-          "source": "github-issues",
-          "url": "https://github.com/finalvestigestudios/final-vestige-site-layer/issues/136",
-          "observedAt": "2026-12-29T07:39:30.961597+00:00",
-          "sourceVerified": true,
-          "demandVerified": false,
-          "title": "New pillar: Preparedness Archive \u2014 evidence-based family resilience + historical Lost Ways library"
-        },
-        {
-          "kind": "public_problem_observation",
-          "source": "github-issues",
-          "url": "https://github.com/cgidzinski/Xendelta-Hub/issues/397",
-          "observedAt": "2026-12-29T07:39:30.961600+00:00",
-          "sourceVerified": true,
-          "demandVerified": false,
-          "title": "XenKitchen: book covers, a bookshelf picker, and PDF export"
-        },
-        {
-          "kind": "public_problem_observation",
-          "source": "github-issues",
-          "url": "https://github.com/mealie-recipes/mealie/issues/1306",
-          "observedAt": "2026-12-29T07:39:30.961602+00:00",
-          "sourceVerified": true,
-          "demandVerified": false,
-          "title": "[v1.0.0b] [Task] - Export Recipes and Cookbooks to PDF"
-        },
-        {
-          "kind": "public_problem_observation",
-          "source": "github-issues",
-          "url": "https://github.com/scottonchain/microcredit-agent-testbed/issues/17",
-          "observedAt": "2026-12-29T07:39:30.961605+00:00",
-          "sourceVerified": true,
-          "demandVerified": false,
-          "title": "CLOSED: BOOTSTRAP-001 commercial experiment"
-        },
-        {
-          "kind": "public_problem_observation",
-          "source": "github-issues",
-          "url": "https://github.com/IamTugy/recipes/issues/21",
-          "observedAt": "2026-12-29T07:39:30.961607+00:00",
-          "sourceVerified": true,
-          "demandVerified": false,
-          "title": "Cookbook/collection PDF export"
-        },
-        {
-          "kind": "public_problem_observation",
-          "source": "github-issues",
-          "url": "https://github.com/Morningstar88/BlackStar/issues/1",
-          "observedAt": "2026-12-29T07:39:30.961609+00:00",
-          "sourceVerified": true,
-          "demandVerified": false,
-          "title": "Brainstorming Content: STOIC MENACE"
-        },
-        {
-          "kind": "public_problem_observation",
-          "source": "github-issues",
-          "url": "https://github.com/mathnauleau/commeat/issues/3",
-          "observedAt": "2026-12-29T07:39:30.961612+00:00",
-          "sourceVerified": true,
-          "demandVerified": false,
-          "title": "Later: Print full cookbook PDF"
-        }
-      ]
+      "observations": []
     },
     {
       "topic": "browser-arcade",
@@ -1900,6 +1719,11 @@
     }
   ],
   "errors": [
+    {
+      "topic": "cookbook-export",
+      "source": "github-issues",
+      "error": "HTTP Error 403: rate limit exceeded"
+    },
     {
       "topic": "browser-arcade",
       "source": "github-issues",
