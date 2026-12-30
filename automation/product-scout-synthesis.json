@@ -1,6 +1,6 @@
 {
   "schema": "mint.product.scout.synthesis.v1",
-  "generatedAt": "2026-12-30T07:14:34.775188+00:00",
+  "generatedAt": "2026-12-30T19:53:55.784790+00:00",
   "clusters": [
     {
       "topic": "express-typescript",
@@ -16,38 +16,33 @@
       "distinctSources": 20,
       "relatedPairs": [
         {
-          "a": "https://github.com/PlayGrifball/GrifballWebApp/issues/81",
-          "b": "https://github.com/mitodl/mitxpro/issues/2711",
+          "a": "https://github.com/sneat-co/top7/issues/2",
+          "b": "https://github.com/sneat-co/sportius/issues/27",
           "similarity": 1.0
         },
         {
-          "a": "https://github.com/PlayGrifball/GrifballWebApp/issues/81",
-          "b": "https://github.com/sneat-co/sneat-club/issues/4",
+          "a": "https://github.com/sneat-co/top7/issues/2",
+          "b": "https://github.com/sneat-co/togethered/issues/3",
           "similarity": 1.0
         },
         {
-          "a": "https://github.com/PlayGrifball/GrifballWebApp/issues/81",
-          "b": "https://github.com/sneat-co/prioritarius/issues/1",
+          "a": "https://github.com/sneat-co/top7/issues/2",
+          "b": "https://github.com/sneat-co/intouchios/issues/1",
           "similarity": 1.0
         },
         {
-          "a": "https://github.com/bengmend/FreeCodeCamp/issues/24",
-          "b": "https://github.com/Datarails/mcp-outlet/issues/18",
-          "similarity": 0.273
-        },
-        {
-          "a": "https://github.com/mitodl/mitxpro/issues/2711",
-          "b": "https://github.com/sneat-co/sneat-club/issues/4",
+          "a": "https://github.com/sneat-co/sportius/issues/27",
+          "b": "https://github.com/sneat-co/togethered/issues/3",
           "similarity": 1.0
         },
         {
-          "a": "https://github.com/mitodl/mitxpro/issues/2711",
-          "b": "https://github.com/sneat-co/prioritarius/issues/1",
+          "a": "https://github.com/sneat-co/sportius/issues/27",
+          "b": "https://github.com/sneat-co/intouchios/issues/1",
           "similarity": 1.0
         },
         {
-          "a": "https://github.com/sneat-co/sneat-club/issues/4",
-          "b": "https://github.com/sneat-co/prioritarius/issues/1",
+          "a": "https://github.com/sneat-co/togethered/issues/3",
+          "b": "https://github.com/sneat-co/intouchios/issues/1",
           "similarity": 1.0
         }
       ],
@@ -58,14 +53,8 @@
       "topic": "venture-economics",
       "observationCount": 20,
       "distinctSources": 20,
-      "relatedPairs": [
-        {
-          "a": "https://github.com/abovebeyond4north-netizen/prime-agent/issues/82",
-          "b": "https://github.com/ShoreList/ShoreList/issues/645",
-          "similarity": 0.25
-        }
-      ],
-      "promotionEligible": true,
+      "relatedPairs": [],
+      "promotionEligible": false,
       "semantics": "SYNTHESIS_ONLY_RESEARCH_MUST_CHALLENGE"
     },
     {
@@ -80,8 +69,14 @@
       "topic": "software-release-contract",
       "observationCount": 20,
       "distinctSources": 20,
-      "relatedPairs": [],
-      "promotionEligible": false,
+      "relatedPairs": [
+        {
+          "a": "https://github.com/brycejmurrin/f1-game/issues/1780",
+          "b": "https://github.com/banodoco/otto/issues/174",
+          "similarity": 0.2
+        }
+      ],
+      "promotionEligible": true,
       "semantics": "SYNTHESIS_ONLY_RESEARCH_MUST_CHALLENGE"
     },
     {
@@ -96,14 +91,8 @@
       "topic": "evidence-packets",
       "observationCount": 20,
       "distinctSources": 20,
-      "relatedPairs": [
-        {
-          "a": "https://github.com/weijunswj/ai-agent-toolkit/issues/421",
-          "b": "https://github.com/Swooshz-com/swooshz-quote-auto-generator/issues/143",
-          "similarity": 0.2
-        }
-      ],
-      "promotionEligible": true,
+      "relatedPairs": [],
+      "promotionEligible": false,
       "semantics": "SYNTHESIS_ONLY_RESEARCH_MUST_CHALLENGE"
     },
     {
@@ -118,8 +107,24 @@
       "topic": "research-workflow",
       "observationCount": 20,
       "distinctSources": 20,
-      "relatedPairs": [],
-      "promotionEligible": false,
+      "relatedPairs": [
+        {
+          "a": "https://github.com/avuny/platform/issues/343",
+          "b": "https://github.com/avuny/books/issues/2243",
+          "similarity": 0.4
+        },
+        {
+          "a": "https://github.com/avuny/platform/issues/343",
+          "b": "https://github.com/laviniamoraru28-creator/money-quest/issues/79",
+          "similarity": 0.182
+        },
+        {
+          "a": "https://github.com/Acervator-LLC/ACERVATOR/issues/412",
+          "b": "https://github.com/Acervator-LLC/ACERVATOR/issues/665",
+          "similarity": 0.4
+        }
+      ],
+      "promotionEligible": true,
       "semantics": "SYNTHESIS_ONLY_RESEARCH_MUST_CHALLENGE"
     },
     {
