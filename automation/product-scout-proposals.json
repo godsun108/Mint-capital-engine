@@ -1,6 +1,6 @@
 {
   "schema": "mint.product.scout.proposals.v1",
-  "generatedAt": "2026-12-29T20:27:46.630752+00:00",
+  "generatedAt": "2026-12-30T07:14:34.830965+00:00",
   "semantics": "RESEARCH_PROPOSALS_NOT_PRODUCT_CANDIDATES",
   "proposals": [
     {
@@ -13,16 +13,16 @@
         {
           "kind": "public_problem_observation",
           "source": "github-issues",
-          "url": "https://github.com/commercetools/merchant-center-application-kit/issues/2351",
-          "observedAt": "2026-12-29T20:27:38.194433+00:00",
+          "url": "https://github.com/PlayGrifball/GrifballWebApp/issues/81",
+          "observedAt": "2026-12-30T07:14:27.175900+00:00",
           "verified": true,
           "claim": "Dependency Dashboard"
         },
         {
           "kind": "public_problem_observation",
           "source": "github-issues",
-          "url": "https://github.com/hmcts/nfdiv-frontend/issues/3049",
-          "observedAt": "2026-12-29T20:27:38.194436+00:00",
+          "url": "https://github.com/mitodl/mitxpro/issues/2711",
+          "observedAt": "2026-12-30T07:14:27.175914+00:00",
           "verified": true,
           "claim": "Dependency Dashboard"
         },
@@ -30,41 +30,33 @@
           "kind": "public_problem_observation",
           "source": "github-issues",
           "url": "https://github.com/sneat-co/sneat-club/issues/4",
-          "observedAt": "2026-12-29T20:27:38.194439+00:00",
+          "observedAt": "2026-12-30T07:14:27.175926+00:00",
           "verified": true,
           "claim": "Dependency Dashboard"
         },
         {
           "kind": "public_problem_observation",
           "source": "github-issues",
-          "url": "https://github.com/sneat-co/intouchios/issues/1",
-          "observedAt": "2026-12-29T20:27:38.194447+00:00",
+          "url": "https://github.com/sneat-co/prioritarius/issues/1",
+          "observedAt": "2026-12-30T07:14:27.175936+00:00",
           "verified": true,
           "claim": "Dependency Dashboard"
         },
         {
           "kind": "public_problem_observation",
           "source": "github-issues",
-          "url": "https://github.com/sneat-co/calendarius/issues/9",
-          "observedAt": "2026-12-29T20:27:38.194450+00:00",
+          "url": "https://github.com/bengmend/FreeCodeCamp/issues/24",
+          "observedAt": "2026-12-30T07:14:27.175905+00:00",
           "verified": true,
-          "claim": "Dependency Dashboard"
+          "claim": "@freecodecamp/api-0.0.1.tgz: 152 vulnerabilities (highest severity is: 9.3) [main]"
         },
         {
           "kind": "public_problem_observation",
           "source": "github-issues",
-          "url": "https://github.com/redwoodjs/graphql/issues/3795",
-          "observedAt": "2026-12-29T20:27:38.194451+00:00",
+          "url": "https://github.com/Datarails/mcp-outlet/issues/18",
+          "observedAt": "2026-12-30T07:14:27.175916+00:00",
           "verified": true,
-          "claim": "Dependency Dashboard"
-        },
-        {
-          "kind": "public_problem_observation",
-          "source": "github-issues",
-          "url": "https://github.com/sneat-co/togethered/issues/3",
-          "observedAt": "2026-12-29T20:27:38.194455+00:00",
-          "verified": true,
-          "claim": "Dependency Dashboard"
+          "claim": "sdk-1.12.0.tgz: 23 vulnerabilities (highest severity is: 9.1) reachable"
         }
       ],
       "guardrails": [
@@ -74,8 +66,8 @@
       ]
     },
     {
-      "id": "proposal:software-release-contract:001",
-      "topic": "software-release-contract",
+      "id": "proposal:venture-economics:001",
+      "topic": "venture-economics",
       "status": "PROPOSED_FOR_RESEARCH",
       "regulated": false,
       "upfrontCostUsd": 0,
@@ -83,34 +75,18 @@
         {
           "kind": "public_problem_observation",
           "source": "github-issues",
-          "url": "https://github.com/brycejmurrin/f1-game/issues/1780",
-          "observedAt": "2026-12-29T20:27:41.917389+00:00",
+          "url": "https://github.com/abovebeyond4north-netizen/prime-agent/issues/82",
+          "observedAt": "2026-12-30T07:14:28.096783+00:00",
           "verified": true,
-          "claim": "Board"
+          "claim": "Project execution coordination backlog"
         },
         {
           "kind": "public_problem_observation",
           "source": "github-issues",
-          "url": "https://github.com/banodoco/astrid-dev/issues/4869",
-          "observedAt": "2026-12-29T20:27:41.917398+00:00",
+          "url": "https://github.com/ShoreList/ShoreList/issues/645",
+          "observedAt": "2026-12-30T07:14:28.096794+00:00",
           "verified": true,
-          "claim": "board: lane steerable-motion"
-        },
-        {
-          "kind": "public_problem_observation",
-          "source": "github-issues",
-          "url": "https://github.com/banodoco/astrid-dev/issues/5140",
-          "observedAt": "2026-12-29T20:27:41.917400+00:00",
-          "verified": true,
-          "claim": "board: release 19 lead"
-        },
-        {
-          "kind": "public_problem_observation",
-          "source": "github-issues",
-          "url": "https://github.com/mantoshkumar1/mantoshkumar1.github.io/issues/98",
-          "observedAt": "2026-12-29T20:27:41.917393+00:00",
-          "verified": true,
-          "claim": "Website central control board \u2014 status, routing, and release handoff"
+          "claim": "Project Vanguard: coordinated tourism-to-business revenue execution"
         }
       ],
       "guardrails": [
@@ -120,8 +96,8 @@
       ]
     },
     {
-      "id": "proposal:research-workflow:001",
-      "topic": "research-workflow",
+      "id": "proposal:evidence-packets:001",
+      "topic": "evidence-packets",
       "status": "PROPOSED_FOR_RESEARCH",
       "regulated": false,
       "upfrontCostUsd": 0,
@@ -129,18 +105,104 @@
         {
           "kind": "public_problem_observation",
           "source": "github-issues",
-          "url": "https://github.com/FaultMaven/faultmaven/issues/2853",
-          "observedAt": "2026-12-29T20:27:45.790505+00:00",
+          "url": "https://github.com/weijunswj/ai-agent-toolkit/issues/421",
+          "observedAt": "2026-12-30T07:14:31.651591+00:00",
           "verified": true,
-          "claim": "Queue"
+          "claim": "[ PARENT THREAD ] Toolkit \u2014 Delivery and Operational Assurance"
         },
         {
           "kind": "public_problem_observation",
           "source": "github-issues",
-          "url": "https://github.com/PunxsyProminence/ppbf-platform/issues/3005",
-          "observedAt": "2026-12-29T20:27:45.790528+00:00",
+          "url": "https://github.com/Swooshz-com/swooshz-quote-auto-generator/issues/143",
+          "observedAt": "2026-12-30T07:14:31.651598+00:00",
           "verified": true,
-          "claim": "CLOUD QUEUE: admin@ relay"
+          "claim": "[ PARENT THREAD ] SQAG \u2014 Rolling Work Queue"
+        }
+      ],
+      "guardrails": [
+        "proposal_is_not_verified_demand",
+        "research_must_define_customer_and_problem",
+        "no_build_before_product_gate"
+      ]
+    },
+    {
+      "id": "proposal:cookbook-export:001",
+      "topic": "cookbook-export",
+      "status": "PROPOSED_FOR_RESEARCH",
+      "regulated": false,
+      "upfrontCostUsd": 0,
+      "evidence": [
+        {
+          "kind": "public_problem_observation",
+          "source": "github-issues",
+          "url": "https://github.com/inchang-ing/zcode-PR/issues/8",
+          "observedAt": "2026-12-30T07:14:34.308477+00:00",
+          "verified": true,
+          "claim": "Fresh issue inbox (fast lane) \u2014 December 2026"
+        },
+        {
+          "kind": "public_problem_observation",
+          "source": "github-issues",
+          "url": "https://github.com/inchang-ing/zcode-PR/issues/2",
+          "observedAt": "2026-12-30T07:14:34.308507+00:00",
+          "verified": true,
+          "claim": "Fresh issue inbox (fast lane)"
+        },
+        {
+          "kind": "public_problem_observation",
+          "source": "github-issues",
+          "url": "https://github.com/ShashankS1011/Annapurna/issues/141",
+          "observedAt": "2026-12-30T07:14:34.308511+00:00",
+          "verified": true,
+          "claim": "Add PDF export and printable recipe card layout for physical cookbooks"
+        },
+        {
+          "kind": "public_problem_observation",
+          "source": "github-issues",
+          "url": "https://github.com/mealie-recipes/mealie/issues/1306",
+          "observedAt": "2026-12-30T07:14:34.308529+00:00",
+          "verified": true,
+          "claim": "[v1.0.0b] [Task] - Export Recipes and Cookbooks to PDF"
+        },
+        {
+          "kind": "public_problem_observation",
+          "source": "github-issues",
+          "url": "https://github.com/IamTugy/recipes/issues/21",
+          "observedAt": "2026-12-30T07:14:34.308533+00:00",
+          "verified": true,
+          "claim": "Cookbook/collection PDF export"
+        },
+        {
+          "kind": "public_problem_observation",
+          "source": "github-issues",
+          "url": "https://github.com/Antonfsp/Recettes/issues/17",
+          "observedAt": "2026-12-30T07:14:34.308515+00:00",
+          "verified": true,
+          "claim": "Export Event Recipes as Printable A4 Handout Sheet"
+        },
+        {
+          "kind": "public_problem_observation",
+          "source": "github-issues",
+          "url": "https://github.com/8-prime/Tasky/issues/32",
+          "observedAt": "2026-12-30T07:14:34.308521+00:00",
+          "verified": true,
+          "claim": "Export recipes as PDF in a classic cookbook style"
+        },
+        {
+          "kind": "public_problem_observation",
+          "source": "github-issues",
+          "url": "https://github.com/cgidzinski/Xendelta-Hub/issues/397",
+          "observedAt": "2026-12-30T07:14:34.308527+00:00",
+          "verified": true,
+          "claim": "XenKitchen: book covers, a bookshelf picker, and PDF export"
+        },
+        {
+          "kind": "public_problem_observation",
+          "source": "github-issues",
+          "url": "https://github.com/mathnauleau/commeat/issues/3",
+          "observedAt": "2026-12-30T07:14:34.308537+00:00",
+          "verified": true,
+          "claim": "Later: Print full cookbook PDF"
         }
       ],
       "guardrails": [
