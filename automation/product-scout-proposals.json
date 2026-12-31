@@ -1,6 +1,6 @@
 {
   "schema": "mint.product.scout.proposals.v1",
-  "generatedAt": "2026-12-30T19:53:55.822253+00:00",
+  "generatedAt": "2026-12-31T07:19:11.165056+00:00",
   "semantics": "RESEARCH_PROPOSALS_NOT_PRODUCT_CANDIDATES",
   "proposals": [
     {
@@ -13,24 +13,8 @@
         {
           "kind": "public_problem_observation",
           "source": "github-issues",
-          "url": "https://github.com/sneat-co/top7/issues/2",
-          "observedAt": "2026-12-30T19:53:46.482962+00:00",
-          "verified": true,
-          "claim": "Dependency Dashboard"
-        },
-        {
-          "kind": "public_problem_observation",
-          "source": "github-issues",
-          "url": "https://github.com/sneat-co/sportius/issues/27",
-          "observedAt": "2026-12-30T19:53:46.482976+00:00",
-          "verified": true,
-          "claim": "Dependency Dashboard"
-        },
-        {
-          "kind": "public_problem_observation",
-          "source": "github-issues",
-          "url": "https://github.com/sneat-co/togethered/issues/3",
-          "observedAt": "2026-12-30T19:53:46.482978+00:00",
+          "url": "https://github.com/sneat-co/sneat-ext-template/issues/17",
+          "observedAt": "2026-12-31T07:19:03.460856+00:00",
           "verified": true,
           "claim": "Dependency Dashboard"
         },
@@ -38,7 +22,31 @@
           "kind": "public_problem_observation",
           "source": "github-issues",
           "url": "https://github.com/sneat-co/intouchios/issues/1",
-          "observedAt": "2026-12-30T19:53:46.482985+00:00",
+          "observedAt": "2026-12-31T07:19:03.460860+00:00",
+          "verified": true,
+          "claim": "Dependency Dashboard"
+        },
+        {
+          "kind": "public_problem_observation",
+          "source": "github-issues",
+          "url": "https://github.com/sneat-co/calendarius/issues/9",
+          "observedAt": "2026-12-31T07:19:03.460869+00:00",
+          "verified": true,
+          "claim": "Dependency Dashboard"
+        },
+        {
+          "kind": "public_problem_observation",
+          "source": "github-issues",
+          "url": "https://github.com/sneat-co/communitycentrum/issues/1",
+          "observedAt": "2026-12-31T07:19:03.460887+00:00",
+          "verified": true,
+          "claim": "Dependency Dashboard"
+        },
+        {
+          "kind": "public_problem_observation",
+          "source": "github-issues",
+          "url": "https://github.com/sneat-co/videostreaming/issues/1",
+          "observedAt": "2026-12-31T07:19:03.460894+00:00",
           "verified": true,
           "claim": "Dependency Dashboard"
         }
@@ -59,158 +67,26 @@
         {
           "kind": "public_problem_observation",
           "source": "github-issues",
-          "url": "https://github.com/brycejmurrin/f1-game/issues/1780",
-          "observedAt": "2026-12-30T19:53:49.476278+00:00",
+          "url": "https://github.com/Spidy092/shubhavele/issues/111",
+          "observedAt": "2026-12-31T07:19:06.359215+00:00",
           "verified": true,
-          "claim": "Board"
+          "claim": "Coordination ledger: parallel agent reservations and integration gates"
         },
         {
           "kind": "public_problem_observation",
           "source": "github-issues",
-          "url": "https://github.com/banodoco/otto/issues/174",
-          "observedAt": "2026-12-30T19:53:49.476289+00:00",
+          "url": "https://github.com/tay1862/pos-platform/issues/13",
+          "observedAt": "2026-12-31T07:19:06.359232+00:00",
           "verified": true,
-          "claim": "Otto dispatch mechanism \u2014 Lead board"
-        }
-      ],
-      "guardrails": [
-        "proposal_is_not_verified_demand",
-        "research_must_define_customer_and_problem",
-        "no_build_before_product_gate"
-      ]
-    },
-    {
-      "id": "proposal:research-workflow:001",
-      "topic": "research-workflow",
-      "status": "PROPOSED_FOR_RESEARCH",
-      "regulated": false,
-      "upfrontCostUsd": 0,
-      "evidence": [
-        {
-          "kind": "public_problem_observation",
-          "source": "github-issues",
-          "url": "https://github.com/avuny/platform/issues/343",
-          "observedAt": "2026-12-30T19:53:53.743800+00:00",
-          "verified": true,
-          "claim": "Fleet Sync \u2014 agent coordination board (successor to capped #226)"
+          "claim": "Agent Coordination & Cross-Test Board (Antigravity <-> Codex)"
         },
         {
           "kind": "public_problem_observation",
           "source": "github-issues",
-          "url": "https://github.com/avuny/books/issues/2243",
-          "observedAt": "2026-12-30T19:53:53.743807+00:00",
+          "url": "https://github.com/d6g8k5htny-coder/main/issues/738",
+          "observedAt": "2026-12-31T07:19:06.359229+00:00",
           "verified": true,
-          "claim": "Fleet Sync \u2014 Coordinator Board (successor to #2177)"
-        },
-        {
-          "kind": "public_problem_observation",
-          "source": "github-issues",
-          "url": "https://github.com/laviniamoraru28-creator/money-quest/issues/79",
-          "observedAt": "2026-12-30T19:53:53.743812+00:00",
-          "verified": true,
-          "claim": "Money Quest Agent Coordination Digest"
-        },
-        {
-          "kind": "public_problem_observation",
-          "source": "github-issues",
-          "url": "https://github.com/Acervator-LLC/ACERVATOR/issues/412",
-          "observedAt": "2026-12-30T19:53:53.743809+00:00",
-          "verified": true,
-          "claim": "Product Manual \u2014 living issue"
-        },
-        {
-          "kind": "public_problem_observation",
-          "source": "github-issues",
-          "url": "https://github.com/Acervator-LLC/ACERVATOR/issues/665",
-          "observedAt": "2026-12-30T19:53:53.743816+00:00",
-          "verified": true,
-          "claim": "Settings \u2014 living issue"
-        }
-      ],
-      "guardrails": [
-        "proposal_is_not_verified_demand",
-        "research_must_define_customer_and_problem",
-        "no_build_before_product_gate"
-      ]
-    },
-    {
-      "id": "proposal:cookbook-export:001",
-      "topic": "cookbook-export",
-      "status": "PROPOSED_FOR_RESEARCH",
-      "regulated": false,
-      "upfrontCostUsd": 0,
-      "evidence": [
-        {
-          "kind": "public_problem_observation",
-          "source": "github-issues",
-          "url": "https://github.com/inchang-ing/zcode-PR/issues/8",
-          "observedAt": "2026-12-30T19:53:55.408026+00:00",
-          "verified": true,
-          "claim": "Fresh issue inbox (fast lane) \u2014 December 2026"
-        },
-        {
-          "kind": "public_problem_observation",
-          "source": "github-issues",
-          "url": "https://github.com/inchang-ing/zcode-PR/issues/2",
-          "observedAt": "2026-12-30T19:53:55.408054+00:00",
-          "verified": true,
-          "claim": "Fresh issue inbox (fast lane)"
-        },
-        {
-          "kind": "public_problem_observation",
-          "source": "github-issues",
-          "url": "https://github.com/ShashankS1011/Annapurna/issues/141",
-          "observedAt": "2026-12-30T19:53:55.408056+00:00",
-          "verified": true,
-          "claim": "Add PDF export and printable recipe card layout for physical cookbooks"
-        },
-        {
-          "kind": "public_problem_observation",
-          "source": "github-issues",
-          "url": "https://github.com/mealie-recipes/mealie/issues/1306",
-          "observedAt": "2026-12-30T19:53:55.408080+00:00",
-          "verified": true,
-          "claim": "[v1.0.0b] [Task] - Export Recipes and Cookbooks to PDF"
-        },
-        {
-          "kind": "public_problem_observation",
-          "source": "github-issues",
-          "url": "https://github.com/IamTugy/recipes/issues/21",
-          "observedAt": "2026-12-30T19:53:55.408082+00:00",
-          "verified": true,
-          "claim": "Cookbook/collection PDF export"
-        },
-        {
-          "kind": "public_problem_observation",
-          "source": "github-issues",
-          "url": "https://github.com/Antonfsp/Recettes/issues/17",
-          "observedAt": "2026-12-30T19:53:55.408071+00:00",
-          "verified": true,
-          "claim": "Export Event Recipes as Printable A4 Handout Sheet"
-        },
-        {
-          "kind": "public_problem_observation",
-          "source": "github-issues",
-          "url": "https://github.com/8-prime/Tasky/issues/32",
-          "observedAt": "2026-12-30T19:53:55.408075+00:00",
-          "verified": true,
-          "claim": "Export recipes as PDF in a classic cookbook style"
-        },
-        {
-          "kind": "public_problem_observation",
-          "source": "github-issues",
-          "url": "https://github.com/cgidzinski/Xendelta-Hub/issues/397",
-          "observedAt": "2026-12-30T19:53:55.408078+00:00",
-          "verified": true,
-          "claim": "XenKitchen: book covers, a bookshelf picker, and PDF export"
-        },
-        {
-          "kind": "public_problem_observation",
-          "source": "github-issues",
-          "url": "https://github.com/mathnauleau/commeat/issues/3",
-          "observedAt": "2026-12-30T19:53:55.408085+00:00",
-          "verified": true,
-          "claim": "Later: Print full cookbook PDF"
+          "claim": "Agent Message Board (continued from #619)"
         }
       ],
       "guardrails": [
