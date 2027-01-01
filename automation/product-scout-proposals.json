@@ -1,6 +1,6 @@
 {
   "schema": "mint.product.scout.proposals.v1",
-  "generatedAt": "2026-12-31T20:12:35.870900+00:00",
+  "generatedAt": "2027-01-01T07:37:49.243472+00:00",
   "semantics": "RESEARCH_PROPOSALS_NOT_PRODUCT_CANDIDATES",
   "proposals": [
     {
@@ -13,8 +13,16 @@
         {
           "kind": "public_problem_observation",
           "source": "github-issues",
-          "url": "https://github.com/sneat-co/sneat-ext-template/issues/17",
-          "observedAt": "2026-12-31T20:12:27.757848+00:00",
+          "url": "https://github.com/sneat-co/videostreaming/issues/1",
+          "observedAt": "2027-01-01T07:37:41.683361+00:00",
+          "verified": true,
+          "claim": "Dependency Dashboard"
+        },
+        {
+          "kind": "public_problem_observation",
+          "source": "github-issues",
+          "url": "https://github.com/sneat-co/prioritarius/issues/1",
+          "observedAt": "2027-01-01T07:37:41.683377+00:00",
           "verified": true,
           "claim": "Dependency Dashboard"
         },
@@ -22,15 +30,15 @@
           "kind": "public_problem_observation",
           "source": "github-issues",
           "url": "https://github.com/sneat-co/circleus/issues/1",
-          "observedAt": "2026-12-31T20:12:27.757852+00:00",
+          "observedAt": "2027-01-01T07:37:41.683384+00:00",
           "verified": true,
           "claim": "Dependency Dashboard"
         },
         {
           "kind": "public_problem_observation",
           "source": "github-issues",
-          "url": "https://github.com/sneat-co/sneat-club/issues/4",
-          "observedAt": "2026-12-31T20:12:27.757854+00:00",
+          "url": "https://github.com/mitodl/mitxpro/issues/2711",
+          "observedAt": "2027-01-01T07:37:41.683389+00:00",
           "verified": true,
           "claim": "Dependency Dashboard"
         },
@@ -38,23 +46,23 @@
           "kind": "public_problem_observation",
           "source": "github-issues",
           "url": "https://github.com/sneat-co/communitycentrum/issues/1",
-          "observedAt": "2026-12-31T20:12:27.757862+00:00",
+          "observedAt": "2027-01-01T07:37:41.683391+00:00",
           "verified": true,
           "claim": "Dependency Dashboard"
         },
         {
           "kind": "public_problem_observation",
           "source": "github-issues",
-          "url": "https://github.com/hmcts/cnp-plum-frontend/issues/167",
-          "observedAt": "2026-12-31T20:12:27.757865+00:00",
+          "url": "https://github.com/sneat-co/sneat-ext-template/issues/17",
+          "observedAt": "2027-01-01T07:37:41.683402+00:00",
           "verified": true,
           "claim": "Dependency Dashboard"
         },
         {
           "kind": "public_problem_observation",
           "source": "github-issues",
-          "url": "https://github.com/Pixel-Eucaristico/DOMUS/issues/25",
-          "observedAt": "2026-12-31T20:12:27.757868+00:00",
+          "url": "https://github.com/sneat-co/sneat-club/issues/4",
+          "observedAt": "2027-01-01T07:37:41.683405+00:00",
           "verified": true,
           "claim": "Dependency Dashboard"
         }
@@ -76,7 +84,7 @@
           "kind": "public_problem_observation",
           "source": "github-issues",
           "url": "https://github.com/BryanHarrisScripts/PlotPickle-Studio/issues/42",
-          "observedAt": "2026-12-31T20:12:29.278920+00:00",
+          "observedAt": "2027-01-01T07:37:43.288911+00:00",
           "verified": true,
           "claim": "[PLOTPICKLE RADAR] 2026-12"
         },
@@ -84,7 +92,7 @@
           "kind": "public_problem_observation",
           "source": "github-issues",
           "url": "https://github.com/FreezyXV/Ivan-AI-Os/issues/73",
-          "observedAt": "2026-12-31T20:12:29.278929+00:00",
+          "observedAt": "2027-01-01T07:37:43.288917+00:00",
           "verified": true,
           "claim": "Radar Jarvis"
         }
@@ -105,18 +113,48 @@
         {
           "kind": "public_problem_observation",
           "source": "github-issues",
-          "url": "https://github.com/brycejmurrin/f1-game/issues/1780",
-          "observedAt": "2026-12-31T20:12:30.129628+00:00",
+          "url": "https://github.com/banodoco/astrid-dev/issues/5140",
+          "observedAt": "2027-01-01T07:37:44.088097+00:00",
           "verified": true,
-          "claim": "Board"
+          "claim": "board: release 19 lead"
         },
         {
           "kind": "public_problem_observation",
           "source": "github-issues",
-          "url": "https://github.com/banodoco/otto/issues/863",
-          "observedAt": "2026-12-31T20:12:30.129633+00:00",
+          "url": "https://github.com/banodoco/astrid-dev/issues/4076",
+          "observedAt": "2027-01-01T07:37:44.088106+00:00",
           "verified": true,
-          "claim": "board: lane pack-integration"
+          "claim": "board: lane timeline-integration"
+        }
+      ],
+      "guardrails": [
+        "proposal_is_not_verified_demand",
+        "research_must_define_customer_and_problem",
+        "no_build_before_product_gate"
+      ]
+    },
+    {
+      "id": "proposal:evidence-packets:001",
+      "topic": "evidence-packets",
+      "status": "PROPOSED_FOR_RESEARCH",
+      "regulated": false,
+      "upfrontCostUsd": 0,
+      "evidence": [
+        {
+          "kind": "public_problem_observation",
+          "source": "github-issues",
+          "url": "https://github.com/aiur-team/aiur/issues/10447",
+          "observedAt": "2027-01-01T07:37:45.892621+00:00",
+          "verified": true,
+          "claim": "Aiur V1 \u00b7 Agent coordination and handoffs"
+        },
+        {
+          "kind": "public_problem_observation",
+          "source": "github-issues",
+          "url": "https://github.com/avuny/platform/issues/343",
+          "observedAt": "2027-01-01T07:37:45.892680+00:00",
+          "verified": true,
+          "claim": "Fleet Sync \u2014 agent coordination board (successor to capped #226)"
         }
       ],
       "guardrails": [
@@ -135,18 +173,18 @@
         {
           "kind": "public_problem_observation",
           "source": "github-issues",
-          "url": "https://github.com/TheLaughingGod1986/orbit-with-ben/issues/2283",
-          "observedAt": "2026-12-31T20:12:34.530350+00:00",
+          "url": "https://github.com/inchang-ing/zcode-PR/issues/8",
+          "observedAt": "2027-01-01T07:37:47.718005+00:00",
           "verified": true,
-          "claim": "Studio thread: December 2026 to January 2027"
+          "claim": "Fresh issue inbox (fast lane) \u2014 December 2026"
         },
         {
           "kind": "public_problem_observation",
           "source": "github-issues",
-          "url": "https://github.com/inchang-ing/zcode-PR/issues/8",
-          "observedAt": "2026-12-31T20:12:34.530355+00:00",
+          "url": "https://github.com/TheLaughingGod1986/orbit-with-ben/issues/2283",
+          "observedAt": "2027-01-01T07:37:47.718017+00:00",
           "verified": true,
-          "claim": "Fresh issue inbox (fast lane) \u2014 December 2026"
+          "claim": "Studio thread: December 2026 to January 2027"
         }
       ],
       "guardrails": [
@@ -166,7 +204,7 @@
           "kind": "public_problem_observation",
           "source": "github-issues",
           "url": "https://github.com/inchang-ing/zcode-PR/issues/8",
-          "observedAt": "2026-12-31T20:12:35.455127+00:00",
+          "observedAt": "2027-01-01T07:37:48.563727+00:00",
           "verified": true,
           "claim": "Fresh issue inbox (fast lane) \u2014 December 2026"
         },
@@ -174,7 +212,7 @@
           "kind": "public_problem_observation",
           "source": "github-issues",
           "url": "https://github.com/inchang-ing/zcode-PR/issues/2",
-          "observedAt": "2026-12-31T20:12:35.455160+00:00",
+          "observedAt": "2027-01-01T07:37:48.563764+00:00",
           "verified": true,
           "claim": "Fresh issue inbox (fast lane)"
         },
@@ -182,7 +220,7 @@
           "kind": "public_problem_observation",
           "source": "github-issues",
           "url": "https://github.com/ShashankS1011/Annapurna/issues/141",
-          "observedAt": "2026-12-31T20:12:35.455162+00:00",
+          "observedAt": "2027-01-01T07:37:48.563771+00:00",
           "verified": true,
           "claim": "Add PDF export and printable recipe card layout for physical cookbooks"
         },
@@ -190,7 +228,7 @@
           "kind": "public_problem_observation",
           "source": "github-issues",
           "url": "https://github.com/mealie-recipes/mealie/issues/1306",
-          "observedAt": "2026-12-31T20:12:35.455172+00:00",
+          "observedAt": "2027-01-01T07:37:48.563786+00:00",
           "verified": true,
           "claim": "[v1.0.0b] [Task] - Export Recipes and Cookbooks to PDF"
         },
@@ -198,7 +236,7 @@
           "kind": "public_problem_observation",
           "source": "github-issues",
           "url": "https://github.com/IamTugy/recipes/issues/21",
-          "observedAt": "2026-12-31T20:12:35.455175+00:00",
+          "observedAt": "2027-01-01T07:37:48.563791+00:00",
           "verified": true,
           "claim": "Cookbook/collection PDF export"
         },
@@ -206,7 +244,7 @@
           "kind": "public_problem_observation",
           "source": "github-issues",
           "url": "https://github.com/Antonfsp/Recettes/issues/17",
-          "observedAt": "2026-12-31T20:12:35.455165+00:00",
+          "observedAt": "2027-01-01T07:37:48.563776+00:00",
           "verified": true,
           "claim": "Export Event Recipes as Printable A4 Handout Sheet"
         },
@@ -214,7 +252,7 @@
           "kind": "public_problem_observation",
           "source": "github-issues",
           "url": "https://github.com/8-prime/Tasky/issues/32",
-          "observedAt": "2026-12-31T20:12:35.455167+00:00",
+          "observedAt": "2027-01-01T07:37:48.563778+00:00",
           "verified": true,
           "claim": "Export recipes as PDF in a classic cookbook style"
         },
@@ -222,7 +260,7 @@
           "kind": "public_problem_observation",
           "source": "github-issues",
           "url": "https://github.com/cgidzinski/Xendelta-Hub/issues/397",
-          "observedAt": "2026-12-31T20:12:35.455171+00:00",
+          "observedAt": "2027-01-01T07:37:48.563783+00:00",
           "verified": true,
           "claim": "XenKitchen: book covers, a bookshelf picker, and PDF export"
         }
