@@ -1,6 +1,6 @@
 {
   "schema": "mint.product.scout.proposals.v1",
-  "generatedAt": "2027-01-02T07:06:08.441341+00:00",
+  "generatedAt": "2027-01-02T18:42:42.868671+00:00",
   "semantics": "RESEARCH_PROPOSALS_NOT_PRODUCT_CANDIDATES",
   "proposals": [
     {
@@ -13,42 +13,94 @@
         {
           "kind": "public_problem_observation",
           "source": "github-issues",
-          "url": "https://github.com/sneat-co/intouchios/issues/1",
-          "observedAt": "2027-01-02T07:05:59.694375+00:00",
-          "verified": true,
-          "claim": "Dependency Dashboard"
-        },
-        {
-          "kind": "public_problem_observation",
-          "source": "github-issues",
-          "url": "https://github.com/sneat-co/sportius/issues/27",
-          "observedAt": "2027-01-02T07:05:59.694378+00:00",
-          "verified": true,
-          "claim": "Dependency Dashboard"
-        },
-        {
-          "kind": "public_problem_observation",
-          "source": "github-issues",
           "url": "https://github.com/commercetools/merchant-center-application-kit/issues/2351",
-          "observedAt": "2027-01-02T07:05:59.694382+00:00",
+          "observedAt": "2027-01-02T18:42:31.980669+00:00",
           "verified": true,
           "claim": "Dependency Dashboard"
         },
         {
           "kind": "public_problem_observation",
           "source": "github-issues",
-          "url": "https://github.com/sneat-co/sneat-ext-template/issues/17",
-          "observedAt": "2027-01-02T07:05:59.694392+00:00",
+          "url": "https://github.com/sneat-co/eventius/issues/41",
+          "observedAt": "2027-01-02T18:42:31.980688+00:00",
           "verified": true,
           "claim": "Dependency Dashboard"
         },
         {
           "kind": "public_problem_observation",
           "source": "github-issues",
-          "url": "https://github.com/sneat-co/sneat-club/issues/4",
-          "observedAt": "2027-01-02T07:05:59.694393+00:00",
+          "url": "https://github.com/sneat-co/calendarius/issues/9",
+          "observedAt": "2027-01-02T18:42:31.980693+00:00",
           "verified": true,
           "claim": "Dependency Dashboard"
+        },
+        {
+          "kind": "public_problem_observation",
+          "source": "github-issues",
+          "url": "https://github.com/sneat-co/circleus/issues/1",
+          "observedAt": "2027-01-02T18:42:31.980697+00:00",
+          "verified": true,
+          "claim": "Dependency Dashboard"
+        }
+      ],
+      "guardrails": [
+        "proposal_is_not_verified_demand",
+        "research_must_define_customer_and_problem",
+        "no_build_before_product_gate"
+      ]
+    },
+    {
+      "id": "proposal:venture-economics:001",
+      "topic": "venture-economics",
+      "status": "PROPOSED_FOR_RESEARCH",
+      "regulated": false,
+      "upfrontCostUsd": 0,
+      "evidence": [
+        {
+          "kind": "public_problem_observation",
+          "source": "github-issues",
+          "url": "https://github.com/zigzag523/TG_BOT/issues/43",
+          "observedAt": "2027-01-02T18:42:33.136280+00:00",
+          "verified": true,
+          "claim": "[COORDINATION] TG_BOT \u2014 \u043e\u0431\u0449\u0430\u044f \u043e\u0447\u0435\u0440\u0435\u0434\u044c \u0440\u0430\u0437\u0440\u0430\u0431\u043e\u0442\u043a\u0438 \u0438 handoff"
+        },
+        {
+          "kind": "public_problem_observation",
+          "source": "github-issues",
+          "url": "https://github.com/markalejohnson9-cloud/KaleScout/issues/3",
+          "observedAt": "2027-01-02T18:42:33.136302+00:00",
+          "verified": true,
+          "claim": "KaleScout coordination, continued from #1"
+        }
+      ],
+      "guardrails": [
+        "proposal_is_not_verified_demand",
+        "research_must_define_customer_and_problem",
+        "no_build_before_product_gate"
+      ]
+    },
+    {
+      "id": "proposal:software-release-contract:001",
+      "topic": "software-release-contract",
+      "status": "PROPOSED_FOR_RESEARCH",
+      "regulated": false,
+      "upfrontCostUsd": 0,
+      "evidence": [
+        {
+          "kind": "public_problem_observation",
+          "source": "github-issues",
+          "url": "https://github.com/Eternally-Thriving-Grandmasterism/Powrush-MMO/issues/1169",
+          "observedAt": "2027-01-02T18:42:35.154634+00:00",
+          "verified": true,
+          "claim": "COUNCIL BOARD (2)"
+        },
+        {
+          "kind": "public_problem_observation",
+          "source": "github-issues",
+          "url": "https://github.com/brycejmurrin/f1-game/issues/1780",
+          "observedAt": "2027-01-02T18:42:35.154663+00:00",
+          "verified": true,
+          "claim": "Board"
         }
       ],
       "guardrails": [
@@ -67,18 +119,18 @@
         {
           "kind": "public_problem_observation",
           "source": "github-issues",
-          "url": "https://github.com/Spidy092/shubhavele/issues/111",
-          "observedAt": "2027-01-02T07:06:05.004349+00:00",
+          "url": "https://github.com/TeamRovor/rovor-video-engine/issues/1646",
+          "observedAt": "2027-01-02T18:42:37.780286+00:00",
           "verified": true,
-          "claim": "Coordination ledger: parallel agent reservations and integration gates"
+          "claim": "ROVOR development coordination \u2014 agent handoffs"
         },
         {
           "kind": "public_problem_observation",
           "source": "github-issues",
-          "url": "https://github.com/TeamRovor/rovor-video-engine/issues/1646",
-          "observedAt": "2027-01-02T07:06:05.004368+00:00",
+          "url": "https://github.com/avuny/platform/issues/431",
+          "observedAt": "2027-01-02T18:42:37.780312+00:00",
           "verified": true,
-          "claim": "ROVOR development coordination \u2014 agent handoffs"
+          "claim": "Fleet Sync \u2014 agent coordination board (successor to capped #343)"
         }
       ],
       "guardrails": [
@@ -98,7 +150,7 @@
           "kind": "public_problem_observation",
           "source": "github-issues",
           "url": "https://github.com/PunxsyProminence/ppbf-platform/issues/3005",
-          "observedAt": "2027-01-02T07:06:06.907048+00:00",
+          "observedAt": "2027-01-02T18:42:40.331285+00:00",
           "verified": true,
           "claim": "CLOUD QUEUE: admin@ relay"
         },
@@ -106,25 +158,25 @@
           "kind": "public_problem_observation",
           "source": "github-issues",
           "url": "https://github.com/PunxsyProminence/ppbf-platform/issues/3013",
-          "observedAt": "2027-01-02T07:06:06.907049+00:00",
+          "observedAt": "2027-01-02T18:42:40.331287+00:00",
           "verified": true,
           "claim": "CLOUD QUEUE: second-account relay (SHADOW audit session)"
         },
         {
           "kind": "public_problem_observation",
           "source": "github-issues",
-          "url": "https://github.com/TheLaughingGod1986/orbit-with-ben/issues/2283",
-          "observedAt": "2027-01-02T07:06:06.907055+00:00",
+          "url": "https://github.com/Eternally-Thriving-Grandmasterism/Powrush-MMO/issues/1169",
+          "observedAt": "2027-01-02T18:42:40.331286+00:00",
           "verified": true,
-          "claim": "Studio thread: December 2026 to January 2027"
+          "claim": "COUNCIL BOARD (2)"
         },
         {
           "kind": "public_problem_observation",
           "source": "github-issues",
-          "url": "https://github.com/inchang-ing/zcode-PR/issues/8",
-          "observedAt": "2027-01-02T07:06:06.907067+00:00",
+          "url": "https://github.com/brycejmurrin/f1-game/issues/1780",
+          "observedAt": "2027-01-02T18:42:40.331294+00:00",
           "verified": true,
-          "claim": "Fresh issue inbox (fast lane) \u2014 December 2026"
+          "claim": "Board"
         }
       ],
       "guardrails": [
@@ -144,7 +196,7 @@
           "kind": "public_problem_observation",
           "source": "github-issues",
           "url": "https://github.com/inchang-ing/zcode-PR/issues/8",
-          "observedAt": "2027-01-02T07:06:07.815016+00:00",
+          "observedAt": "2027-01-02T18:42:41.613340+00:00",
           "verified": true,
           "claim": "Fresh issue inbox (fast lane) \u2014 December 2026"
         },
@@ -152,7 +204,7 @@
           "kind": "public_problem_observation",
           "source": "github-issues",
           "url": "https://github.com/inchang-ing/zcode-PR/issues/2",
-          "observedAt": "2027-01-02T07:06:07.815031+00:00",
+          "observedAt": "2027-01-02T18:42:41.613372+00:00",
           "verified": true,
           "claim": "Fresh issue inbox (fast lane)"
         },
@@ -160,7 +212,7 @@
           "kind": "public_problem_observation",
           "source": "github-issues",
           "url": "https://github.com/ShashankS1011/Annapurna/issues/141",
-          "observedAt": "2027-01-02T07:06:07.815035+00:00",
+          "observedAt": "2027-01-02T18:42:41.613377+00:00",
           "verified": true,
           "claim": "Add PDF export and printable recipe card layout for physical cookbooks"
         },
@@ -168,7 +220,7 @@
           "kind": "public_problem_observation",
           "source": "github-issues",
           "url": "https://github.com/mealie-recipes/mealie/issues/1306",
-          "observedAt": "2027-01-02T07:06:07.815042+00:00",
+          "observedAt": "2027-01-02T18:42:41.613386+00:00",
           "verified": true,
           "claim": "[v1.0.0b] [Task] - Export Recipes and Cookbooks to PDF"
         },
@@ -176,7 +228,7 @@
           "kind": "public_problem_observation",
           "source": "github-issues",
           "url": "https://github.com/IamTugy/recipes/issues/21",
-          "observedAt": "2027-01-02T07:06:07.815044+00:00",
+          "observedAt": "2027-01-02T18:42:41.613389+00:00",
           "verified": true,
           "claim": "Cookbook/collection PDF export"
         },
@@ -184,7 +236,7 @@
           "kind": "public_problem_observation",
           "source": "github-issues",
           "url": "https://github.com/Antonfsp/Recettes/issues/17",
-          "observedAt": "2027-01-02T07:06:07.815038+00:00",
+          "observedAt": "2027-01-02T18:42:41.613381+00:00",
           "verified": true,
           "claim": "Export Event Recipes as Printable A4 Handout Sheet"
         },
@@ -192,7 +244,7 @@
           "kind": "public_problem_observation",
           "source": "github-issues",
           "url": "https://github.com/8-prime/Tasky/issues/32",
-          "observedAt": "2027-01-02T07:06:07.815039+00:00",
+          "observedAt": "2027-01-02T18:42:41.613382+00:00",
           "verified": true,
           "claim": "Export recipes as PDF in a classic cookbook style"
         },
@@ -200,7 +252,7 @@
           "kind": "public_problem_observation",
           "source": "github-issues",
           "url": "https://github.com/cgidzinski/Xendelta-Hub/issues/397",
-          "observedAt": "2027-01-02T07:06:07.815041+00:00",
+          "observedAt": "2027-01-02T18:42:41.613385+00:00",
           "verified": true,
           "claim": "XenKitchen: book covers, a bookshelf picker, and PDF export"
         }
