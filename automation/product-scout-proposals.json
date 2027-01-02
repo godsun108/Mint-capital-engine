@@ -1,6 +1,6 @@
 {
   "schema": "mint.product.scout.proposals.v1",
-  "generatedAt": "2027-01-01T20:28:40.781319+00:00",
+  "generatedAt": "2027-01-02T07:06:08.441341+00:00",
   "semantics": "RESEARCH_PROPOSALS_NOT_PRODUCT_CANDIDATES",
   "proposals": [
     {
@@ -13,182 +13,42 @@
         {
           "kind": "public_problem_observation",
           "source": "github-issues",
-          "url": "https://github.com/hmcts/wa-task-batch-service/issues/87",
-          "observedAt": "2027-01-01T20:28:31.616344+00:00",
+          "url": "https://github.com/sneat-co/intouchios/issues/1",
+          "observedAt": "2027-01-02T07:05:59.694375+00:00",
           "verified": true,
           "claim": "Dependency Dashboard"
         },
         {
           "kind": "public_problem_observation",
           "source": "github-issues",
-          "url": "https://github.com/hmcts/pcs-frontend/issues/10",
-          "observedAt": "2027-01-01T20:28:31.616346+00:00",
+          "url": "https://github.com/sneat-co/sportius/issues/27",
+          "observedAt": "2027-01-02T07:05:59.694378+00:00",
           "verified": true,
           "claim": "Dependency Dashboard"
         },
         {
           "kind": "public_problem_observation",
           "source": "github-issues",
-          "url": "https://github.com/hmcts/cnp-plum-frontend/issues/167",
-          "observedAt": "2027-01-01T20:28:31.616347+00:00",
+          "url": "https://github.com/commercetools/merchant-center-application-kit/issues/2351",
+          "observedAt": "2027-01-02T07:05:59.694382+00:00",
           "verified": true,
           "claim": "Dependency Dashboard"
         },
         {
           "kind": "public_problem_observation",
           "source": "github-issues",
-          "url": "https://github.com/hmcts/fact-frontend/issues/772",
-          "observedAt": "2027-01-01T20:28:31.616350+00:00",
+          "url": "https://github.com/sneat-co/sneat-ext-template/issues/17",
+          "observedAt": "2027-01-02T07:05:59.694392+00:00",
           "verified": true,
           "claim": "Dependency Dashboard"
         },
         {
           "kind": "public_problem_observation",
           "source": "github-issues",
-          "url": "https://github.com/hmcts/sptribs-frontend/issues/444",
-          "observedAt": "2027-01-01T20:28:31.616351+00:00",
+          "url": "https://github.com/sneat-co/sneat-club/issues/4",
+          "observedAt": "2027-01-02T07:05:59.694393+00:00",
           "verified": true,
           "claim": "Dependency Dashboard"
-        },
-        {
-          "kind": "public_problem_observation",
-          "source": "github-issues",
-          "url": "https://github.com/hmcts/fact-public-frontend/issues/1",
-          "observedAt": "2027-01-01T20:28:31.616353+00:00",
-          "verified": true,
-          "claim": "Dependency Dashboard"
-        },
-        {
-          "kind": "public_problem_observation",
-          "source": "github-issues",
-          "url": "https://github.com/hmcts/juror-er-portal/issues/1",
-          "observedAt": "2027-01-01T20:28:31.616355+00:00",
-          "verified": true,
-          "claim": "Dependency Dashboard"
-        },
-        {
-          "kind": "public_problem_observation",
-          "source": "github-issues",
-          "url": "https://github.com/hmcts/fact-admin-frontend/issues/3",
-          "observedAt": "2027-01-01T20:28:31.616359+00:00",
-          "verified": true,
-          "claim": "Dependency Dashboard"
-        },
-        {
-          "kind": "public_problem_observation",
-          "source": "github-issues",
-          "url": "https://github.com/hmcts/appreg-frontend/issues/2",
-          "observedAt": "2027-01-01T20:28:31.616361+00:00",
-          "verified": true,
-          "claim": "Dependency Dashboard"
-        },
-        {
-          "kind": "public_problem_observation",
-          "source": "github-issues",
-          "url": "https://github.com/hmcts/sptribs-dss-update-case-web/issues/1",
-          "observedAt": "2027-01-01T20:28:31.616362+00:00",
-          "verified": true,
-          "claim": "Dependency Dashboard"
-        },
-        {
-          "kind": "public_problem_observation",
-          "source": "github-issues",
-          "url": "https://github.com/mitodl/mitxpro/issues/2711",
-          "observedAt": "2027-01-01T20:28:31.616365+00:00",
-          "verified": true,
-          "claim": "Dependency Dashboard"
-        }
-      ],
-      "guardrails": [
-        "proposal_is_not_verified_demand",
-        "research_must_define_customer_and_problem",
-        "no_build_before_product_gate"
-      ]
-    },
-    {
-      "id": "proposal:venture-economics:001",
-      "topic": "venture-economics",
-      "status": "PROPOSED_FOR_RESEARCH",
-      "regulated": false,
-      "upfrontCostUsd": 0,
-      "evidence": [
-        {
-          "kind": "public_problem_observation",
-          "source": "github-issues",
-          "url": "https://github.com/dkaps6/imtiredofthis/issues/535",
-          "observedAt": "2027-01-01T20:28:32.493558+00:00",
-          "verified": true,
-          "claim": "GPT-5.6 + Claude joint research control room"
-        },
-        {
-          "kind": "public_problem_observation",
-          "source": "github-issues",
-          "url": "https://github.com/leenadav/Self-Evolving/issues/392",
-          "observedAt": "2027-01-01T20:28:32.493599+00:00",
-          "verified": true,
-          "claim": "Research mailbox for Astra and Claude Opus"
-        }
-      ],
-      "guardrails": [
-        "proposal_is_not_verified_demand",
-        "research_must_define_customer_and_problem",
-        "no_build_before_product_gate"
-      ]
-    },
-    {
-      "id": "proposal:software-release-contract:001",
-      "topic": "software-release-contract",
-      "status": "PROPOSED_FOR_RESEARCH",
-      "regulated": false,
-      "upfrontCostUsd": 0,
-      "evidence": [
-        {
-          "kind": "public_problem_observation",
-          "source": "github-issues",
-          "url": "https://github.com/MontrealAI/CRYPTOGENESIS/issues/188",
-          "observedAt": "2027-01-01T20:28:34.531020+00:00",
-          "verified": true,
-          "claim": "SOVEREIGN \u03a9 \u2014 Live Evidence & Decision Register"
-        },
-        {
-          "kind": "public_problem_observation",
-          "source": "github-issues",
-          "url": "https://github.com/voceassociation/github/issues/61",
-          "observedAt": "2027-01-01T20:28:34.531034+00:00",
-          "verified": true,
-          "claim": "VOCE \u2014 Agentic infrastructure: technical delivery and evidence register"
-        },
-        {
-          "kind": "public_problem_observation",
-          "source": "github-issues",
-          "url": "https://github.com/bunny-lab-io/Borealis/issues/530",
-          "observedAt": "2027-01-01T20:28:34.531030+00:00",
-          "verified": true,
-          "claim": "Borealis Clustering \u2014 Production Readiness and Release Qualification"
-        },
-        {
-          "kind": "public_problem_observation",
-          "source": "github-issues",
-          "url": "https://github.com/elevate-for-humanity/Elevate-lms/issues/674",
-          "observedAt": "2027-01-01T20:28:34.531033+00:00",
-          "verified": true,
-          "claim": "Final production QA release gate"
-        },
-        {
-          "kind": "public_problem_observation",
-          "source": "github-issues",
-          "url": "https://github.com/banodoco/astrid-dev/issues/4076",
-          "observedAt": "2027-01-01T20:28:34.531123+00:00",
-          "verified": true,
-          "claim": "board: lane timeline-integration"
-        },
-        {
-          "kind": "public_problem_observation",
-          "source": "github-issues",
-          "url": "https://github.com/banodoco/astrid-dev/issues/4080",
-          "observedAt": "2027-01-01T20:28:34.531125+00:00",
-          "verified": true,
-          "claim": "board: lane portable-generation"
         }
       ],
       "guardrails": [
@@ -207,18 +67,18 @@
         {
           "kind": "public_problem_observation",
           "source": "github-issues",
-          "url": "https://github.com/StegVerse-Labs/.github/issues/3452",
-          "observedAt": "2027-01-01T20:28:36.442328+00:00",
+          "url": "https://github.com/Spidy092/shubhavele/issues/111",
+          "observedAt": "2027-01-02T07:06:05.004349+00:00",
           "verified": true,
-          "claim": "[QUEUE] ClaudeChat"
+          "claim": "Coordination ledger: parallel agent reservations and integration gates"
         },
         {
           "kind": "public_problem_observation",
           "source": "github-issues",
-          "url": "https://github.com/StegVerse-Labs/.github/issues/3476",
-          "observedAt": "2027-01-01T20:28:36.442335+00:00",
+          "url": "https://github.com/TeamRovor/rovor-video-engine/issues/1646",
+          "observedAt": "2027-01-02T07:06:05.004368+00:00",
           "verified": true,
-          "claim": "[QUEUE] CODEX (Continuation 02)"
+          "claim": "ROVOR development coordination \u2014 agent handoffs"
         }
       ],
       "guardrails": [
@@ -237,32 +97,24 @@
         {
           "kind": "public_problem_observation",
           "source": "github-issues",
-          "url": "https://github.com/StegVerse-Labs/.github/issues/3476",
-          "observedAt": "2027-01-01T20:28:38.782518+00:00",
+          "url": "https://github.com/PunxsyProminence/ppbf-platform/issues/3005",
+          "observedAt": "2027-01-02T07:06:06.907048+00:00",
           "verified": true,
-          "claim": "[QUEUE] CODEX (Continuation 02)"
+          "claim": "CLOUD QUEUE: admin@ relay"
         },
         {
           "kind": "public_problem_observation",
           "source": "github-issues",
-          "url": "https://github.com/StegVerse-Labs/.github/issues/3452",
-          "observedAt": "2027-01-01T20:28:38.782545+00:00",
+          "url": "https://github.com/PunxsyProminence/ppbf-platform/issues/3013",
+          "observedAt": "2027-01-02T07:06:06.907049+00:00",
           "verified": true,
-          "claim": "[QUEUE] ClaudeChat"
-        },
-        {
-          "kind": "public_problem_observation",
-          "source": "github-issues",
-          "url": "https://github.com/alirezasafaei-dev/persiantoolbox/issues/345",
-          "observedAt": "2027-01-01T20:28:38.782551+00:00",
-          "verified": true,
-          "claim": "[CODEX][ACTIVE] \u0635\u0641 \u0627\u062c\u0631\u0627\u06cc\u06cc \u067e\u0631\u0634\u06cc\u0646 \u062a\u0648\u0644\u0628\u0627\u06a9\u0633 \u0648 \u0641\u0627\u06cc\u0644\u200c\u0647\u0627\u06cc \u067e\u06cc\u06af\u06cc\u0631\u06cc \u067e\u0631\u062f\u0627\u062e\u062a"
+          "claim": "CLOUD QUEUE: second-account relay (SHADOW audit session)"
         },
         {
           "kind": "public_problem_observation",
           "source": "github-issues",
           "url": "https://github.com/TheLaughingGod1986/orbit-with-ben/issues/2283",
-          "observedAt": "2027-01-01T20:28:38.782542+00:00",
+          "observedAt": "2027-01-02T07:06:06.907055+00:00",
           "verified": true,
           "claim": "Studio thread: December 2026 to January 2027"
         },
@@ -270,17 +122,9 @@
           "kind": "public_problem_observation",
           "source": "github-issues",
           "url": "https://github.com/inchang-ing/zcode-PR/issues/8",
-          "observedAt": "2027-01-01T20:28:38.782552+00:00",
+          "observedAt": "2027-01-02T07:06:06.907067+00:00",
           "verified": true,
           "claim": "Fresh issue inbox (fast lane) \u2014 December 2026"
-        },
-        {
-          "kind": "public_problem_observation",
-          "source": "github-issues",
-          "url": "https://github.com/PunxsyProminence/ppbf-platform/issues/3005",
-          "observedAt": "2027-01-01T20:28:38.782556+00:00",
-          "verified": true,
-          "claim": "CLOUD QUEUE: admin@ relay"
         }
       ],
       "guardrails": [
@@ -300,7 +144,7 @@
           "kind": "public_problem_observation",
           "source": "github-issues",
           "url": "https://github.com/inchang-ing/zcode-PR/issues/8",
-          "observedAt": "2027-01-01T20:28:39.719004+00:00",
+          "observedAt": "2027-01-02T07:06:07.815016+00:00",
           "verified": true,
           "claim": "Fresh issue inbox (fast lane) \u2014 December 2026"
         },
@@ -308,7 +152,7 @@
           "kind": "public_problem_observation",
           "source": "github-issues",
           "url": "https://github.com/inchang-ing/zcode-PR/issues/2",
-          "observedAt": "2027-01-01T20:28:39.719045+00:00",
+          "observedAt": "2027-01-02T07:06:07.815031+00:00",
           "verified": true,
           "claim": "Fresh issue inbox (fast lane)"
         },
@@ -316,7 +160,7 @@
           "kind": "public_problem_observation",
           "source": "github-issues",
           "url": "https://github.com/ShashankS1011/Annapurna/issues/141",
-          "observedAt": "2027-01-01T20:28:39.719050+00:00",
+          "observedAt": "2027-01-02T07:06:07.815035+00:00",
           "verified": true,
           "claim": "Add PDF export and printable recipe card layout for physical cookbooks"
         },
@@ -324,7 +168,7 @@
           "kind": "public_problem_observation",
           "source": "github-issues",
           "url": "https://github.com/mealie-recipes/mealie/issues/1306",
-          "observedAt": "2027-01-01T20:28:39.719064+00:00",
+          "observedAt": "2027-01-02T07:06:07.815042+00:00",
           "verified": true,
           "claim": "[v1.0.0b] [Task] - Export Recipes and Cookbooks to PDF"
         },
@@ -332,7 +176,7 @@
           "kind": "public_problem_observation",
           "source": "github-issues",
           "url": "https://github.com/IamTugy/recipes/issues/21",
-          "observedAt": "2027-01-01T20:28:39.719069+00:00",
+          "observedAt": "2027-01-02T07:06:07.815044+00:00",
           "verified": true,
           "claim": "Cookbook/collection PDF export"
         },
@@ -340,7 +184,7 @@
           "kind": "public_problem_observation",
           "source": "github-issues",
           "url": "https://github.com/Antonfsp/Recettes/issues/17",
-          "observedAt": "2027-01-01T20:28:39.719054+00:00",
+          "observedAt": "2027-01-02T07:06:07.815038+00:00",
           "verified": true,
           "claim": "Export Event Recipes as Printable A4 Handout Sheet"
         },
@@ -348,7 +192,7 @@
           "kind": "public_problem_observation",
           "source": "github-issues",
           "url": "https://github.com/8-prime/Tasky/issues/32",
-          "observedAt": "2027-01-01T20:28:39.719056+00:00",
+          "observedAt": "2027-01-02T07:06:07.815039+00:00",
           "verified": true,
           "claim": "Export recipes as PDF in a classic cookbook style"
         },
@@ -356,7 +200,7 @@
           "kind": "public_problem_observation",
           "source": "github-issues",
           "url": "https://github.com/cgidzinski/Xendelta-Hub/issues/397",
-          "observedAt": "2027-01-01T20:28:39.719062+00:00",
+          "observedAt": "2027-01-02T07:06:07.815041+00:00",
           "verified": true,
           "claim": "XenKitchen: book covers, a bookshelf picker, and PDF export"
         }
